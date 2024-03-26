@@ -1,5 +1,5 @@
 [Home](https://github.com/GrapeStudios/Hexalia/wiki)
 
-**Resources**
+### **Resources**
 
 [Flora & Fungi](https://github.com/GrapeStudios/Hexalia/wiki/Flora-&-Fungi)
