@@ -14,7 +14,7 @@ Planting these seeds in Farmland allows you to grow your own tamed version of a 
 
 This plant can also be useful in combat, if you hold the `Right Mouse Button` for a few seconds, the Mandrake will scream in a radius of 5 blocks which applies the [Stunned](https://github.com/GrapeStudios/Hexalia/wiki/Effects#stunned) effect to nearby entities.
 
-A harvested Mandrake can be used to make a new type of edible item, a **Mandrake Stew**, which grants the status effect [Stuffed](https://github.com/GrapeStudios/Hexalia/wiki/Effects#stuffed)
+A harvested Mandrake can be used to make a new type of edible item, a **Mandrake Stew**, which grants the status effect [Stuffed](https://github.com/GrapeStudios/Hexalia/wiki/Effects#stuffed) for 45 seconds.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/77167eee-e26b-491f-adc7-79675ce14ea5)
 
@@ -30,9 +30,9 @@ Planting these seeds in Farmland allows you to grow your own tamed version of a 
 
 ### Sunfire Tomato
 
-A harvested Sunfire Tomato can be eaten to restore a bit of hunger and saturation, and grants the **Speed I** status effect.
+A harvested Sunfire Tomato can be eaten to restore a bit of hunger and saturation, and grants the **Speed I** status effect for 10 seconds.
 
-It can also be used to create a **Spicy Sandwich** along with Bread and `any cooked meat` item. When eaten, this item restores hunger and saturation, as well as granting the **Speed II** status effect.
+It can also be used to create a **Spicy Sandwich** along with Bread and `any cooked meat` item. When eaten, this item restores hunger and saturation, as well as granting the **Speed II** status effect for 45 seconds.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/a6dbd734-deb0-4ae1-916d-31c998dd0e6d)
 
@@ -44,9 +44,9 @@ Chillberries grows from bushes that can be found in the **Taiga** and **Snowy Ta
 
 ### Chillberries
 
-When harvested, Chillberries can be eaten to restore a bit of hunger and saturation, as well as granting the **Fire Protection I** status efffect.
+When harvested, Chillberries can be eaten to restore a bit of hunger and saturation, as well as granting the **Fire Protection I** status effect for 10 seconds.
 
-These berries can be combined with Sugar, Egg and Wheat in order to create a **Chillberry Pie**, which restores hunger and saturation as well as granting the **Fire Protection II** status effect.
+These berries can be combined with Sugar, Egg and Wheat in order to create a **Chillberry Pie**, which restores hunger and saturation as well as granting the **Fire Protection II** status effect for 45 seconds.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/b5f103a9-a1e0-41f4-ac66-06404e6d438e)
 
