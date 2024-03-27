@@ -11,6 +11,7 @@
 ### **Items**
 
 [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle)
+[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
 
 ### **Blocks**
 
