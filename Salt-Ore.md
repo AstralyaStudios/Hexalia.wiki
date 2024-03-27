@@ -1,0 +1,24 @@
+Salt is a new ore that will be found in the in between the positions `Y 80` to `Y -80`, this new ore can be used in many ways, but will be way more useful later on with the addition of rituals.
+
+![Salts](https://github.com/GrapeStudios/Hexalia/assets/157935483/8b95d3e7-84fd-479a-ad4d-e100e7b37d79)
+
+## Salt Block
+
+Salt can be combined in a crafting grid in order to obtain a **Salt Block** allowing you to store this resource more efficiently.
+
+![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/627257db-c04d-46a6-9fb5-146eb794b215)
+
+## Salt Lamp
+
+A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a Salt Block and a Glowstone Dust, it gives a luminance level of 12.
+
+![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/92f4c81e-dbf3-436c-9f7f-58c17ec3acc7)
+
+## Purifying Salts
+
+This new item can be crafted using Salt, a Leather and any of the items with the tag `crushed plants` such as Dreamshroom Paste.
+
+![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/efcfad3d-169f-4be9-8d8d-8eeb2527fb24)
+
+This item can be used by holding the `Right Mouse Button` for a few seconds and it will remove any current active effect from the player, similar to consuming a bucket of milk.
+
