@@ -10,18 +10,18 @@ This item is needed to craft any of the brews, and it can be crafted using Clay 
 
 ## Brew of Warding
 
-This brew grants the **Warding** effect and requires Dreamshroom Paste, Spirit Bloom Dust and Iron Ingot.
+This brew grants the [Warding](https://github.com/GrapeStudios/Hexalia/wiki/Effects#warding) effect and requires Dreamshroom Paste, Spirit Bloom Dust and Iron Ingot.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/53d7230e-ee23-467d-99f6-898d05f86236)
 
 ## Brew of Vigor
 
-This brew grants the **Vigor** effect and requires Spirit Bloom Powder, Siren Kelp Paste and Redstone.
+This brew grants the [Vigor](https://github.com/GrapeStudios/Hexalia/wiki/Effects#vigor) effect and requires Spirit Bloom Powder, Siren Kelp Paste and Redstone.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/92a4261f-47ca-4cd1-912d-eb7e398d88b0)
 
 ## Brew of Slimey Step
 
-This brew grants the **Slimey Step** effect and requires Siren Kelp Paste, Dreamshroom Paste and Slimeball.
+This brew grants the [Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Effects#slimey-step) effect and requires Siren Kelp Paste, Dreamshroom Paste and Slimeball.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/4d556591-c7a6-4dc0-be0c-d72b589e65db)
