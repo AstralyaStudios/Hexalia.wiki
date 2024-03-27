@@ -1,4 +1,5 @@
-Different types of Flora and Fungi will spawn in some of the biomes of the game, these can be crushed in a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) in order to create **Brews** in a **Small Cauldron** and other usages.
+Different types of Flora and Fungi will spawn in some of the biomes of the game, these can be crushed in a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) in order to create [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
+ in a [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron) and other usages.
 
 ## Spirit Bloom
 
