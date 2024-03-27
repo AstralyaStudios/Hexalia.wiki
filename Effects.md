@@ -12,12 +12,18 @@ This effect is granted to nearby entities when a [Mandrake Screams](https://gith
 
 ## Warding
 
-This effect increases the armor of the user, similar to wearing an armor item and when if the user receives damage, the attacker is reflected `20%` of the damage dealt, similar to the Thorns enchantment. This effect is applied when consuming a [Brew of Warding](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-warding)
+This effect increases the armor of the user, similar to wearing an armor item and when if the user receives damage, the attacker is reflected `20%` of the damage dealt, similar to the Thorns enchantment. 
+
+This effect is applied when consuming a [Brew of Warding](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-warding)
 
 ## Vigor
 
-This effect increases the strength of the user similar to the Strength effect, and it also gives the user the ability to restore `25%` of the damage dealt to the target. This effect is applied when consuming a [Brew of Vigor](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-vigor)
+This effect increases the strength of the user similar to the Strength effect, and it also gives the user the ability to restore `25%` of the damage dealt to the target. 
+
+This effect is applied when consuming a [Brew of Vigor](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-vigor)
 
 ## Slimey Step
 
-This effect grants the user the ability to climb up vertical surfaces and makes the user immune to fall damage. If you `sneak` while this effect is active, you will bounce upwards for a few blocks of distance. This effect is applied when consuming a [Brew of Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-slimey-step)
+This effect grants the user the ability to climb up vertical surfaces and makes the user immune to fall damage. If you `sneak` while this effect is active, you will bounce upwards for a few blocks of distance. 
+
+This effect is applied when consuming a [Brew of Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-slimey-step)
