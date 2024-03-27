@@ -12,5 +12,6 @@ Some of the [Flora & Fungi](https://github.com/GrapeStudios/Hexalia/wiki/Flora-&
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/45a288a4-b099-4f12-afde-9116a8214285) 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/a6f1cda4-39f1-4a3e-8311-5c0d9733d95b)
 
-For now, you can obtain the resources **Spirit Bloom Powder**, **Siren Kelp Paste** and **Dreamshroom Paste** with this method, these resources can later be useful in many ways, such as crafting the [Purifying Salts](https://github.com/GrapeStudios/Hexalia/wiki/Salt-Ore#purifying-salts) item.
+For now, you can obtain the resources **Spirit Bloom Powder**, **Siren Kelp Paste** and **Dreamshroom Paste** with this method, these resources can later be useful in many ways, such as crafting the [Purifying Salts](https://github.com/GrapeStudios/Hexalia/wiki/Salt-Ore#purifying-salts) item or to make [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews).
+
 
