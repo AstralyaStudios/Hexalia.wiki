@@ -1,4 +1,4 @@
-The Small Cauldron is a new functional block that can be used to brew a new type of potions, the [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews), this new block is still a work in progress and more features and improvement should be implemented in the near future.
+The Small Cauldron is a new functional block that can be used to brew a new type of potions, the [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews), this new block is still a work in progress and more features and improvements should be implemented in the near future.
 
 The Small Cauldron can be crafted using Iron Ingots and Copper Ingots.
 
