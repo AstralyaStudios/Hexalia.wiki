@@ -12,9 +12,9 @@ Planting these seeds in Farmland allows you to grow your own tamed version of a 
 
 ### Mandrake
 
-This plant can also be useful in combat, if you hold the `Right Mouse Button` for a few seconds, the Mandrake will scream in a radius of 5 blocks which applies the **Stunned** effect to nearby entities.
+This plant can also be useful in combat, if you hold the `Right Mouse Button` for a few seconds, the Mandrake will scream in a radius of 5 blocks which applies the [Stunned](https://github.com/GrapeStudios/Hexalia/wiki/Effects#stunned) effect to nearby entities.
 
-A harvested Mandrake can be used to make a new type of edible item, a **Mandrake Stew**, which grants the status effect **Stuffed**.
+A harvested Mandrake can be used to make a new type of edible item, a **Mandrake Stew**, which grants the status effect [Stuffed](https://github.com/GrapeStudios/Hexalia/wiki/Effects#stuffed)
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/77167eee-e26b-491f-adc7-79675ce14ea5)
 
