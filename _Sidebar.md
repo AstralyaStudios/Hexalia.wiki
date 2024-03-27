@@ -11,3 +11,7 @@
 ### **Items**
 
 [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle)
+
+### **Blocks**
+
+[Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
