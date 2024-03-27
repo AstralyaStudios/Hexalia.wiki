@@ -15,6 +15,6 @@ These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mus
 
 ## Siren Kelp
 
-These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. It can be used to create **Siren Kelp Paste**.
+These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. It can be used to create **Siren Kelp Paste**. The kelp itself can be eaten and will grant you the **Water Breathing** effect for 10 seconds.
 
 ![Kelpss](https://github.com/GrapeStudios/Hexalia/assets/131641191/a8b106e9-df94-422e-bd3d-e0f812ffae86)
