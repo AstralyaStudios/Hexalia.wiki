@@ -17,3 +17,7 @@
 ### **Blocks**
 
 [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
+
+### **Other**
+
+[Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
