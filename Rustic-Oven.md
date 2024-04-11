@@ -1,6 +1,6 @@
 The Rustic Oven is a heating-block added to Hexalia to make sure that your [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron) is always heated.
 
-This block can be crafted using Cobbled Deepslatem, any `Coal` item and an Iron Ingot.
+This block can be crafted using Cobbled Deepslate, any `Coal` item and an Iron Ingot.
 
 ![Rustic Oven Recipe](https://github.com/GrapeStudios/Hexalia/assets/131641191/00940444-8014-4b70-a3aa-370a764617b1)
 
