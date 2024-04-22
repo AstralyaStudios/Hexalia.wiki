@@ -5,7 +5,7 @@ Different types of Flora and Fungi will spawn in some of the biomes of the game,
 
 This small flower can be found in the **Swamp** and **Mangrove Swamp** biome. It can be used to create **Spirit Bloom Powder**.
 
-![Spiritts](https://github.com/GrapeStudios/Hexalia/assets/131641191/87ad6a1b-e713-4968-9ec3-42c271652053)
+![Spirit Bloom](https://github.com/GrapeStudios/Hexalia/assets/131641191/49d0c0ff-4d61-4393-8b0c-7daf5e968493)
 
 ## Dreamshroom
 
