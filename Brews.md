@@ -6,22 +6,29 @@ These crafting recipes are shapeless, so you can place the items in any order yo
 
 This item is needed to craft any of the brews, and it can be crafted using Clay Balls and a Glass block.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/20ef2607-4b5b-4b76-a600-a23bbd95d2f9)
+![Brew of Wardin](https://github.com/GrapeStudios/Hexalia/assets/157935483/20ef2607-4b5b-4b76-a600-a23bbd95d2f9)
 
 ## Brew of Warding
 
-This brew grants the [Warding](https://github.com/GrapeStudios/Hexalia/wiki/Effects#warding) effect and requires Dreamshroom Paste, Spirit Bloom Dust and Iron Ingot.
+This brew grants the [Warding](https://github.com/GrapeStudios/Hexalia/wiki/Effects#warding) effect and requires Dreamshroom Paste, Spirit Bloom Dust and a Cactus.
 
-![Brew of Warding](https://github.com/GrapeStudios/Hexalia/assets/131641191/37f1ccde-5a33-4466-8207-97c51f4406a4)
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/31d9071f-2220-4bfa-93f2-63bd6c3e8270)
 
 ## Brew of Vigor
 
 This brew grants the [Vigor](https://github.com/GrapeStudios/Hexalia/wiki/Effects#vigor) effect and requires Spirit Bloom Powder, Siren Kelp Paste and Redstone.
 
-![Brew of Vigor](https://github.com/GrapeStudios/Hexalia/assets/131641191/7b6b8078-7e81-4da1-b7de-364fb47be147)
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/9373e3ce-a941-4e71-a6ef-1231383ba967)
 
 ## Brew of Slimey Step
 
 This brew grants the [Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Effects#slimey-step) effect and requires Siren Kelp Paste, Dreamshroom Paste and Slimeball.
 
-![Brew of Slimey Step](https://github.com/GrapeStudios/Hexalia/assets/131641191/7e34d793-218b-4bcf-992f-22d49935ad72)
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/d33625e7-f9ba-40ad-99b1-09a47bbbc1fc)
+
+
+## Brew of Homestead
+
+This brew teleports you back to your spawn point after consuming it, even if you are in a different dimension. It requires Resin, Spirit Powder and a Diamond.
+
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/ae6bb5ec-0c86-4c97-8780-4f14adbee058)
