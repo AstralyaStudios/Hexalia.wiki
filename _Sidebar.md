@@ -14,6 +14,8 @@
 
 [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
 
+[Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
+
 ### **Blocks**
 
 [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
