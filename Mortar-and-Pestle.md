@@ -8,8 +8,10 @@ The Mortar & Pestle item can be crafted using a Bowl and a Stone block.
 
 Some of the [Flora & Fungi](https://github.com/GrapeStudios/Hexalia/wiki/Flora-&-Fungi) can be crushed using the Mortar and Pestle in a crafting grid.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/6cf4aef2-0539-432f-8198-30405529bac2) 
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/3ca55822-f081-420f-8b44-6d982782f607)
+
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/45a288a4-b099-4f12-afde-9116a8214285) 
+
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/a6f1cda4-39f1-4a3e-8311-5c0d9733d95b)
 
 For now, you can obtain the resources **Spirit Bloom Powder**, **Siren Kelp Paste** and **Dreamshroom Paste** with this method, these resources can later be useful in many ways, such as crafting the [Purifying Salts](https://github.com/GrapeStudios/Hexalia/wiki/Salt-Ore#purifying-salts) item or to make [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews).
