@@ -29,6 +29,6 @@ This brew grants the [Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/
 
 ## Brew of Homestead
 
-This brew teleports you back to your spawn point after consuming it, even if you are in a different dimension. It requires Resin, Spirit Powder and a Diamond.
+This brew teleports you back to your spawn point after consuming it, even if you are in a different dimension. It requires Spirit Bloom Powder, Resin, and a Diamond.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/ae6bb5ec-0c86-4c97-8780-4f14adbee058)
