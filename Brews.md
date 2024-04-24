@@ -1,4 +1,4 @@
-In Hexalia you will call a different type of Potion that is only crafted using a [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron), these are what we call Brews. Brews have a fixed duration of `2 minutes` if it grants an effect to the player.
+In Hexalia you will be able to craft a different type of Potion that is only crafted using a [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron), these are what we call Brews. Brews have a fixed duration of `2 minutes` if it grants an effect to the player.
 
 These crafting recipes are shapeless, so you can place the items in any order you desire.
 
