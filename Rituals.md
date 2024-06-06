@@ -11,6 +11,6 @@ An [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed) can
 - Iron Sword
 - Resin
 
-Once all the items are placed (the items placed on the Salt block do not require any order), you have to right-click the Ritual Table with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
+Once all the items are placed (the items placed on the Salt block do not require any order), you have to right-click the [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/fab380d2-577b-4c2c-99d5-49b36b9a6869)
