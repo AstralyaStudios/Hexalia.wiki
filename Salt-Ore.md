@@ -1,4 +1,4 @@
-Salt is a new ore that will be found in the in between the positions `Y 80` to `Y -80`, this new ore can be used in many ways, but will be way more useful later on with the addition of rituals.
+Salt is a new ore that will be found in the in between the positions `Y 80` to `Y -80`, this new ore can be used in many ways, this item can be placed on the ground in order to offer items to a Ritual Table, part of the [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) system.
 
 ![Salts](https://github.com/GrapeStudios/Hexalia/assets/157935483/8b95d3e7-84fd-479a-ad4d-e100e7b37d79)
 
