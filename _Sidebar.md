@@ -33,6 +33,10 @@
 
 [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
 
+### Weapons & Armor
+
+[Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
+
 ### **Blocks**
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
