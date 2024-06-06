@@ -16,6 +16,9 @@
 
 [Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
 
+[Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed)
+
+
 ### **Brewing**
 
 [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
