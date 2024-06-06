@@ -2,6 +2,15 @@ Salt is a new ore that will be found in the in between the positions `Y 80` to `
 
 ![Salts](https://github.com/GrapeStudios/Hexalia/assets/157935483/8b95d3e7-84fd-479a-ad4d-e100e7b37d79)
 
+## Usages
+
+The salt itself can be placed on the ground and you can insert items on the salt. This is useful to perform rituals and rituals will require certain items to be placed on top of the salt.
+
+Furthermore, you can combine **Salt** with **Rotten Flesh** to obtain **Leather** by following this recipe:
+
+![Leather](https://github.com/GrapeStudios/Hexalia/assets/131641191/7d53baf4-72e7-4bf9-a906-629d255f1d1a)
+
+
 ## Salt Block
 
 Salt can be combined in a crafting grid in order to obtain a **Salt Block** allowing you to store this resource more efficiently.
