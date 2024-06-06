@@ -12,17 +12,23 @@
 
 [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle)
 
-[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
-
 [Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
 
-### **Blocks**
+### **Brewing**
 
 [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
+
+[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
+
+[Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
+
+
+### **Blocks**
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
 [Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
+
 
 ### **Other**
 
