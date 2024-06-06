@@ -10,6 +10,8 @@
 
 ### **Items**
 
+[Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
+
 [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle)
 
 [Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
