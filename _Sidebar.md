@@ -22,6 +22,8 @@
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
+[Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
+
 ### **Other**
 
 [Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
