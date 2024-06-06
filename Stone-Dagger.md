@@ -10,4 +10,4 @@ To obtain the Resin item from the Dark Oak Trees, you simply need to right-click
 
 ![Resin](https://github.com/GrapeStudios/Hexalia/assets/131641191/c4648e57-32f0-4e85-8eb6-b6de28ca8b79)
 
-The Resin is a new resource that can be obtained from the Dark Oak Logs, and can be used to craft the [Brew of Homestead](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-homestead)
+The Resin is a new resource that can be obtained from the Dark Oak Logs, and can be used to craft the [Brew of Homestead](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-homestead) and it is need to perform a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) to obtain a new weapon.
