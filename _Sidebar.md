@@ -27,6 +27,11 @@
 
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
+### **Rituals**
+
+[Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table)
+
+[Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
 
 ### **Blocks**
 
