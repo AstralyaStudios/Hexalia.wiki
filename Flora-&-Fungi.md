@@ -11,10 +11,10 @@ This small flower can be found in the **Swamp** and **Mangrove Swamp** biome. It
 
 These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mushroom Fields** biomes. It can be used to create **Dreamshroom Paste**.
 
-![Shroomss](https://github.com/GrapeStudios/Hexalia/assets/131641191/f3e21da4-e0cd-470c-adaa-89d3136be566)
+![Dreamshroom](https://github.com/GrapeStudios/Hexalia/assets/131641191/7d820a82-6928-4db8-970d-9a7141cf85f1)
 
 ## Siren Kelp
 
 These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. It can be used to create **Siren Kelp Paste**. The kelp itself can be eaten and will grant you the **Water Breathing** effect for 10 seconds.
 
-![Kelpss](https://github.com/GrapeStudios/Hexalia/assets/131641191/a8b106e9-df94-422e-bd3d-e0f812ffae86)
+![Siren Kelp](https://github.com/GrapeStudios/Hexalia/assets/131641191/6498aadb-3de5-4785-b670-bb69fc283b78)
