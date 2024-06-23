@@ -2,7 +2,7 @@ Hexalia adds decorative blocks that serves no particular purpose but to decorate
 
 ## Henbane
 
-The Henbane is a small flower that can be found in the `Plains `biome and can be used to obtain **Yellow Dye**.
+The Henbane is a small flower that can be found in the `Plains` biome and can be used to obtain **Yellow Dye**.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/ff73024f-26cb-4ce0-a54c-1e737ab4a00f)
 
