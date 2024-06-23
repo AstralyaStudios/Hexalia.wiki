@@ -33,3 +33,8 @@ This brew teleports you back to your spawn point after consuming it, even if you
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/ae6bb5ec-0c86-4c97-8780-4f14adbee058)
 
+## Brew of Siphoning
+
+This brew grants the [Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Effects#siphoning) effect and requires Raw Copper, Spirit Bloom and Sugar
+
+![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/b7a4ae13-bedb-4ad8-a2ef-6315504b1b82)
