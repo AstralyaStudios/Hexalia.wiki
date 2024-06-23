@@ -52,4 +52,4 @@
 
 [Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
 
-[Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Famer's-Delight-Compatibility)
+[Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Farmer's-Delight-Compatibility)
