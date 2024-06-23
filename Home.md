@@ -4,6 +4,6 @@
 
 ***
 
-**Supported Version**: `0.1.0-beta`
+**Supported Version**: `0.1.1`
 
 This wiki should serve as a place where you can find all the information on the Hexalia mod, we will try to keep the wiki updated with each new release. If you have any additional questions, or you notice that something is missing from the wiki, please reach out to us in our discord server: [Discord](https://discord.gg/fcbH6BqW3X)
