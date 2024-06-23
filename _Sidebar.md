@@ -43,6 +43,8 @@
 
 [Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
 
+[Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
+
 
 ### **Other**
 
