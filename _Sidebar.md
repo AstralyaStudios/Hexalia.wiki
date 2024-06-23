@@ -18,6 +18,8 @@
 
 [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed)
 
+[Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem)
+
 
 ### **Brewing**
 
@@ -49,3 +51,4 @@
 ### **Other**
 
 [Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
+[Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Famer's-Delight-Compatibility)
