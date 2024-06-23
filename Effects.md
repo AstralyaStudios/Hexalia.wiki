@@ -37,3 +37,11 @@ This effect is applied when consuming a [Brew of Vigor](https://github.com/Grape
 This effect grants the user the ability to climb up vertical surfaces and makes the user immune to fall damage. If you `sneak` while this effect is active, you will bounce upwards for a few blocks of distance. 
 
 This effect is applied when consuming a [Brew of Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-slimey-step)
+
+## Siphoning
+
+![siphoning](https://github.com/GrapeStudios/Hexalia/assets/131641191/b389ecd2-ad34-4ce1-9a87-ae40ee7e307b)
+
+This effect grants the user with increased mining speed as well as the ability to attract dropped items from a `5 blocks` distance.
+
+This effect is applied when consuming a [Brew of Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-siphoning)
