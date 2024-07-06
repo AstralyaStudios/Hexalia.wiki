@@ -10,7 +10,4 @@ This wiki should serve as a place where you can find all the information on the 
 
 **Newest Additions**:
 
-- [Brew of Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-siphoning) & [Siphoning Effect](https://github.com/GrapeStudios/Hexalia/wiki/Effects#siphoning)
-- [Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
-- [Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem)
-- [Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Farmer's-Delight-Compatibility)
+- [Hexbook](https://github.com/GrapeStudios/Hexalia/wiki/Hexbook)
