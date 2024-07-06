@@ -1,4 +1,4 @@
-A Mortar and Pestle is a very useful item that can be used to crush some of the plants and fungi added in the mod in order to take advantage of its properties. This item is not consumable during the crafting process, so you would only require one throughout your playthrough.
+A Mortar and Pestle is a very useful item that can be used to crush some of the plants and fungi added in the mod in order to take advantage of its properties. This item durability is reduced during the crafting process with each usage, you can use the Mortar & Pestle 64 times before it breaks.
 
 The Mortar & Pestle item can be crafted using a Bowl and a Stone block.
 
