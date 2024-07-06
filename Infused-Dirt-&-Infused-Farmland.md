@@ -12,4 +12,6 @@ Crops planted in this soil do not require water sources to grow, and the soil wo
 
 You can also step on top of the block but it won't destroy the crops plants, and only generate infused bubble particles.
 
+Sugar Canes can be planted on the block without water nearby.
+
 Right-clicking this block with a `Shovel` will turn it back into Infused Dirt.
