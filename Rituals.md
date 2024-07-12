@@ -8,7 +8,16 @@ An [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed) can
 
 - String
 - Siren Kelp
-- Iron Sword
+- Wooden Sword
+- Resin
+
+### Wheat Seeds Transmutation
+
+Wheat Seeds can be transmuted into a [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage) - this requires the Wheat Seeds as a catalyst, and these items in the salt blocks:
+
+- Snowball
+- Spirit Bloom
+- Wooden Sword
 - Resin
 
 Once all the items are placed (the items placed on the Salt block do not require any order), you have to right-click the [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
