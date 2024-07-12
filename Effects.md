@@ -45,3 +45,9 @@ This effect is applied when consuming a [Brew of Slimey Step](https://github.com
 This effect grants the user with increased mining speed as well as the ability to attract dropped items from a `5 blocks` distance.
 
 This effect is applied when consuming a [Brew of Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-siphoning)
+
+## Bleeding
+
+![bleeding](https://github.com/user-attachments/assets/7e4a2179-a4a2-40d4-a7fc-a35af4b29876)
+
+This effect is applied to entities when a [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage) hits an entity. This effect deals continuous damage to the target during the duration of the effect similar to poison, however, the target can die from bleeding.
