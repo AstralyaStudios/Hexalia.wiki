@@ -41,7 +41,7 @@
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
 
-[Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
+[Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
 
 ### **Blocks**
 
