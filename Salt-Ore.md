@@ -21,9 +21,9 @@ Salt can be combined in a crafting grid in order to obtain a **Salt Block** allo
 
 ## Salt Lamp
 
-A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a Salt Block and a Glowstone Dust, it gives a luminance level of 12.
+A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a Salt Block and a Torch, it gives a luminance level of 12.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/92f4c81e-dbf3-436c-9f7f-58c17ec3acc7) 
+![image](https://github.com/user-attachments/assets/0b92bbc1-3e55-4b2b-94c1-290e5a119d07)
 
 This block can either be placed on the ground, or hanging from a block.
 
