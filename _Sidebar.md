@@ -41,6 +41,8 @@
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
 
+[Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
+
 ### **Blocks**
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
