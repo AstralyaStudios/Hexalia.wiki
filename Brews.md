@@ -6,36 +6,34 @@ These crafting recipes are shapeless, so you can place the items in any order yo
 
 This item is needed to craft any of the brews, and it can be crafted using Clay Balls and a Glass block.
 
-![Brew of Wardin](https://github.com/GrapeStudios/Hexalia/assets/157935483/20ef2607-4b5b-4b76-a600-a23bbd95d2f9)
+![image](https://github.com/user-attachments/assets/9fd87b5d-82b4-4358-b1d3-8f45de814b52)
 
-## Brew of Warding
+## Brew of Spikeskin
 
-This brew grants the [Warding](https://github.com/GrapeStudios/Hexalia/wiki/Effects#warding) effect and requires Dreamshroom Paste, Spirit Bloom Dust and a Cactus.
+This brew grants the [Spikeskin](https://github.com/GrapeStudios/Hexalia/wiki/Effects#spikeskin) effect and requires Dreamshroom Paste, Spirit Bloom Dust and a Cactus.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/31d9071f-2220-4bfa-93f2-63bd6c3e8270)
+![image](https://github.com/user-attachments/assets/5fc90b59-f62f-473c-a83b-c95575a158c1)
 
-## Brew of Vigor
+## Brew of Bloodlust
 
-This brew grants the [Vigor](https://github.com/GrapeStudios/Hexalia/wiki/Effects#vigor) effect and requires Spirit Bloom Powder, Siren Kelp Paste and Redstone.
+This brew grants the [Bloodlust](https://github.com/GrapeStudios/Hexalia/wiki/Effects#bloodlust) effect and requires Spirit Bloom Powder, Siren Kelp Paste and Redstone.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/9373e3ce-a941-4e71-a6ef-1231383ba967)
+![image](https://github.com/user-attachments/assets/90ed157a-2395-42c0-860d-b5135f93b4e4)
 
-## Brew of Slimey Step
+## Brew of Slimewalker
 
-This brew grants the [Slimey Step](https://github.com/GrapeStudios/Hexalia/wiki/Effects#slimey-step) effect and requires Siren Kelp Paste, Dreamshroom Paste and Slimeball.
+This brew grants the [Slimewalker](https://github.com/GrapeStudios/Hexalia/wiki/Effects#slimewalker) effect and requires Siren Kelp Paste, Dreamshroom Paste and Slimeball.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/d33625e7-f9ba-40ad-99b1-09a47bbbc1fc)
-
+![image](https://github.com/user-attachments/assets/d9049ee5-6946-4f0e-bf20-851b1d64c2e0)
 
 ## Brew of Homestead
 
 This brew teleports you back to your spawn point after consuming it, even if you are in a different dimension. It requires Spirit Bloom Powder, Resin, and an Ender Pearl.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/a0a0493a-a6bc-43dc-a87e-3328c195cc44)
-
+![image](https://github.com/user-attachments/assets/8b78a516-9f36-4c66-93e6-e5950e772980)
 
 ## Brew of Siphoning
 
-This brew grants the [Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Effects#siphoning) effect and requires Raw Copper, Spirit Bloom and Sugar
+This brew grants the [Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Effects#siphoning) effect and requires Raw Iron, Ghost Fern Powder and Sugar
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/b7a4ae13-bedb-4ad8-a2ef-6315504b1b82)
+![image](https://github.com/user-attachments/assets/0f9fecd0-5dd6-46aa-99f3-44f4fc1b6927)
