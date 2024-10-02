@@ -6,7 +6,7 @@
 
 [Crops & Food](https://github.com/GrapeStudios/Hexalia/wiki/Crops-&-Food-Items)
 
-[Salt Ore](https://github.com/GrapeStudios/Hexalia/wiki/Salt-Ore)
+[Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt)
 
 ### **Items**
 
