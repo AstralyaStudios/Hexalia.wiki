@@ -1,22 +1,31 @@
-Different types of Flora and Fungi will spawn in some of the biomes of the game, these can be crushed in a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) in order to create [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
+What we consider in Hexalias Magical Resources, are the types of Flora and Fungi will spawn in some of the biomes of the game, that can be crushed in a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) in order to create [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
  in a [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron) and other usages.
 
-## Spirit Bloom
+### Spirit Bloom
 
-This small flower can be found in the **Swamp** and **Mangrove Swamp** biome. It can be used to create **Spirit Bloom Powder**.
+![spirit_bloom](https://github.com/user-attachments/assets/de39ddff-10e5-48f7-baf8-3d82616c8c48) 
 
-![Spirit Bloom](https://github.com/GrapeStudios/Hexalia/assets/131641191/49d0c0ff-4d61-4393-8b0c-7daf5e968493)
+Spirit Blooms small flower can be found in the **Swamp** and **Mangrove Swamp** biome. It can be used to create **Spirit Bloom Powder**.
 
-## Dreamshroom
+
+### Dreamshroom
+
+![dreamshroom](https://github.com/user-attachments/assets/ad948701-2ec0-4526-b731-331a04cac796)
+
 
 These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mushroom Fields** biomes. It can be used to create **Dreamshroom Paste**.
 
-![Dreamshroom](https://github.com/GrapeStudios/Hexalia/assets/131641191/7d820a82-6928-4db8-970d-9a7141cf85f1)
+### Siren Kelp
 
-## Siren Kelp
+![siren_kelp](https://github.com/user-attachments/assets/099e890b-9003-48e1-ac11-a1c782256f4d)![siren_kelp](https://github.com/user-attachments/assets/6dc7d1a3-aac0-4a1e-9f52-e7a40b5a4456)
+
 
 These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. It can be used to create **Siren Kelp Paste**. 
 
 The kelp can be eaten and will grant you the **Water Breathing** effect for 10 seconds.
 
-![Siren Kelp](https://github.com/GrapeStudios/Hexalia/assets/131641191/6498aadb-3de5-4785-b670-bb69fc283b78)
+### Ghost Fern
+
+![ghost_fern](https://github.com/user-attachments/assets/2a986a8a-1134-409b-8ed4-60c69c3f714b)
+
+Ghost Fern are plants that exclusively grows in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Biomes) biome. It can be used to create **Ghost Fern Powder**.  
