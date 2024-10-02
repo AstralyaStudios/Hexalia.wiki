@@ -1,8 +1,8 @@
-Salt is a new ore that will be found in the in between the positions `Y 80` to `Y -80`, this new ore can be used in many ways, this item can be placed on the ground in order to offer items to a Ritual Table, part of the [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) system.
+Salt is a resource that can be found in the [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt_oasis) by mining Salt Blocks, or crushing [Saltsprout](https://github.com/GrapeStudios/Hexalia/wiki/Crops-&-Food-Items#saltsprout). 
 
-![Salts](https://github.com/GrapeStudios/Hexalia/assets/157935483/8b95d3e7-84fd-479a-ad4d-e100e7b37d79)
+This item can be placed on the ground in order to offer items to a Ritual Table, part of the [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) system.
 
-The Salt item can be replaced or used in any recipe with the common tag `salt_dusts`, as well as the `salt_blocks` and `salt_ores` tag.
+The Salt item can be replaced or used in any recipe with the common tag `salt_dusts`, as well as the `salt_blocks` tag.
  
 ## Usages
 
@@ -15,11 +15,13 @@ Furthermore, you can combine **Salt** with **Rotten Flesh** to obtain **Leather*
 
 ## Salt Block
 
-Salt can be combined in a crafting grid in order to obtain a **Salt Block** allowing you to store this resource more efficiently.
+Salt can be combined in a crafting grid in order to obtain a **Salt Block** allowing you to store this resource more efficiently. This block can be found naturally in the Salt Oasis, and mining it yields 2 to 4 Salt which can increase with Fortune.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/627257db-c04d-46a6-9fb5-146eb794b215)
 
 ## Salt Lamp
+
+![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/d71294af-7915-48b6-903a-62619e65437b)
 
 A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a Salt Block and a Torch, it gives a luminance level of 12.
 
@@ -27,16 +29,11 @@ A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a 
 
 This block can either be placed on the ground, or hanging from a block.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/171e3f41-893a-4cb0-a7de-892e9550fb7b)
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/eb55efee-06c9-44cb-a329-724bdcdef9e4)
-
-
 ## Purifying Salts
 
 This new item can be crafted using Salt, a Leather and any of the items with the tag `crushed plants` such as Dreamshroom Paste.
 
 ![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/c14443d2-fac3-4c64-a673-37bfab43f5aa)
 
-
-This item can be used by holding the `Right Mouse Button` for a few seconds and it will remove any current active effect from the player, similar to consuming a bucket of milk.
+This item can be used by holding the `Right Mouse Button` for a few seconds and it will remove any current `negative` effect from the player.
 
