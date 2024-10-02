@@ -1,12 +1,12 @@
 Some plants considered as crops can be found in some of the biomes of the game, most of them are considered **Feral** and only after breaking them to obtain its seeds it can be planted for a more tamed version that can yield resources.
 
-## Feral Mandrake
+## Wild Mandrake
 
-Feral Mandrakes can be found in the **Forest** and **Birch Forest** biomes. Breaking it gives you **Mandrake Seeds** which can be planted to obtain Mandrakes.
+Wild Mandrakes can be found in the **Forest** and **Birch Forest** biomes. Breaking it gives you **Mandrake Seeds** which can be planted to obtain Mandrakes.
 
 ![FMandrake](https://github.com/GrapeStudios/Hexalia/assets/131641191/c38dc585-013b-401f-86a1-9bddc1affaa1)
 
-Planting these seeds in Farmland allows you to grow your own tamed version of a Mandrake plant, which yield resources.
+Planting these seeds in Farmland allows you to grow your own tamed version of a Mandrake plant, which yield resources. Though be careful when breaking the block, because it can scream and stun you if you are not wearing [Earplugs](https://github.com/GrapeStudios/Hexalia/wiki/Equipment#earplugs)
 
 ![Mandrakess](https://github.com/GrapeStudios/Hexalia/assets/131641191/ff4fc311-b59f-48d4-8c8d-7c8ef7c4a696)
 
