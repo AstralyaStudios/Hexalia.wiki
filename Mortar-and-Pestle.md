@@ -6,14 +6,16 @@ The Mortar & Pestle item can be crafted using a Bowl and a Stone block.
 
 ## Crushed Plants
 
-Some of the [Flora & Fungi](https://github.com/GrapeStudios/Hexalia/wiki/Flora-&-Fungi) can be crushed using the Mortar and Pestle in a crafting grid.
+Some of the [Magical Resources](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Resources) can be crushed using the Mortar and Pestle in a crafting grid.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/3ca55822-f081-420f-8b44-6d982782f607)
+![image](https://github.com/user-attachments/assets/042d4df9-8f6e-4745-80da-6a73558998c0)
+![image](https://github.com/user-attachments/assets/19e006c9-a8f0-4ed8-a9e7-536bd32ba29b)
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/45a288a4-b099-4f12-afde-9116a8214285) 
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/a6f1cda4-39f1-4a3e-8311-5c0d9733d95b)
+## Crushed Resources
 
-For now, you can obtain the resources **Spirit Bloom Powder**, **Siren Kelp Paste** and **Dreamshroom Paste** with this method, these resources can later be useful in many ways, such as crafting the [Purifying Salts](https://github.com/GrapeStudios/Hexalia/wiki/Salt-Ore#purifying-salts) item or to make [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews).
+Other resources can also be crushed with the Mortar and Pestle, such as Silk Fiber into Strings or Saltsprout into Salt.
 
+![image](https://github.com/user-attachments/assets/eb077d4a-5a60-4987-aae1-1b4ad00311d5)
+![image](https://github.com/user-attachments/assets/eae6710b-9222-44c5-9137-7d0c1a87d89f)
 
