@@ -1,4 +1,4 @@
-_A good witch knows how to harness the powers of plants, and combining the prime essence of a Spirit Bloom with Amethyst, could allow a witch to gain more knowledge in their endeavors._
+_A good witch knows how to harness the powers of plants, and combining the prime essence of a Spirit Bloom with gems, could allow a witch to gain more knowledge in their endeavors._
 
 ![wisdom_gem](https://github.com/user-attachments/assets/1860af46-eea5-4baf-90f2-62fd52996ee6)
 
