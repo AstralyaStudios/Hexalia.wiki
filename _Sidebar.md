@@ -20,8 +20,6 @@
 
 [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed)
 
-[Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem)
-
 
 ### **Brewing**
 
@@ -37,11 +35,14 @@
 
 [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
 
-### Weapons & Armor
+### Equipment
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
 
 [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
+
+[Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem)
+
 
 ### **Blocks**
 
