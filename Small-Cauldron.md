@@ -1,12 +1,12 @@
-The Small Cauldron is a new functional block that can be used to brew a new type of potions, the [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews), this new block is still a work in progress and more features and improvements should be implemented in the near future.
-
-The Small Cauldron can be crafted using Cobbled Deepslate and Copper Ingots.
+The Small Cauldron is a new functional block that can be used to brew a new type of potions, the [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews).
 
 ![Small Cauldron Recipe](https://github.com/GrapeStudios/Hexalia/assets/131641191/690782d2-c3ef-42ba-b0cd-a5fc37b76fdf)
 
-The Small Cauldron requires a `Heating Block` below in order to work and make brews, for now, the blocks that have this tag are: Rustic Oven, Magma Block, Fire, Campfire & Lava.
+The Small Cauldron can be crafted using Cobbled Deepslate and Copper Ingots.
 
-![Small Cauldron](https://github.com/GrapeStudios/Hexalia/assets/131641191/da0ffd3b-a93c-4b63-a3bf-e79ed7d89a99)
+![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/5c2ebb09-da70-42b9-a587-18564fd653e4)
+
+The Small Cauldron requires a `Heating Block` below in order to work and make brews, for now, the blocks that have this tag are: Rustic Oven, Magma Block, Fire, Campfire & Lava.
 
 This property will be indicated on the GUI letting you know whether if the Small Cauldron is heated or not.
 
