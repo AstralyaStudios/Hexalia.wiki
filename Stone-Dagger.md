@@ -2,7 +2,7 @@ A Stone Dagger is a new tool that can be used to gather Resin from Dark Oak Tree
 
 ![Stone Dagger](https://github.com/GrapeStudios/Hexalia/assets/131641191/c94ace3b-d03e-42e3-9cd8-f84afa135f3c)
 
-To obtain the Resin item from the Dark Oak Trees, you simply need to right-click the block. Beware that the block will turn into a stripped log. The item itself is crafted with the following recipe, using Stick and Cobblestone:
+To obtain the Resin item from the Dark Oak Trees or Cottonwood Trees, you simply need to right-click the block. Beware that the block will turn into a stripped log. The item itself is crafted with the following recipe, using Stick and Cobblestone:
 
 ![Stone Dagger](https://github.com/GrapeStudios/Hexalia/assets/131641191/5a1bad54-5d5f-4809-a379-7cf360258c36)
 
