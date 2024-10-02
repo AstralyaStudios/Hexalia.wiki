@@ -1,6 +1,6 @@
 The **Kelpweave Blade** is a melee weapon that takes into the properties of water through the Siren Kelp during the transmutation process on its creation.
 
-![kelpweave_sword](https://github.com/GrapeStudios/Hexalia/assets/131641191/12df03ce-77bf-4182-9e01-6c390b9eef04)
+![kelpweave_blade](https://github.com/user-attachments/assets/e9120681-e3eb-49a8-9eb7-248a9b06ec51)
 
 This blade has the special property to **repair itself** while holding it underwater or in the rain.
 
