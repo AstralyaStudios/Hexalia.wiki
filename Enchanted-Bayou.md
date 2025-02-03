@@ -6,6 +6,8 @@ Oak Trees, as well as [new type of trees](https://github.com/GrapeStudios/Hexali
 
 All of the [Magical Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Herbs) spawns in this biome.
 
+The [Bayou Hut](https://github.com/GrapeStudios/Hexalia/wiki/Structures#bayou-hut) structure spawns in this biome. 
+
 ## Decorative Blocks
 
 ### Nightshade Bush
