@@ -6,3 +6,7 @@ These are the notable features of these boots:
 * It applies Dolphin's Grace to the player as long as the player is underwater.
 * The boots makes the player immune to poison damage as long as it is equipped.
 * Has similar stats to Leather armor.
+
+### Recipe
+
+![image](https://github.com/user-attachments/assets/c2940cb0-8c2d-4e42-8052-d7499138ba7d)
