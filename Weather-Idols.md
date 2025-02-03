@@ -1,4 +1,4 @@
-Weather Idols are crafted with Silk Fiber and `crushed herbs`, this item can be combined with certain resources in order to craft idols that changes the weather.
+Weather Idols are crafted with a Silk Idol, which in is crafted using Silk and `crushed herbs`, this item can be combined with certain resources in order to craft idols that changes the weather.
 
 ![image](https://github.com/user-attachments/assets/69f2bf87-3054-49c5-bdff-acde96e82600)
 
