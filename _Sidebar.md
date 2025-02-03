@@ -8,6 +8,8 @@
 
 [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt)
 
+[Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes)
+
 ### **Items**
 
 [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
