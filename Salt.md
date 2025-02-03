@@ -10,18 +10,17 @@ The salt itself can be placed on the ground and you can insert items on the salt
 
 Furthermore, you can combine **Salt** with **Rotten Flesh** to obtain **Leather** by following this recipe:
 
-![Leather](https://github.com/GrapeStudios/Hexalia/assets/131641191/7d53baf4-72e7-4bf9-a906-629d255f1d1a)
-
+![image](https://github.com/user-attachments/assets/800d65ae-073a-4498-9fd4-8b680b17cd8e)
 
 ## Salt Block
 
 Salt can be combined in a crafting grid in order to obtain a **Salt Block** allowing you to store this resource more efficiently. This block can be found naturally in the Salt Oasis, and mining it yields 2 to 4 Salt which can increase with Fortune.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/157935483/627257db-c04d-46a6-9fb5-146eb794b215)
+![image](https://github.com/user-attachments/assets/90634e64-e0a4-4420-a198-3a7d0717e797)
 
 ## Salt Lamp
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/d71294af-7915-48b6-903a-62619e65437b)
+![image](https://github.com/user-attachments/assets/d4d1c208-41c4-4b44-b833-571425290d14)
 
 A new decorative block, the **Salt Lamp** can be created with a Copper Ingot, a Salt Block and a Torch, it gives a luminance level of 12.
 
@@ -31,9 +30,9 @@ This block can either be placed on the ground, or hanging from a block.
 
 ## Purifying Salts
 
-This new item can be crafted using Salt, a Leather and any of the items with the tag `crushed plants` such as Dreamshroom Paste.
+This new item can be crafted using Salt, a Leather and any of the items with the tag `crushed herbs` such as Siren Paste.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/c14443d2-fac3-4c64-a673-37bfab43f5aa)
+![image](https://github.com/user-attachments/assets/808fea13-cd53-4481-a02f-f008e20fa408)
 
 This item can be used by holding the `Right Mouse Button` for a few seconds and it will remove any current `negative` effect from the player.
 
