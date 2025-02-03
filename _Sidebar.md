@@ -22,9 +22,21 @@
 
 [Weather Idols](https://github.com/GrapeStudios/Hexalia/wiki/Weather-Idols)
 
+### **Blocks**
+
+[Enchanted Plants](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants)
+
+[Dreamcatcher](https://github.com/GrapeStudios/Hexalia/wiki/Dreamcatcher)
+
+[Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
+
+[Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
+
 ### **Brewing**
 
 [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
+
+[Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
 [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
 
@@ -51,17 +63,6 @@
 [Ghostveil](https://github.com/GrapeStudios/Hexalia/wiki/Ghostveil)
 
 [Bogged Boots](https://github.com/GrapeStudios/Hexalia/wiki/Bogged-Boots)
-
-### **Blocks**
-
-[Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
-
-[Dreamcatcher](https://github.com/GrapeStudios/Hexalia/wiki/Dreamcatcher)
-
-[Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
-
-[Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
-
 
 ### **Other**
 
