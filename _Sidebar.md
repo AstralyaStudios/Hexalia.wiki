@@ -44,8 +44,11 @@
 
 [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
 
-[Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem)
+[Sage Pendant](https://github.com/GrapeStudios/Hexalia/wiki/Sage-Pendant)
 
+[Ghostveil](https://github.com/GrapeStudios/Hexalia/wiki/Ghostveil)
+
+[Bogged Boots](https://github.com/GrapeStudios/Hexalia/wiki/Bogged-Boots)
 
 ### **Blocks**
 
