@@ -35,6 +35,8 @@
 
 [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
 
+[Moonlight Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual)
+
 ### Equipment
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
