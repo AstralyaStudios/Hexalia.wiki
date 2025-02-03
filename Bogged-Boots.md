@@ -5,4 +5,4 @@ The **Bogged Boots** are boots that makes the player immune to poison and allows
 These are the notable features of these boots:
 * It applies Dolphin's Grace to the player as long as the player is underwater.
 * The boots makes the player immune to poison damage as long as it is equipped.
-* Has similar durability to Leather armor.
+* Has similar stats to Leather armor.
