@@ -50,6 +50,8 @@
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
+[Dreamcatcher](https://github.com/GrapeStudios/Hexalia/wiki/Dreamcatcher)
+
 [Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
 
 [Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
