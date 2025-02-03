@@ -1,5 +1,7 @@
 The Ritual of Transmutation consumes items in the Ritual Braziers and infuses the properties of these items into the catalyst.
 
+Make sure to set-up your Ritual Table properly in our [Guide](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table#set-up).
+
 ### Elemental Node Transmutation
 
 An Amethyst Shard can be transmuted into a different [Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes).
