@@ -1,10 +1,10 @@
 Hexalia adds new status effects that are applied through edible items, brews or using some of the items in the mod.
 
-## Stuffed
+## Overfed
 
-![stuffed](https://github.com/GrapeStudios/Hexalia/assets/131641191/9aa8bcb3-d8f4-4378-bb47-70355b62bef1)
+![overfed](https://github.com/GrapeStudios/Hexalia/assets/131641191/9aa8bcb3-d8f4-4378-bb47-70355b62bef1)
 
-This effect is granted after consuming [Mandrake Stew](https://github.com/GrapeStudios/Hexalia/wiki/Crops#mandrake), while active, the player's saturation will not go down allowing you to sprint without decreasing your hunger bar.
+This effect is granted after consuming [Mandrake Stew](https://github.com/GrapeStudios/Hexalia/wiki/Crops#mandrake), while active, the player's saturation will not go down allowing you to sprint without decreasing your hunger bar. The drawback of this effect is that it reduces the player's movement speed.
 
 The user will be able to still eat food in order to restore their health if necessary.
 
@@ -51,3 +51,11 @@ This effect is applied when consuming a [Brew of Siphoning](https://github.com/G
 ![bleeding](https://github.com/user-attachments/assets/7e4a2179-a4a2-40d4-a7fc-a35af4b29876)
 
 This effect is applied to entities when a [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage) hits an entity. This effect deals continuous damage to the target during the duration of the effect similar to poison, however, the target can die from bleeding.
+
+## Daybloom
+
+![daybloom](https://github.com/user-attachments/assets/fe067a1f-fde5-4f1e-989e-acbc14a14f6a)
+
+During the Daybloom effect, the user will receive increased movement speed and regeneration during the day, however, exposure to dark areas will damage the player.
+
+This effect is applied when consuming a [Brew of Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-siphoning)
