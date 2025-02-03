@@ -1,6 +1,6 @@
 New types of trees can spawn in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome, each with unique textures and other elements.
 
-### Cottoonwood Tree
+## Cottoonwood Tree
 
 ![image](https://github.com/user-attachments/assets/366edd49-d67b-45bd-80b9-f41f081dc646)
 
@@ -14,3 +14,12 @@ Sometimes it can with a [Silk Worm Cocoon](https://github.com/GrapeStudios/Hexal
 
 ### Cottonwood Wooden Set 
 ![image](https://github.com/user-attachments/assets/a7f5bab2-738c-44f9-8a6b-eba84fd9d264)
+
+## Willow Tree
+
+![image](https://github.com/user-attachments/assets/af5286e9-0859-4bd6-bf7d-7c7a5a0db5f1)
+
+The Willow Tree spawns in the Enchanted Bayou frequently, and **Mossy Willow Logs** spawn in the bottom section of the tree.
+
+### Willow Wooden Set
+![image](https://github.com/user-attachments/assets/4d214830-9fdc-4c04-a2c5-0459c3c1bfb8)
