@@ -58,4 +58,4 @@ This effect is applied to entities when a [Rabbage](https://github.com/GrapeStud
 
 During the Daybloom effect, the user will receive increased movement speed and regeneration during the day, however, exposure to dark areas will damage the player.
 
-This effect is applied when consuming a [Brew of Siphoning](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-siphoning)
+This effect is applied when consuming a [Brew of Daybloom](https://github.com/GrapeStudios/Hexalia/wiki/Brews#brew-of-daybloom)
