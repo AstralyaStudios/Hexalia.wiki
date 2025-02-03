@@ -1,8 +1,8 @@
 ## Obtention
 
-The **Ritual Table** is a block that allows you to perform certain rituals.
-
 The block is obtained after using a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus) in a `Cobbled Deepslate` or `Deepslate` block.
+
+The **Ritual Table** is a block that allows you to perform certain rituals such as the [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation)
 
 ## Set-Up
 
