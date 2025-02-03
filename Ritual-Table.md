@@ -18,4 +18,4 @@ Aside from crops, a total of four Ritual Braziers should be placed on each sided
 
 In order to perform a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation) you will have to place the required **catalyst** and **ingredients**, as well as placing salt in the Ritual Braziers and having fully grown crops nearby.
 
-Once all of the requirements are met, simply right-click the Ritual Table with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus) to do the ritual.
+Once all of these requirements are met, simply right-click the Ritual Table with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus) to do the ritual.
