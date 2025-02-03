@@ -1,40 +1,61 @@
 ## Ritual of Transmutation
 
-The Ritual of Transmutation consumes items in the salt blocks and infuses the properties of these items into the catalyst.
+The Ritual of Transmutation consumes items in the Ritual Braziers and infuses the properties of these items into the catalyst.
+
+
+### Elemental Node Transmutation
+
+An Amethyst Shard can be transmuted into a different [Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes).
+
+![image](https://github.com/user-attachments/assets/ca854bbf-3070-4336-9ee5-83fcf6560f5a) ![image](https://github.com/user-attachments/assets/802c8910-5a92-4f93-bacc-55fe3c4001a0) 
+
+![image](https://github.com/user-attachments/assets/f59268d1-a96e-47e9-8844-b6adbf64aac3) ![image](https://github.com/user-attachments/assets/0abf2e50-302c-46b8-b003-fbac038d9eee)
 
 ### Ancient Seed Transmutation
 
-An [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed) can be transmuted into a [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade) - this requires the ancient seed as a catalyst, and these items in the salt blocks:
+An [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed) can be transmuted into a [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade).
 
-- String
-- Siren Kelp
-- Wooden Sword
-- Resin
 
-![image](https://github.com/user-attachments/assets/774037e2-edb8-45db-ac79-e93a7c50555f)
+![image](https://github.com/user-attachments/assets/2b1fd94c-ca77-4ccb-a625-6b63468b8a50)
 
-### Wheat Seeds Transmutation
+### Beetroot Seeds Transmutation
 
-Wheat Seeds can be transmuted into a [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage) - this requires the Wheat Seeds as a catalyst, and these items in the salt blocks:
+Beetroot Seeds can be transmuted into a [Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage).
 
-- Snowball
-- Spirit Bloom
-- Wooden Sword
-- Resin
-
-![image](https://github.com/user-attachments/assets/5dba75a6-1eb0-4251-8132-67ff8b5f4d36)
+![image](https://github.com/user-attachments/assets/68088983-20d6-46d7-8f6d-14e816dfe67a)
 
 ### Diamond Transmutation
 
-Diamond can be transmuted into a [Wisdom Gem](https://github.com/GrapeStudios/Hexalia/wiki/Wisdom-Gem) - this requires the Diamond as a catalyst, and these items in the salt blocks:
+A Diamond can be transmuted into a [Sage Pendant](https://github.com/GrapeStudios/Hexalia/wiki/Sage-Pendant).
 
-- Ghost Fern Powder
-- Spirit Bloom Powder
-- Bottle o' Enchanting
-- String
+![image](https://github.com/user-attachments/assets/be91c47f-5359-4e33-90c5-dc0a7d7db99c)
 
-![image](https://github.com/user-attachments/assets/0325dd67-deca-4290-8059-ab3c6797e086)
+### Poppy Transmutation
 
-Once all the items are placed (the items placed on the Salt block do not require any order), you have to right-click the [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
+A Poppy can be transmuted into a [Morphora](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/fab380d2-577b-4c2c-99d5-49b36b9a6869)
+![image](https://github.com/user-attachments/assets/c34e22dd-af4f-4d4c-b230-67f0339f339b)
+
+### Azure Bluet Transmutation
+
+An Azure Bluet can be transmuted into a [Grimshade](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
+
+![image](https://github.com/user-attachments/assets/55560852-8880-4583-90cd-9c1cba3eea84)
+
+### Kelp Transmutation
+
+A Kelp can be transmuted into a [Nautilite](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
+
+![image](https://github.com/user-attachments/assets/be146e7c-201b-4634-9521-6d9c18709cbb)
+
+### Oxeye Daisy Transmutation
+
+A Kelp can be transmuted into a [Windsong](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
+
+![image](https://github.com/user-attachments/assets/4569d857-1d45-44b1-aefe-00c93cce9a0b)
+
+### Lily of the Valley Transmutation
+
+A Lily of the Valley can be transmuted into a [Lunar Lily](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
+
+![image](https://github.com/user-attachments/assets/3f5a6d11-cbba-41a3-bce4-d71f9aa34019)
