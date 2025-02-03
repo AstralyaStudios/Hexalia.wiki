@@ -40,7 +40,7 @@ It can also be used to create a **Spicy Sandwich** along with Bread and `any coo
 
 ## Chillberries Bushes
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/c6af1c11-b2cf-42ed-b278-7e348edd1b90)
+![chillberry_bushes](https://github.com/user-attachments/assets/3f71d2f0-8ff2-4481-b80e-6c2fe5d80043)
 
 Chillberries grows from bushes that can be found in the **Taiga** and **Snowy Taiga** biomes. This item does not have a Feral version, and the berries can be planted to grow more **Chillberry Bushes**, though be careful not to walk through the bushes when it has berries as it can freeze you.
 
@@ -54,8 +54,9 @@ These berries can be combined with Sugar, Egg and Wheat in order to create a **C
 
 ## Saltsprout
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/7a955b24-5606-410f-9cfb-779b6493ba17)
+![saltsprout](https://github.com/user-attachments/assets/02fbe24d-b6ef-4114-91ef-50b063a85033)
 
 Saltsprout are plants that, as its name indicates, sprout from Salt in Salt Oasis. These can be crushed with a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) to obtain [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt).
 
-![image](https://github.com/user-attachments/assets/8a6fcaa4-793e-4393-84b2-d135537bde9d)
+![image](https://github.com/user-attachments/assets/4dcfceab-0c65-407d-8c31-bd683b7aa196)
+
