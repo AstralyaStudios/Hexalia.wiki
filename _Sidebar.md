@@ -2,7 +2,7 @@
 
 ### **Resources**
 
-[Magical Resources](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Flora-&-Fungi)
+[Magical Resources](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Resources)
 
 [Crops & Food](https://github.com/GrapeStudios/Hexalia/wiki/Crops-&-Food-Items)
 
