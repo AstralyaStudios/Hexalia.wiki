@@ -1,4 +1,4 @@
-The **Hex Focus** is the main tool a witch should use in their endeavors. This item will be the tool used to trigger many events on the mod, currently, it is needed to trigger a [Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) once all required items are placed.
+The **Hex Focus** is the main tool a witch should use in their endeavors. This item will be the tool used to trigger many events on the mod, currently, it is needed to trigger a [Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) once all required items are placed.
 
 This item is crafted using a `Stick`, any type of `Leaves Block` and `Amethyst Shard` by following this recipe:
 
