@@ -1,6 +1,6 @@
 Salt is a resource that can be found in the [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt_oasis) by mining Salt Blocks, or crushing [Saltsprout](https://github.com/GrapeStudios/Hexalia/wiki/Crops-&-Food-Items#saltsprout). 
 
-This item can be placed on the ground in order to offer items to a Ritual Table, part of the [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals) system.
+This item can be placed on the ground in order to offer items to a Ritual Table, part of the [Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) system.
 
 The Salt item can be replaced or used in any recipe with the common tag `salt_dusts`, as well as the `salt_blocks` tag.
  
