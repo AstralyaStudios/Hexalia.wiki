@@ -2,7 +2,9 @@
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/dcbf3c5e-19d5-45ba-a2b0-31b423051663)
 
-Spirit Blooms small flower can be found in the **Swamp** and **Mangrove Swamp** biome. It can be used to create **Spirit Bloom Powder**.
+Spirit Blooms small flower can be found in the **Swamp** and **Mangrove Swamp** biome. 
+
+It can be used to create **Spirit Powder**.
 
 
 ### Dreamshroom
@@ -10,13 +12,17 @@ Spirit Blooms small flower can be found in the **Swamp** and **Mangrove Swamp** 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/69fcdff7-35d8-4b33-beec-10f2aa829590)
 
 
-These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mushroom Fields** biomes. It can be used to create **Dreamshroom Paste**.
+These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mushroom Fields** biomes. 
+
+It can be used to create **Dreams Paste**.
 
 ### Siren Kelp
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/04913990-2c84-4fa5-a5da-4144f41582ef)
 
-These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. It can be used to create **Siren Kelp Paste**. 
+These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. 
+
+It can be used to create **Siren Paste**. 
 
 The kelp can be eaten and will grant you the **Water Breathing** effect for 10 seconds.
 
@@ -24,4 +30,6 @@ The kelp can be eaten and will grant you the **Water Breathing** effect for 10 s
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/7f9bb82b-eba9-49be-b123-b6ef964ba8ad)
 
-Ghost Fern are plants that exclusively grows in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Biomes) biome. It can be used to create **Ghost Fern Powder**.  
+Ghost Fern are plants that exclusively grows in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Biomes) biome.
+
+ It can be used to create **Ghost Powder**.  
