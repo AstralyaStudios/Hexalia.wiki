@@ -27,6 +27,8 @@
 
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
+[Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
+
 ### **Rituals**
 
 [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table)
@@ -52,7 +54,5 @@
 
 
 ### **Other**
-
-[Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
 
 [Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Farmer's-Delight-Compatibility)
