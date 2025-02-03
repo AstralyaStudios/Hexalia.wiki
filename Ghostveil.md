@@ -5,4 +5,4 @@ The **Ghostveil** is a chestplate that takes into the properties of Ghost Ferns 
 These are the notable features of this chestplate:
 * While equipped, as soon as the player sneaks, it will conceal the player from hostile mobs avoiding being a target.
 * Sneaking while wearing the chestplate slowly reduces its durability.
-* Has similar durability to Leather armor.
+* Has similar stats to Leather armor.
