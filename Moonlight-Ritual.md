@@ -22,6 +22,6 @@ Moon Berries are edible food items that can also be planted and grow from vines.
 
 ![image](https://github.com/user-attachments/assets/0850ce6b-b3e4-401c-900b-3234b7f6fb61)
 
-### Ritual Example
+### Example
 
 ![ritual_moon](https://github.com/user-attachments/assets/3e643da9-65fb-4e98-a059-f560213d6cf6)
