@@ -68,6 +68,8 @@
 
 [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou)
 
+[Trees](https://github.com/GrapeStudios/Hexalia/wiki/Trees)
+
 [Structures](https://github.com/GrapeStudios/Hexalia/wiki/Structures)
 
 ### **Other**
