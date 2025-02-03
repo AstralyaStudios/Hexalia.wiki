@@ -35,7 +35,7 @@
 
 [Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
 
-[Moonlight Rituals](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual)
+[Moonlight Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual)
 
 ### Equipment
 
