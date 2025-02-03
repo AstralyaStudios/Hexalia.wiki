@@ -6,7 +6,7 @@ The Mortar & Pestle item can be crafted using a Bowl and a Stone block.
 
 ## Crushed Plants
 
-Some of the [Magical Resources](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Resources) can be crushed using the Mortar and Pestle in a crafting grid.
+Some of the [Magical Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Herbs) can be crushed using the Mortar and Pestle in a crafting grid.
 
 ![image](https://github.com/user-attachments/assets/25554160-78a1-4b56-b114-3a87e6bea596) ![image](https://github.com/user-attachments/assets/d0abf2b0-6fba-4b5c-b010-a374ae44b77c) ![image](https://github.com/user-attachments/assets/9ef999cf-9842-406d-93f1-a20c2a451e2d) ![image](https://github.com/user-attachments/assets/eb17abac-0823-4d5f-a554-29d8b829e1b2)
 
