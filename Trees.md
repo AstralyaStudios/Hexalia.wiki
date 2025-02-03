@@ -11,3 +11,6 @@ This tree can be used to obtain [Tree Resin](https://github.com/GrapeStudios/Hex
 ![image](https://github.com/user-attachments/assets/8b1dce56-a842-4ce5-868e-057a3a3e5a90)
 
 Sometimes it can with a [Silk Worm Cocoon](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger#tree-resin) on its trunk.
+
+### Cottonwood Wooden Set 
+![image](https://github.com/user-attachments/assets/a7f5bab2-738c-44f9-8a6b-eba84fd9d264)
