@@ -1,6 +1,6 @@
 Hexalia adds decorative blocks that serves no particular purpose but to decorate your living space into a proper witch hut, as well as decorative flowers you can add to your own garden.
 
-There are other **decorative blocks** that can be exclusively found in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome.
+There are other **decorative blocks** that can be exclusively found in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou#decorative-blocks) biome.
 
 ### Henbane
 
