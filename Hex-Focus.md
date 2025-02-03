@@ -2,4 +2,8 @@ The **Hex Focus** is the main tool a witch should use in their endeavors. This i
 
 This item is crafted using a `Stick`, any type of `Leaves Block` and `Amethyst Shard` by following this recipe:
 
-![Hex Focus](https://github.com/GrapeStudios/Hexalia/assets/131641191/2efa5a54-2fa4-419a-9396-881b883c91a5)
+![image](https://github.com/user-attachments/assets/9c63e22b-b47d-4c22-97c7-cf252754abdd)
+
+This tool can be used for several interactions:
+* Change the appearance of [Brew Shelves](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
+* Turn Cobbled Deepslate or Deepslate into a [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table)
