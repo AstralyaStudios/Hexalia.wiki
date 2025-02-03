@@ -1,6 +1,6 @@
 Elemental Nodes are representation of each element, and can be used in rituals and other crafting recipes. 
 
-These items are transmuted from Amethyst Shards in a [[Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation) and other items related to the element.
+These items are transmuted from Amethyst Shards in a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)(https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation) and other items related to the element.
 
 ### Water Node
 
