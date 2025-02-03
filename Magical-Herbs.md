@@ -1,6 +1,3 @@
-What we consider in Hexalias Magical Resources, are the types of Flora and Fungi will spawn in some of the biomes of the game, that can be crushed in a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) in order to create [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
- in a [Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron) and other usages.
-
 ### Spirit Bloom
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/dcbf3c5e-19d5-45ba-a2b0-31b423051663)
