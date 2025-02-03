@@ -1,5 +1,7 @@
 Hexalia adds decorative blocks that serves no particular purpose but to decorate your living space into a proper witch hut, as well as decorative flowers you can add to your own garden.
 
+There are other **decorative blocks** that can be exclusively found in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome.
+
 ### Henbane
 
 The Henbane is a small flower that can be found in the `Plains` biome and can be used to obtain **Yellow Dye**.
@@ -26,6 +28,6 @@ The Candle Skull is a new light-source and decorative block that can be created 
 
 ## Parchment
 
-The Parchment is a decorative wall block that can be placed to decorate your living spaces. To create this block, you need **Stick**, **Paper** and a [Spirit Bloom](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Flora-&-Fungi#spirit-bloom)
+The Parchment is a decorative wall block that can be placed to decorate your living spaces. To create this block, you need **Stick**, **Paper** and a **Spirit Bloom**.
 
 ![parchment](https://github.com/user-attachments/assets/fbb8b3e2-a853-4e2a-904e-84be778ebac8)
