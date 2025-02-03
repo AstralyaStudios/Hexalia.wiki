@@ -1,7 +1,4 @@
-## Ritual of Transmutation
-
 The Ritual of Transmutation consumes items in the Ritual Braziers and infuses the properties of these items into the catalyst.
-
 
 ### Elemental Node Transmutation
 
