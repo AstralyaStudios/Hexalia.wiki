@@ -1,17 +1,33 @@
 The Infused Dirt & Infused Farmland blocks are special blocks that are infused with the properties of the Siren Kelp.
 
+### Infused Dirt
+
 The **Infused Dirt** block is crafted by combining 2 `Dirt` blocks and 2 `Siren Kelp` item.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/8ebc108a-a562-4602-96fe-0562dd6581dc)
+![image](https://github.com/user-attachments/assets/650bea93-d98d-4b7b-88f4-f234293cabc3)
+
+### Magical Herbs Planting
+
+You can plant [Magical Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Herbs) in the **Infused Dirt** block. When these herbs are applied bone-meal while planted on the block, you can "duplicate" them. 
+
+This is a great way to make sure you always have supplies of magical herbs.
+
+### Infused Farmland
 
 If you right-click this item with a `Hoe` it will then turn into an **Infused Farmland**.
 
-![Infused Farmland](https://github.com/GrapeStudios/Hexalia/assets/131641191/12fe5614-9d19-4a04-a380-8606f7e11e19)
+![farmland](https://github.com/user-attachments/assets/f15c60e2-422c-4107-8715-c75d52faca20)
 
-Crops planted in this soil do not require water sources to grow, and the soil won't turn back into Infused Dirt if water is not present.
+These are the characteristics of this new farmland block:
+* Crops planted in this soil do not require water sources and the soil won't turn back into Infused Dirt if water is not present.
+* You can step on top of the block but it won't destroy the crops.
+* It generates infused bubble particles if you step on it.
+* Right-clicking this block with a `Shovel` will turn it back into Infused Dirt.
 
-You can also step on top of the block but it won't destroy the crops plants, and only generate infused bubble particles.
+### Special Planting
 
-Sugar Canes can be planted on the block without water nearby.
+**Sugar Canes** can be planted on the block without water nearby.
 
-Right-clicking this block with a `Shovel` will turn it back into Infused Dirt.
+**Saltsprout** can be planted on the block bypassing its need for sand blocks.
+
+
