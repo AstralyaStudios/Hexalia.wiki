@@ -1,6 +1,6 @@
 ### Spirit Bloom
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/dcbf3c5e-19d5-45ba-a2b0-31b423051663)
+![Untitled-4](https://github.com/user-attachments/assets/2886d2b3-3039-4dcf-9982-274f568ed875)
 
 Spirit Blooms small flower can be found in the **Swamp** and **Mangrove Swamp** biome. 
 
@@ -9,8 +9,7 @@ It can be used to create **Spirit Powder**.
 
 ### Dreamshroom
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/69fcdff7-35d8-4b33-beec-10f2aa829590)
-
+![Untitled-3](https://github.com/user-attachments/assets/e03f8e98-2671-4d64-b32e-fc297e7b6cbd)
 
 These are mushrooms that can be found in the **Old Growth Pine Taiga** and **Mushroom Fields** biomes. 
 
@@ -18,7 +17,7 @@ It can be used to create **Dreams Paste**.
 
 ### Siren Kelp
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/04913990-2c84-4fa5-a5da-4144f41582ef)
+![Untitled-2](https://github.com/user-attachments/assets/570ca958-7728-4b4b-bc55-e89236919f73)
 
 These small kelp plants can be found in the bottom of the **Ocean** and **Deep Ocean** biomes. 
 
@@ -28,7 +27,7 @@ The kelp can be eaten and will grant you the **Water Breathing** effect for 10 s
 
 ### Ghost Fern
 
-![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/7f9bb82b-eba9-49be-b123-b6ef964ba8ad)
+![Untitled-1](https://github.com/user-attachments/assets/e4070941-2d4e-42c2-89e9-850a475a1500)
 
 Ghost Fern are plants that exclusively grows in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Biomes) biome.
 
