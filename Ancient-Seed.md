@@ -5,5 +5,5 @@ _In the past, witches used to grow **special weapons** using magical seeds; howe
 
 The **Ancient Seed** can be found in the `Jungle Pyramid` structure with a low chance, this item can also be found by a Sniffer when digging up.
 
-You can transmute this seed into a [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade) by preforming a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Rituals)
+You can transmute this seed into a [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade) by preforming a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation) 
 
