@@ -18,6 +18,7 @@
 
 [Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed)
 
+[Weather Idols](https://github.com/GrapeStudios/Hexalia/wiki/Weather-Idols)
 
 ### **Brewing**
 
