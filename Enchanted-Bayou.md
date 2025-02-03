@@ -37,3 +37,9 @@ Duckweed is a water plant that spawns frequently and serves as a decorative bloc
 ![hexed_bulrush](https://github.com/user-attachments/assets/eebeee5d-b52c-4602-8c59-5cb0cd31dfc8)
 
 The Hexed Bulrush is a water plant that spawns in shallow water. It serves as a decorative block.
+
+### Witchweed
+
+![witchweed](https://github.com/user-attachments/assets/2198e4ad-cb20-4276-890a-109c639aa304)
+
+The Witchweed is a flower that causes poison to the player if the player steps on it.
