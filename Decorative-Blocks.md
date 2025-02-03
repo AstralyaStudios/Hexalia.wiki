@@ -1,34 +1,31 @@
 Hexalia adds decorative blocks that serves no particular purpose but to decorate your living space into a proper witch hut, as well as decorative flowers you can add to your own garden.
 
-## Henbane
+### Henbane
 
 The Henbane is a small flower that can be found in the `Plains` biome and can be used to obtain **Yellow Dye**.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/ff73024f-26cb-4ce0-a54c-1e737ab4a00f)
+![henbane](https://github.com/user-attachments/assets/b05c4c98-ee6e-4580-bf82-5aa7c426c594)
+
+### Begonia
+
+The Henbane is a flower that can be found in the `Plains` biome and can be used to obtain **Pink Dye**.
+
+![begonia](https://github.com/user-attachments/assets/ae71225e-9822-461f-9d67-01dcdb647e2e)
+
+### Lavender
+
+The Lavender is a flower that can be found in the `Taiga` biome and can be used to obtain **Purple Dye**.
+
+![lavender](https://github.com/user-attachments/assets/4eaf3351-77f2-4db5-9275-0803e1724acc)
 
 ## Candle Skull
 
 The Candle Skull is a new light-source and decorative block that can be created using a **Candle** and a **Skull**. This block can be lighted using a **Flint & Steel** and can be put out by simply `right-clicking` the block.
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/15242c13-017d-41d7-820d-40d85adb6c01) 
-
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/3de945a4-eefa-418a-bfb6-0bdf991f4946)
+![candle_skull](https://github.com/user-attachments/assets/59c1edb8-f75d-4b0a-bb97-39f8ff4339f7)
 
 ## Parchment
 
 The Parchment is a decorative wall block that can be placed to decorate your living spaces. To create this block, you need **Stick**, **Paper** and a [Spirit Bloom](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Flora-&-Fungi#spirit-bloom)
 
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/e8f65c55-6a39-401f-bb43-a396799419c0)
-
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/87bdfa00-eb90-47f3-a2ac-e38318847da3)
-
-## Dreamcatcher
-
-The Dreamcatcher is another decorative wall black that can be placed in a vertical surface. You need **Sticks**, **String** and **Feathers** to create this block.
-
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/43695f28-131a-40b7-b34c-044fccf677ee)
-
-![image](https://github.com/GrapeStudios/Hexalia/assets/131641191/a42ad5e4-bdbc-433a-80ff-921cfb72f8cc)
-
-
-
+![parchment](https://github.com/user-attachments/assets/fbb8b3e2-a853-4e2a-904e-84be778ebac8)
