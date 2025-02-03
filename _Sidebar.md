@@ -64,6 +64,12 @@
 
 [Bogged Boots](https://github.com/GrapeStudios/Hexalia/wiki/Bogged-Boots)
 
+### **World Generation**
+
+[Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou)
+
+[Structures](https://github.com/GrapeStudios/Hexalia/wiki/Structures)
+
 ### **Other**
 
 [Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Farmer's-Delight-Compatibility)
