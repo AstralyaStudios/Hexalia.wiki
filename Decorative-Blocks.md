@@ -10,7 +10,7 @@ The Henbane is a small flower that can be found in the `Plains` biome and can be
 
 ### Begonia
 
-The Henbane is a flower that can be found in the `Plains` biome and can be used to obtain **Pink Dye**.
+The Begonia is a flower that can be found in the `Plains` biome and can be used to obtain **Pink Dye**.
 
 ![begonia](https://github.com/user-attachments/assets/ae71225e-9822-461f-9d67-01dcdb647e2e)
 
