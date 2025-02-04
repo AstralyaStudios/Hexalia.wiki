@@ -48,6 +48,8 @@
 
 [Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table)
 
+[Ritual Brazier](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Brazier)
+
 [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation)
 
 [Moonlight Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual)
