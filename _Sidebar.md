@@ -74,7 +74,7 @@
 
 ### **Entities**
 
-[Silk Moth](https://github.com/GrapeStudios/Hexalia/wiki/Silk Moth)
+[Silk Moth](https://github.com/GrapeStudios/Hexalia/wiki/Silk-Moth)
 
 ### **Other**
 
