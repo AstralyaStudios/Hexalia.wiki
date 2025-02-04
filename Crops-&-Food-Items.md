@@ -24,7 +24,7 @@ A harvested Mandrake can be used to make a new type of edible item, a **Mandrake
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/e853e4dd-5280-4f14-96d4-919e7afd8f2c)
 
-Wild Sunfire Tomatoes can be found in the **Savanna** biome. Breaking it gives you **Sunfire Tomato Seeds** which can be planted to obtain Sunfire Tomatoes. Just try to be careful as stepping on this plant temporarily sets you on fire.
+Wild Sunfire Tomatoes can be found in the **Savanna** biome as well as the [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). Breaking it gives you **Sunfire Tomato Seeds** which can be planted to obtain Sunfire Tomatoes. Just try to be careful as stepping on this plant temporarily sets you on fire.
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/d3e6e820-8c14-433a-87cb-1936a29be416)
 
@@ -52,7 +52,7 @@ These berries can be combined with Sugar, Egg and Wheat in order to create a **C
 
 ![saltsprout](https://github.com/user-attachments/assets/02fbe24d-b6ef-4114-91ef-50b063a85033)
 
-Saltsprout are plants that, as its name indicates, sprout from Salt in Salt Oasis. These can be crushed with a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) to obtain [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt) as well as other items.
+Saltsprout are plants that, as its name indicates, sprout in [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). These can be crushed with a [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle) to obtain [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt) as well as other items.
 
 ![image](https://github.com/user-attachments/assets/4dcfceab-0c65-407d-8c31-bd683b7aa196)
 
