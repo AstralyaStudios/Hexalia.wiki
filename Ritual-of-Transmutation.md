@@ -49,7 +49,7 @@ A Kelp can be transmuted into a [Nautilite](https://github.com/GrapeStudios/Hexa
 
 ### Oxeye Daisy Transmutation
 
-A Kelp can be transmuted into a [Windsong](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
+An Oxeye Daisy can be transmuted into a [Windsong](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants).
 
 ![image](https://github.com/user-attachments/assets/4569d857-1d45-44b1-aefe-00c93cce9a0b)
 
