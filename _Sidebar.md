@@ -72,6 +72,10 @@
 
 [Structures](https://github.com/GrapeStudios/Hexalia/wiki/Structures)
 
+### **Entities**
+
+[Silk Moth](https://github.com/GrapeStudios/Hexalia/wiki/Silk Moth)
+
 ### **Other**
 
 [Farmer's Delight Compat](https://github.com/GrapeStudios/Hexalia/wiki/Farmer's-Delight-Compatibility)
