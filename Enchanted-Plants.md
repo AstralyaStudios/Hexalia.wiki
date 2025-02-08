@@ -1,4 +1,4 @@
-Enchanted Plants is what we categorize plants that can be activated have certain interactions with the player or the world. These enchanted plants are obtained from transmuting plants in a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation).
+Enchanted Plants are plants that can be activated to interact with the player or the world in unique ways. These plants are obtained by transmuting regular plants through a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation).
 
 ### Morphora
 
@@ -28,7 +28,7 @@ The flower also has a small chance to spawn **Wither Roses** in the affected are
 
 ![nautilite](https://github.com/user-attachments/assets/1d588117-72d8-4b04-a101-f944c12eb545)
 
-The Nautilite is a kelp that grants **Conduit Power** to nearby players in radius of 16 blocks for a total duration of 2 minutes, during this duration, Guardians and Drowned will receive magic damage if they are in the radius. This kelp requires activation with right-click using a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
+The Nautilite is a kelp that grants **Conduit Power** to nearby players within a 16-block radius for a duration of 2 minutes. During this time, Guardians and Drowned within the radius will take magic damage. This kelp requires activation by right-clicking it with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
 
 While active, the Nautilite also removes Mining Fatigue from the player.
 
@@ -36,7 +36,7 @@ While active, the Nautilite also removes Mining Fatigue from the player.
 
 ![windsong](https://github.com/user-attachments/assets/e7fad9d8-54eb-4d55-99b6-dce2038d0182)
 
-The Windsong is a flower that creates a wind barrier in a 5x5 area that protects the player from projectiles coming from outside of the area. The projectiles are disregarded when they impact the wind barrier. This flower requires activation with right-click using a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
+The Windsong is a flower that creates a wind barrier in a 5×5 area, protecting the player from projectiles originating outside the barrier. Projectiles are nullified upon impact with the wind barrier. This flower requires activation by right-clicking it with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
 
 ### Lunar Lily
 
