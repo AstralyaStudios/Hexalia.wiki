@@ -9,7 +9,7 @@ The Enchanted Bayou is a magical biome filled with rare plants, trees and other 
 
 ### Nightshade Bush
 
-The Nightshade Bush is a flower that can be used to obtain **Purple Dye**.
+The Nightshade Bush is a flower that can be used to obtain **Black Dye**.
 
 ![nightshade](https://github.com/user-attachments/assets/28dc7eae-6a9d-4a9c-8b13-b5651a08832a)
 
