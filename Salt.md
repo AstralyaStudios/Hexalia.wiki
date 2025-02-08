@@ -2,7 +2,7 @@ Salt is a resource that can be found in the [Salt Oasis](https://github.com/Grap
 
 This item can be placed on the ground in order to offer items to a Ritual Table, part of the [Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table) system.
 
-The Salt item can be replaced or used in any recipe with the common tag `salt_dusts`, as well as the `salt_blocks` tag.
+The Salt item can be replaced or used in any recipe with the common tag `salt_dusts`/`salt`, as well as the `salt_blocks` tag.
  
 ## Usages
 
