@@ -1,8 +1,9 @@
-Magical Herbs is what we categorize the type of plant and fungi that can be used in a Mortar & Pestle to obtain refined resources used in brewing and rituals. 
+Magical Herbs are plants and fungi that can be used in a Mortar & Pestle to obtain refined resources for brewing and rituals.
 
-These herbs spawn in different biomes and all of them spawns in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome.
 
-Magical Herbs can be planted and further harvested using an [Infused Dirt](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland#magical-herbs-planting)
+These herbs spawn in various biomes, with all of them also spawning in [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome.
+
+Magical Herbs can be planted and harvested using [Infused Dirt](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland#magical-herbs-planting)
 
 ### Spirit Bloom
 
