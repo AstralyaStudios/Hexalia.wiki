@@ -24,7 +24,7 @@ A harvested Mandrake can be used to make a new type of edible item, a **Mandrake
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/e853e4dd-5280-4f14-96d4-919e7afd8f2c)
 
-Wild Sunfire Tomatoes can be found in the **Savanna** biome as well as the [[Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis)](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). Breaking them gives you **Sunfire Tomato Seeds**, which can be planted to grow Sunfire Tomatoes. Be cautious, as stepping on this plant will temporarily set you on fire.
+Wild Sunfire Tomatoes can be found in the **Savanna** biome as well as the [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). Breaking them gives you **Sunfire Tomato Seeds**, which can be planted to grow Sunfire Tomatoes. Be cautious, as stepping on this plant will temporarily set you on fire.
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/d3e6e820-8c14-433a-87cb-1936a29be416)
 
