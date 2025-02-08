@@ -1,16 +1,16 @@
-Some plants considered as crops can be found in some of the biomes of the game, most of them are considered **Wild** and only after breaking them to obtain its seeds it can be planted for a more tamed version that can yield resources.
+Some plants considered as crops can be found in various biomes of the game. Most of them are classified as wild and can only be cultivated after breaking them to obtain seeds, allowing for a tamed version that yields resources.  
 
-In Hexalia, we consider crops as the plants that can either be harvested in its wild version to obtain seeds, or planting themselves on certain blocks.
+In Hexalia, crops are defined as plants that can either be harvested in their wild form to obtain seeds or obtained naturally from their blocks.
 
 ## Wild Mandrake
 
 ![FMandrake](https://github.com/GrapeStudios/Hexalia/assets/131641191/c38dc585-013b-401f-86a1-9bddc1affaa1)
 
-Wild Mandrakes can be found in the **Forest** and **Birch Forest** biomes. Breaking it gives you **Mandrake Seeds** which can be planted to obtain Mandrakes.
+Wild Mandrakes can be found in the **Forest** and **Birch Forest** biomes. Breaking them gives you **Mandrake Seeds**, which can be planted to grow Mandrakes.
 
 ![Mandrakess](https://github.com/GrapeStudios/Hexalia/assets/131641191/ff4fc311-b59f-48d4-8c8d-7c8ef7c4a696)
 
-Planting these seeds in Farmland allows you to grow your own tamed version of a Mandrake plant, which yield resources. Though be careful when breaking the block, because it can scream and stun you if you are not wearing [Earplugs](https://github.com/GrapeStudios/Hexalia/wiki/Equipment#earplugs)
+Planting these seeds in farmland allows you to grow a tamed version of the Mandrake plant, which yields resources. However, be careful when breaking the plant, as it can scream and stun you if you are not wearing Earplugs. [Earplugs](https://github.com/GrapeStudios/Hexalia/wiki/Equipment#earplugs)
 
 ### Mandrake
 
@@ -24,7 +24,7 @@ A harvested Mandrake can be used to make a new type of edible item, a **Mandrake
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/e853e4dd-5280-4f14-96d4-919e7afd8f2c)
 
-Wild Sunfire Tomatoes can be found in the **Savanna** biome as well as the [Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). Breaking it gives you **Sunfire Tomato Seeds** which can be planted to obtain Sunfire Tomatoes. Just try to be careful as stepping on this plant temporarily sets you on fire.
+Wild Sunfire Tomatoes can be found in the **Savanna** biome as well as the [[Salt Oasis](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis)](https://github.com/GrapeStudios/Hexalia/wiki/Structures#salt-oasis). Breaking them gives you **Sunfire Tomato Seeds**, which can be planted to grow Sunfire Tomatoes. Be cautious, as stepping on this plant will temporarily set you on fire.
 
 ![337106140-6498aadb-3de5-4785-b670-bb69fc283b78](https://github.com/user-attachments/assets/d3e6e820-8c14-433a-87cb-1936a29be416)
 
