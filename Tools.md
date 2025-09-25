@@ -32,7 +32,7 @@ A fundamental tool for alchemical preparation, the Mortar and Pestle allows you 
 A simple yet specialized cutting tool designed for precise harvesting of natural resources. The Stone Dagger has a maximum durability of 16 uses.
 
 **Functions:**
-- **Resin Harvesting:** Right-click on Dark Oak Trees or Cottonwood Trees to extract Tree Resin (converts the block to a stripped log)
+- **Resin Harvesting:** Right-click on Dark Oak Trees or [Cottonwood Trees](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#natural-world-generation) to extract Tree Resin (converts the block to a stripped log)
 - **Ritual Brazier Crafting:** Sneak and right-click on any planks block to create a Ritual Brazier.
 
 ## Sage Pendant
