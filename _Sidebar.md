@@ -27,7 +27,7 @@
 [Enchanted Plants](https://github.com/AstralyaStudios/Hexalia/wiki/Enchanted-Plants)
 
 
-### **Items**
+### **Content**
 
 [Tools](https://github.com/AstralyaStudios/Hexalia/wiki/Tools)
 
