@@ -1,19 +1,22 @@
-Hexalia adds a few structures that can be found in certain biomes.
+![image](https://github.com/user-attachments/assets/3ceec5db-c0c0-4e30-b5a3-4db8017c07e4)
 
-## Bayou Hut
+# Herbalist Hut
 
-![image](https://github.com/user-attachments/assets/0b91fa99-778b-446d-aff1-2913f704fe6e)
+A mysterious structure found hidden within **Swamp** and **Mangrove Swamp** biomes, the Herbalist Hut appears to be the abandoned workplace of a witch who specialized in botanical magic and alchemical research.
 
-The Bayou Hut is a small hut found in the [Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou) biome. It contains a chest that has several items related to Hexalia, such as **Spirit Powder**, **Amethyst** or **Rustic Bottles**. 
+## Structure Description
+The hut is a small, weathered wooden building constructed from swamp-appropriate materials, often partially concealed by dense vegetation and overhanging trees. The structure features:
+- A rustic wooden cabin with a moss-covered floor
+- Surrounding infused dirt containing various herbs or crops
 
-The structure also has a **Small Cauldron** and a **Rustic Oven** in its interior.
+## Contents & Loot
+The Herbalist Hut serves as an excellent early-game source for Hexalia's magical resources. Explorers may find:
 
-![image](https://github.com/user-attachments/assets/db26cc73-4210-47a0-90e5-f384b96e694c)
+- Multiple varieties of **Core Herbs** (Spirit Bloom, Ghost Fern, etc.)
+- **Wild Crops** ready for harvesting and seed collection
+- Rare magical flora not commonly found in the wild
 
-The backyard has a herb farm, in which you can find **Nightshade Bushes**, **Spirit Blooms** and **Infused Dirt/Farmland**
+## Significance
+The Herbalist Hut provides newcomers to witchcraft with essential starting materials and demonstrates practical herb cultivation techniques. The structure often contains just enough resources to begin experimenting with basic rituals and brews, making it a valuable find for aspiring witches looking to establish their own magical practice.
 
-## Salt Oasis
-
-![image](https://github.com/user-attachments/assets/18c39afb-b002-4dd5-adf2-fbd119a5df42)
-
-The Salt Oasis is a structure found in the desert, it consist of a small oasis of water in which you can find **Salt Blocks**. The Oasis also hosts plants that grows in arid biomes such as **Wild Sunfire Tomatoes** and **Saltsprout**.
+The hut's location in swamps suggests a connection to water magic and the natural abundance of mystical flora found in these humid environments.
