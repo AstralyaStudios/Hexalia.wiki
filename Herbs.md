@@ -12,7 +12,7 @@ All herbs, except for the Witchweed, can be obtained by using a **[Mutavis](http
 
 ## Core Herbs (Prime Resources)
 
-These four herbs are the backbone of advanced crafting. They are primarily processed using a **Mortar and Pestle** to create potent powders and pastes used in brewing and rituals.
+These four herbs are the backbone of advanced crafting. They are primarily processed using a [Mortar and Pestle](https://github.com/AstralyaStudios/Hexalia/wiki/Tools#mortar-and-pestle) to create potent powders and pastes used in brewing and rituals.
 
 | Herb Name | Biome | Refined Product | Primary Use |
 | :--- | :--- | :--- | :--- |
