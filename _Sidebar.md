@@ -36,10 +36,6 @@
 
 [Blocks](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks)
 
-### **Brewing**
-
-[Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
-
 ### Equipment
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
