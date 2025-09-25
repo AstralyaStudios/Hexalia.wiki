@@ -33,7 +33,7 @@
 
 [Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
 
-[Weather Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Weather-Idols)
+[Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Idols)
 
 ### **Blocks**
 
