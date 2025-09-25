@@ -1,5 +1,7 @@
 # Idols
 
+![Idols](https://github.com/user-attachments/assets/df6db75a-0852-4b2e-9f14-fcc79888ca0c)
+
 Idols are powerful magical artifacts capable of influencing weather patterns and cleansing cursed items. Each idol is crafted from a base Silk Idol combined with specific elemental components.
 
 ## Base Crafting: The Silk Idol
