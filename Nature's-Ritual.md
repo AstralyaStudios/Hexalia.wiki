@@ -2,6 +2,15 @@
 
 The **Ritual Table** is an advanced magical crafting station used to perform complex transmutation rituals. Unlike simple crafting recipes, rituals require careful setup, multiple components, and agricultural resources.
 
+**TL;DR: Natural Ritual System**
+
+The Ritual Table is a complex crafting station that transforms items using a ritual. To use it:
+1.  **Setup:** Place the table with four braziers exactly two blocks away in each cardinal direction (N, S, E, W).
+2.  **Requirements:** You need a "Hex Focus" to activate it, salt to consecrate each brazier, and at least 8 fully grown crops nearby.
+3.  **Process:** Put a base item on the table, load the correct recipe ingredients into the braziers, consecrate them with salt, and activate with the Hex Focus.
+4.  **Cost:** A successful ritual consumes the ingredients and the salt, and **resets all nearby mature crops to seedlings** for power.
+5.  **Failure:** The ritual fails if the setup is wrong, ingredients are incorrect, crops are insufficient, or you interrupt it.
+
 ## Setup Requirements
 
 ### Basic Components
