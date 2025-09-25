@@ -8,7 +8,7 @@ The **Censer** is a block that burns combinations of magical herbs to produce po
 ### How to Use the Censer
 
 1.  **Place the Censer** in your desired location.
-2.  **Add Two Herbs:** Right-click the unlit Censer with two different herb items. The order does not matter.
+2.  **Add Two Herbs:** Right-click the unlit Censer with two different [Core Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs#core-herbs-prime-resources) items. The order does not matter.
 3.  **Ignite:** Use a Flint and Steel on the Censer to light it. It will only light if a valid herb combination is inside.
 4.  **Effect Active:** Once lit, the Censer will emit smoke particles and apply its effect to all entities within its radius for several minutes.
 5.  **Extinguish:** Use a Shovel on the lit Censer to put it out early. The herbs are consumed upon lighting and cannot be retrieved.
