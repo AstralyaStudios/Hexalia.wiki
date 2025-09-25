@@ -46,10 +46,6 @@
 
 ### **Brewing**
 
-[Small Cauldron](https://github.com/GrapeStudios/Hexalia/wiki/Small-Cauldron)
-
-[Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
-
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
 
