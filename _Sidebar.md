@@ -37,8 +37,6 @@
 
 [Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
 
-[Ancient Seed](https://github.com/GrapeStudios/Hexalia/wiki/Ancient-Seed)
-
 [Weather Idols](https://github.com/GrapeStudios/Hexalia/wiki/Weather-Idols)
 
 ### **Blocks**
@@ -56,10 +54,8 @@
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
-
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
-[Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
 
 ### Equipment
 
