@@ -1,5 +1,3 @@
-# Brews
-
 ## Recipe Table Summary
 
 | Brew Name | Ingredient 1 | Ingredient 2 | Ingredient 3 | XP | Brew Time |
