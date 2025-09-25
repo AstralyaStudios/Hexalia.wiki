@@ -10,6 +10,8 @@
 | **Brew of Daybloom** | Galeberries | Sunfire Tomato | Spirit Powder | 5 | 175 |
 | **Brew of Arachnid Grace** | Dream Paste | Spider Eye | Black Dye | 5 | 175 |
 
+Brews can be stored in the [Shelf](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#shelf) block.
+
 ## Brew Effects
 
 ![Brews](https://github.com/user-attachments/assets/a0567248-cce1-460f-978c-1d61f2f1f9dc)
