@@ -2,7 +2,7 @@
 
 | Brew Name | Ingredient 1 | Ingredient 2 | Ingredient 3 | XP | Brew Time |
 |-----------|--------------|--------------|--------------|----|-----------|
-| **Brew of Bloodlust** | Beef | Siren Paste | Saltspout | 5 | 175 |
+| **Brew of Bloodlust** | Beef | Siren Paste | Saltsprout | 5 | 175 |
 | **Brew of Spikeskin** | Cactus | Mandrake | Ghost Powder | 5 | 175 |
 | **Brew of Slimewalker** | Slime Ball | Feather | Spider Eye | 5 | 175 |
 | **Brew of Homestead** | Ender Pearl | Tree Resin | Spirit Powder | 5 | 175 |
