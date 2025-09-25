@@ -1,4 +1,7 @@
-# Celestial Infusion System
+
+![Celestial Infusion](https://github.com/user-attachments/assets/bfd02fca-53a6-45d9-96fe-fdc6419a60c7)
+
+***
 
 The **Celestial Infusion** is a magical process that uses **Ritual Braziers** to transform items using celestial energy. This system offers a simpler alternative to full ritual table ceremonies, requiring only celestial blooms and a single brazier.
 
