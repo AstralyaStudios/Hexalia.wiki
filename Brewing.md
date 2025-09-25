@@ -1,4 +1,7 @@
-# Brewing
+
+![Herbs](https://github.com/user-attachments/assets/d8fb0bf5-c707-47a0-b2e7-99e1e3bab2ae)
+
+***
 
 The **Small Cauldron** is a brewing station that allows players to create magical concoctions through a heating and brewing process. This system provides a more complex crafting interface compared to simple crafting tables, requiring specific ingredients and heat sources.
 
