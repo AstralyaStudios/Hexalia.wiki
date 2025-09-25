@@ -10,7 +10,7 @@
 
 [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt)
 
-[Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes)
+[Additional Resources](https://github.com/GrapeStudios/Hexalia/wiki/Additional-Resources)
 
 ### **Core Mechanics**
 
