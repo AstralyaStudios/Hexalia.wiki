@@ -24,6 +24,8 @@
 
 ### **Items**
 
+[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
+
 [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 
 [Mortar and Pestle](https://github.com/GrapeStudios/Hexalia/wiki/Mortar-and-Pestle)
@@ -50,7 +52,6 @@
 
 [Rustic Oven](https://github.com/GrapeStudios/Hexalia/wiki/Rustic-Oven)
 
-[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
 
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
