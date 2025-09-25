@@ -18,7 +18,7 @@ To know more about the recipes and each effect, check out [Brews](https://github
 ## Functional Requirements
 
 ### Brewing Prerequisites
-1. **Heat Source**: The cauldron must be heated. The **Rustic Oven** block has been designed for this.
+1. **Heat Source**: The cauldron must be heated. The [Rustic Oven](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#rustic-oven) block has been designed for this.
 2. **Valid Recipe**: Ingredients must match a registered `SmallCauldronRecipe`
 3. **Empty Output**: Output slot must have space for the result
 4. **Bottle Present**: A Rustic Bottle must be in the bottle slot
