@@ -9,6 +9,7 @@ Enchanted Plants are mystical flora obtained through a [Nature's Ritual](https:/
 
 ### Morphora
 - **Effect:** Mutates nearby blocks using the [Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation) mechanic
+- **Activation:** Right-click with a [Mutavis](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation#how-mutation-works)
 
 ### Grimshade
 - **Effect:** Transforms nearby Skeletons into Wither Skeletons, Skeleton Skulls into Wither Skeleton Skulls and Candle Skulls into Wither Candle Skulls.
