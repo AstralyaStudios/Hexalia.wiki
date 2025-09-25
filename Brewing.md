@@ -2,12 +2,15 @@
 
 The **Small Cauldron** is a brewing station that allows players to create magical concoctions through a heating and brewing process. This system provides a more complex crafting interface compared to simple crafting tables, requiring specific ingredients and heat sources.
 
+To know more about the recipes and each effect, check out [Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews).
+
 ## Technical Specifications
 
 ### Block Entity Components
 - **Item Slots**: 5 total slots (3 input, 1 output, 1 bottle)
 - **Processing Time**: Variable brewing time (default: 175 ticks)
 - **Experience System**: Grants XP to the last interacting player upon completion
+- Ingredients can be placed in any of the three input slots (order doesn't matter)
 
 ## Functional Requirements
 
