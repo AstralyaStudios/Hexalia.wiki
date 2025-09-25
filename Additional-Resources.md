@@ -21,8 +21,8 @@ All nodes are crafted by transmuting an **Amethyst Shard** with one plant and on
 Tree Resin is a sticky, aromatic substance harvested from specific trees in the world.
 
 ### Obtaining
-- **Source:** Harvested from **Dark Oak Logs**
-- **Method:** Use any tool on Dark Oak logs to extract resin, however, that turns the logs into Stripped Logs.
+- **Source:** Harvested from **Dark Oak Logs** or **Cottonwood Logs**
+- **Method:** Use a [Stone Dagger](https://github.com/AstralyaStudios/Hexalia/wiki/Tools#stone-dagger) on the logs to extract resin, however, that turns the logs into Stripped Logs.
 
 ### Usage
 - **Brewing:** Essential ingredient for the [Brew of Homestead](https://github.com/AstralyaStudios/Hexalia/wiki/Brews#brew-of-homestead)
