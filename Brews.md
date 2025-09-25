@@ -1,4 +1,4 @@
-# Brewing Recipes
+# Brews
 
 ## Recipe Table Summary
 
