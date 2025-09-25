@@ -30,19 +30,13 @@
 
 [Tools](https://github.com/AstralyaStudios/Hexalia/wiki/Tools)
 
+[Equipment](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment)
+
 [Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
 
 [Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Idols)
 
 [Blocks](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks)
-
-### Equipment
-
-[Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
-
-[Ghostveil](https://github.com/GrapeStudios/Hexalia/wiki/Ghostveil)
-
-[Bogged Boots](https://github.com/GrapeStudios/Hexalia/wiki/Bogged-Boots)
 
 ### **World Generation**
 
