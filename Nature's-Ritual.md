@@ -1,4 +1,7 @@
-# Nature's Ritual
+
+![Herbs](https://github.com/user-attachments/assets/57d27f3d-6ae8-45eb-9a44-e8940c5dffc5)
+
+***
 
 The **Ritual Table** is an advanced magical crafting station used to perform complex transmutation rituals. Unlike simple crafting recipes, rituals require careful setup, multiple components, and agricultural resources.
 
