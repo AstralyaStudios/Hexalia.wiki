@@ -43,3 +43,7 @@
 ### **Entities**
 
 [Silk Moth](https://github.com/GrapeStudios/Hexalia/wiki/Silk-Moth)
+
+### **Technical**
+
+[Configuration](https://github.com/GrapeStudios/Hexalia/wiki/Configuration)
