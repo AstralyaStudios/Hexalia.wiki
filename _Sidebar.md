@@ -1,5 +1,7 @@
 [Home](https://github.com/GrapeStudios/Hexalia/wiki)
 
+## Core Mechanics
+
 ### **Resources**
 
 [Magical Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Herbs)
@@ -9,6 +11,14 @@
 [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt)
 
 [Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes)
+
+### **Systems**
+
+[Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation)
+
+[Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual)
+
+[Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
 
 ### **Items**
 
@@ -43,16 +53,6 @@
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
 
 [Effects](https://github.com/GrapeStudios/Hexalia/wiki/Effects)
-
-### **Rituals**
-
-[Ritual Table](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Table)
-
-[Ritual Brazier](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-Brazier)
-
-[Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation)
-
-[Moonlight Ritual](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual)
 
 ### Equipment
 
