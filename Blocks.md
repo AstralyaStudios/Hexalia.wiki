@@ -37,6 +37,16 @@ Special agricultural blocks infused with the magical properties of Siren Kelp.
 - **Nightshade Bush:** Yields Black Dye for dark decorative schemes
 - **Pale Mushroom:** A decorative fungus that emits a soft, ambient light
 
-### Unique Decorations
+## Unique Decorations
 - **Candle Skull:** Created with a Candle and any Skull. Can be lit with Flint & Steel and extinguished by right-clicking
 - **Wither Candle Skull:** A variant using a Wither Skeleton Skull that emits eerie blue fire
+
+## Natural World Generation
+
+**Cottonwood Tree**
+
+Found frequently in the Swamp biome. These distinctive trees feature Cottonwood Catkins that yield String when broken. Like Dark Oak trees, Cottonwood trees can be tapped for Tree Resin using a Stone Dagger. Occasionally, Silk Worm Cocoons can be found naturally spawning on their trunks.
+
+**Willow Tree**
+
+Commonly appears in the Mangrove Swamp biome. Willow Trees are characterized by their sweeping branches and unique Mossy Willow Logs that generate naturally in the lower sections of the tree, adding to their ancient appearance.
