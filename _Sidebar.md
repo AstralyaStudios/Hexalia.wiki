@@ -20,6 +20,8 @@
 
 [Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
 
+[Brewing](https://github.com/AstralyaStudios/Hexalia/wiki/Brewing)
+
 ### **Items**
 
 [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
