@@ -1,45 +1,36 @@
-Enchanted Plants are plants that can be activated to interact with the player or the world in unique ways. These plants are obtained by transmuting regular plants through a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation).
+
+![Enchanted Plants](https://github.com/user-attachments/assets/88d84850-f2e2-491b-9611-a837d928f390)
+
+***
+
+Enchanted Plants are mystical flora obtained through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual). Unlike regular plants used in crafting, these plants can be activated to create powerful environmental effects and interact with the world in unique ways.
+
+## Plant Abilities
 
 ### Morphora
-
-![morphora](https://github.com/user-attachments/assets/8ff152f4-fca9-482a-bcbf-59241ce7c6f3)
-
-The Morphora is a flower that turns blocks in a 9x9 area underneath the flower into other blocks. Here is the current list of morphs:
-* Magma Block > Lava
-* Snow Block > Packed Ice
-* Soul Sand > Soul Soil
-* Dirt > Podzol
-* Sand > Red Sand
-* Diorite > Granite
-* Granite > Andesite
-* Andesite > Diorite
-* Ice > Blue Ice
-* Blackstone > Calcite
+- **Effect:** Mutates nearby blocks using the [Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation) mechanic
 
 ### Grimshade
-
-![grimshade](https://github.com/user-attachments/assets/5767c348-7388-4172-b5d5-6a42f7338fda)
-
-The Grimshade is a flower bush that turns nearby Skeletons into Wither Skeletons, and Skeletons Skulls (placed or dropped) into Wither Skeleton Skulls. This flower requires activation with right-click using a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
-
-The flower also has a small chance to spawn **Wither Roses** in the affected area when activated.
+- **Effect:** Transforms nearby Skeletons into Wither Skeletons, Skeleton Skulls into Wither Skeleton Skulls and Candle Skulls into Wither Candle Skulls.
+- **Bonus:** Small chance to spawn Wither Roses in the affected area
+- **Activation:** Right-click with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 
 ### Nautilite
-
-![nautilite](https://github.com/user-attachments/assets/1d588117-72d8-4b04-a101-f944c12eb545)
-
-The Nautilite is a kelp that grants **Conduit Power** to nearby players within a 16-block radius for a duration of 2 minutes. During this time, Guardians and Drowned within the radius will take magic damage. This kelp requires activation by right-clicking it with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
-
-While active, the Nautilite also removes Mining Fatigue from the player.
+- **Effect:** Grants **Conduit Power** to players within a 16-block radius for 2 minutes
+- **Combat:** Damages Guardians and Drowned in the area
+- **Utility:** Removes Mining Fatigue from affected players
+- **Activation:** Right-click with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 
 ### Windsong
+- **Effect:** Creates a 5×5 wind barrier that nullifies incoming projectiles
+- **Activation:** Right-click with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 
-![windsong](https://github.com/user-attachments/assets/e7fad9d8-54eb-4d55-99b6-dce2038d0182)
+### Astrylis
+- **Effect:** Periodically applies bonemeal to nearby crops and saplings for 2 minutes
+- **Activation:** Right-click with a [Celestial Crystal](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual#moon-crystal)
 
-The Windsong is a flower that creates a wind barrier in a 5×5 area, protecting the player from projectiles originating outside the barrier. Projectiles are nullified upon impact with the wind barrier. This flower requires activation by right-clicking it with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
-
-### Lunar Lily
-
-![lunar_lily](https://github.com/user-attachments/assets/ff13f3b9-3afc-4281-909a-e550f37e139c)
-
-A Lunar Lily is a flower that can be fed a [Moon Crystal](https://github.com/GrapeStudios/Hexalia/wiki/Moonlight-Ritual#moon-crystal) during the night to activate it. While active, the Lunar Lily will periodically apply bonemeal to nearby **crops** and **saplings** for a 2 minutes.
+## Important Notes
+- Most enchanted plants require a **Hex Focus** for activation
+- Effects are temporary and have limited durations
+- Strategic placement maximizes their effectiveness
+- These plants are meant for direct use, not as crafting ingredients
