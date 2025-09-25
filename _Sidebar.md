@@ -14,13 +14,13 @@
 
 ### **Core Mechanics**
 
-[Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation)
+[Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
 
 [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual)
 
-[Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
-
 [Brewing](https://github.com/AstralyaStudios/Hexalia/wiki/Brewing)
+
+[Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation)
 
 [Censer](https://github.com/AstralyaStudios/Hexalia/wiki/Censer)
 
