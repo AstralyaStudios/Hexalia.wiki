@@ -7,6 +7,12 @@ Hexalia introduces a variety of functional and decorative blocks that enhance bo
 ### Dreamcatcher
 A protective block that safeguards against phantom attacks. When placed, it burns any phantoms within a 16-block radius. The Dreamcatcher harnesses the properties of a **Fire Node** to create this protective aura, making it essential for safe nighttime exploration and base defense.
 
+### Shelf
+A specialized storage block designed specifically for potions and magical brews. Each Shelf contains multiple slots, with each slot capable of holding up to 6 bottles of any brew. Perfect for organizing your alchemical creations and keeping your potion collection neatly displayed and easily accessible.
+
+### Rustic Oven
+A functional heating block used in magical cooking and brewing. The Rustic Oven serves as a heat source for small cauldrons, allowing you to gently warm mixtures and concoctions. Its controlled heating makes it ideal for delicate brewing processes that require precise temperature management.
+
 ### Infused Dirt & Farmland
 Special agricultural blocks infused with the magical properties of Siren Kelp.
 
