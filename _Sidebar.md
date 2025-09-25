@@ -4,7 +4,7 @@
 
 ### **Resources**
 
-[Magical Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Magical-Herbs)
+[Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Herbs)
 
 [Crops & Food](https://github.com/GrapeStudios/Hexalia/wiki/Crops-&-Food-Items)
 
