@@ -1,16 +1,16 @@
-[Home](https://github.com/GrapeStudios/Hexalia/wiki)
+[Home](https://github.com/AstralyaStudios/Hexalia/wiki)
 
 ## Hexalia
 
 ### **Resources**
 
-[Herbs](https://github.com/GrapeStudios/Hexalia/wiki/Herbs)
+[Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs)
 
-[Crops](https://github.com/GrapeStudios/Hexalia/wiki/Crops)
+[Crops](https://github.com/AstralyaStudios/Hexalia/wiki/Crops)
 
-[Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt)
+[Salt](https://github.com/AstralyaStudios/Hexalia/wiki/Salt)
 
-[Additional Resources](https://github.com/GrapeStudios/Hexalia/wiki/Additional-Resources)
+[Additional Resources](https://github.com/AstralyaStudios/Hexalia/wiki/Additional-Resources)
 
 ### **Core Mechanics**
 
@@ -24,16 +24,16 @@
 
 [Censer](https://github.com/AstralyaStudios/Hexalia/wiki/Censer)
 
-[Enchanted Plants](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants)
+[Enchanted Plants](https://github.com/AstralyaStudios/Hexalia/wiki/Enchanted-Plants)
 
 
 ### **Items**
 
-[Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
+[Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
 
-[Stone Dagger](https://github.com/GrapeStudios/Hexalia/wiki/Stone-Dagger)
+[Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Idols)
 
-[Weather Idols](https://github.com/GrapeStudios/Hexalia/wiki/Weather-Idols)
+[Weather Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Weather-Idols)
 
 ### **Blocks**
 
