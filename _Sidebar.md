@@ -1,6 +1,6 @@
 [Home](https://github.com/GrapeStudios/Hexalia/wiki)
 
-## Core Mechanics
+## Hexalia
 
 ### **Resources**
 
@@ -24,6 +24,9 @@
 
 [Censer](https://github.com/AstralyaStudios/Hexalia/wiki/Censer)
 
+[Enchanted Plants](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants)
+
+
 ### **Items**
 
 [Brews](https://github.com/GrapeStudios/Hexalia/wiki/Brews)
@@ -40,7 +43,6 @@
 
 ### **Blocks**
 
-[Enchanted Plants](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Plants)
 
 [Dreamcatcher](https://github.com/GrapeStudios/Hexalia/wiki/Dreamcatcher)
 
