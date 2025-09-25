@@ -1,4 +1,7 @@
-## Crops
+
+![Crops](https://github.com/user-attachments/assets/40a1a050-6872-4a91-afd1-029aa61f2da8)
+
+***
 
 Various unique plants can be found in biomes across the world. They are essential for creating powerful food items and providing resources for rituals. These crops are categorized into two groups: Wild Crops, which must be found and cultivated from seeds, and Specialized Crops, which have unique growth mechanics or sources.
 
