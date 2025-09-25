@@ -29,9 +29,9 @@
 
 ### **Items**
 
-[Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
+[Tools](https://github.com/AstralyaStudios/Hexalia/wiki/Tools)
 
-[Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Idols)
+[Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
 
 [Weather Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Weather-Idols)
 
@@ -56,10 +56,6 @@
 ### Equipment
 
 [Kelpweave Blade](https://github.com/GrapeStudios/Hexalia/wiki/Kelpweave-Blade)
-
-[Rabbage](https://github.com/GrapeStudios/Hexalia/wiki/Rabbage)
-
-[Sage Pendant](https://github.com/GrapeStudios/Hexalia/wiki/Sage-Pendant)
 
 [Ghostveil](https://github.com/GrapeStudios/Hexalia/wiki/Ghostveil)
 
