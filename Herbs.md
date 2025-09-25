@@ -1,4 +1,7 @@
-## Herbs
+
+![Herbs](https://github.com/user-attachments/assets/3b8cb44e-28f3-4288-a611-7896de100b78)
+
+***
 
 Herbs are magical flora found throughout the world, serving as the foundational components for Hexalia's rituals, brews, and infusions. They are categorized into two main groups: Core Herbs, which are refined into essential pastes and powders, and Specialized Herbs, which have unique independent uses.
 
