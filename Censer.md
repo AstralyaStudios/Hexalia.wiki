@@ -1,4 +1,7 @@
-## Censer Block
+
+![Censer](https://github.com/user-attachments/assets/50410110-33f7-439f-af5d-6b1a3582e266)
+
+***
 
 The **Censer** is a block that burns combinations of magical herbs to produce powerful area-of-effect auras. When lit, it consumes two herbs and creates an effect in a radius around it for a duration.
 
