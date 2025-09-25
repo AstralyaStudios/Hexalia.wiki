@@ -1,6 +1,8 @@
 # Elemental Nodes
 
-Elemental Nodes are crystallized representations of the four classical elements, used as components. Each node is created through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual) at the Ritual Table.
+![Elemental Nodes](https://github.com/user-attachments/assets/1ae3e2c4-8dbc-4a47-ab46-e5eeec4abda8)
+
+Elemental Nodes are representations of the four classical elements, used as components. Each node is created through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual) at the Ritual Table.
 
 ### Obtaining Elemental Nodes
 All nodes are crafted by transmuting an **Amethyst Shard** with one plant and one element-related item:
@@ -14,6 +16,8 @@ All nodes are crafted by transmuting an **Amethyst Shard** with one plant and on
 
 ## Tree Resin
 
+![Resin](https://github.com/user-attachments/assets/5135519c-1927-4da8-a27b-8a92bf8ee7eb)
+
 Tree Resin is a sticky, aromatic substance harvested from specific trees in the world.
 
 ### Obtaining
@@ -26,6 +30,8 @@ Tree Resin is a sticky, aromatic substance harvested from specific trees in the 
 - **Crafting:** Component in various adhesive and preservation recipes
 
 ## Ancient Seed
+
+![Ancient Seed](https://github.com/user-attachments/assets/9cd2db90-c961-4e73-9654-9f4286f77df6)
 
 The Ancient Seed is a rare artifact containing primordial life energy, capable of growing into powerful magical plants or being transformed into legendary equipment.
 
