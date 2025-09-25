@@ -1,21 +1,56 @@
-## Obtention
+# Ritual Table System
 
-The block is obtained after using a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus) in a `Cobbled Deepslate` or `Deepslate` block.
+The **Ritual Table** is an advanced magical crafting station used to perform complex transmutation rituals. Unlike simple crafting recipes, rituals require careful setup, multiple components, and agricultural resources.
 
-The **Ritual Table** is a block that allows you to perform certain rituals such as the [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation)
+## Setup Requirements
 
-## Set-Up
+### Basic Components
+- 1 **Ritual Table** (center)
+- 4 **Ritual Braziers** (placed exactly 2 blocks away in cardinal directions)
+- 1 **Hex Focus** (required to activate)
+- **Salt** (to consecrate each brazier)
 
-![Untitled-6](https://github.com/user-attachments/assets/a904d99b-54b9-4e0d-98f3-809b4a9858ca)
+### Agricultural Requirements
+- At least **8 fully grown crops** within an 8-block radius of the table
+- Crops can be any type that uses the standard growth stages (wheat, carrots, potatoes, modded crops, etc.)
 
-Each ritual consumes fully grown crops planted near the Ritual Table within the designated four 2×2 areas around it, as shown in the image above. For rituals to be performed correctly, the crops must be at their maximum growth stage.
+### Brazier Setup
+1. Place braziers 2 blocks north, south, east, and west of the ritual table
+2. Add the required ritual ingredients to each brazier
+3. Apply salt to each brazier (right-click with salt) - braziers will show visual indication when salted
 
-![image](https://github.com/user-attachments/assets/e44cb20a-a1a5-451a-8664-3a64f2c73b60)
+## How to Perform a Ritual
 
-Aside from crops, a total of four Ritual Braziers should be placed on each side of the Ritual Table, and [Salt](https://github.com/GrapeStudios/Hexalia/wiki/Salt) should be placed in each of these braziers. The Salt is placed by right-clicking the Ritual Brazier with the Salt item.
+### Step-by-Step Process
+1. **Place the base ingredient** on the ritual table (right-click with the item)
+2. **Load braziers** with the required ritual components for your desired recipe
+3. **Consecrate braziers** with salt (all four must be salted)
+4. **Ensure sufficient crops** are fully grown in the area
+5. **Activate with Hex Focus** - right-click the table while holding the Hex Focus
 
-## Performing a Ritual of Transmutation
+### During the Ritual (8 seconds)
+- **Do not remove items** from the table or braziers during the process
+- Particle streams will flow from each brazier to the table in sequence
+- Each brazier ingredient is consumed as it's absorbed
+- Salt is consumed from braziers during the ritual
 
-In order to perform a [Ritual of Transmutation](https://github.com/GrapeStudios/Hexalia/wiki/Ritual-of-Transmutation), you must place the required **catalyst** and **ingredients**, as well as salt in the Ritual Braziers and fully grown crops nearby.
+### Completion
+- The base ingredient transforms into the ritual result
+- **All mature crops in range revert to seedlings** (their growth energy powers the ritual)
+- Success is indicated by leaf particles and a completion sound
 
-Once all of these requirements are met, simply right-click the Ritual Table with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus) to perform the ritual.
+## Failure Conditions
+
+The ritual will fail and cancel if:
+- **Missing salt** on any brazier
+- **Wrong recipe combination** of ingredients
+- **Insufficient crops** (fewer than 8 fully grown)
+- **Items removed** from table or braziers during the process
+
+Failed rituals produce smoke particles and an error message.
+
+## Tips and Notes
+
+- Build near established farms or crop fields
+- Keep a steady supply of salt for repeated rituals
+- Braziers can be pre-loaded with ingredients before starting
