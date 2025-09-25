@@ -26,7 +26,6 @@
 
 [Enchanted Plants](https://github.com/AstralyaStudios/Hexalia/wiki/Enchanted-Plants)
 
-
 ### **Content**
 
 [Tools](https://github.com/AstralyaStudios/Hexalia/wiki/Tools)
@@ -35,19 +34,11 @@
 
 [Idols](https://github.com/AstralyaStudios/Hexalia/wiki/Idols)
 
-### **Blocks**
-
-
-[Dreamcatcher](https://github.com/GrapeStudios/Hexalia/wiki/Dreamcatcher)
-
-[Infused Dirt & Farmland](https://github.com/GrapeStudios/Hexalia/wiki/Infused-Dirt-&-Infused-Farmland)
-
-[Decorative Blocks](https://github.com/GrapeStudios/Hexalia/wiki/Decorative-Blocks)
+[Blocks](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks)
 
 ### **Brewing**
 
 [Brew Shelf](https://github.com/GrapeStudios/Hexalia/wiki/Brew-Shelf)
-
 
 ### Equipment
 
@@ -58,8 +49,6 @@
 [Bogged Boots](https://github.com/GrapeStudios/Hexalia/wiki/Bogged-Boots)
 
 ### **World Generation**
-
-[Enchanted Bayou](https://github.com/GrapeStudios/Hexalia/wiki/Enchanted-Bayou)
 
 [Trees](https://github.com/GrapeStudios/Hexalia/wiki/Trees)
 
