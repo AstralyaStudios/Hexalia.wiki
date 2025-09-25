@@ -12,7 +12,7 @@
 
 [Elemental Nodes](https://github.com/GrapeStudios/Hexalia/wiki/Elemental-Nodes)
 
-### **Systems**
+### **Core Mechanics**
 
 [Mutation](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation)
 
@@ -21,6 +21,8 @@
 [Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
 
 [Brewing](https://github.com/AstralyaStudios/Hexalia/wiki/Brewing)
+
+[Censer](https://github.com/AstralyaStudios/Hexalia/wiki/Censer)
 
 ### **Items**
 
