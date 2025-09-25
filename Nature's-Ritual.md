@@ -1,4 +1,4 @@
-# Ritual Table System
+# Nature's Ritual
 
 The **Ritual Table** is an advanced magical crafting station used to perform complex transmutation rituals. Unlike simple crafting recipes, rituals require careful setup, multiple components, and agricultural resources.
 
