@@ -12,6 +12,6 @@ Various unique plants can be found in biomes across the world. They are essentia
 | **Mandrake** | Find seeds from wild plants in Forests. | Mandrake Stew | Stuffed (45s) |
 | **Sunfire Tomato** | Find seeds from wild plants in Savannas. | Spicy Sandwich | Speed II (45s) |
 | **Chillberries** | Pick from bushes in Taigas. Plant berries to grow more. | Chillberry Pie | Fire Protection II (45s) |
-| **Saltsprout** | Harvest from plants in Salt Oases. | Crush into **Salt** (for rituals) | Hunger (30s)  |
+| **Saltsprout** | Obtained from Mutavis or Herbalist Hut. | Crush into **Salt** (for rituals) | Hunger (30s)  |
 | **Galeberries** | Create via Celestial Infusion of a Glow Berry. | Galeberry Cookie | Night Vision (30s) |
 | **Rabbage** | Transmute Wheat Seeds via a Ritual of Transmutation to get seeds. | Throwable Weapon | Inflicts Bleeding (5s) |
