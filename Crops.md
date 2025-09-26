@@ -14,4 +14,4 @@ Various unique plants can be found in biomes across the world. They are essentia
 | **Chillberries** | Pick from bushes in Taigas. Plant berries to grow more. | Chillberry Pie | Fire Protection II (45s) |
 | **Saltsprout** | Obtained from Mutavis or Herbalist Hut. | Crush into **Salt** (for rituals) | Hunger (30s)  |
 | **Galeberries** | Create via Celestial Infusion of a Glow Berry. | Galeberry Cookie | Night Vision (30s) |
-| **Rabbage** | Transmute Wheat Seeds via a Ritual of Transmutation to get seeds. | Throwable Weapon | Inflicts Bleeding (5s) |
+| **Rabbage** | Transmute Wheat Seeds via a Nature's Ritual to get seeds. | Throwable Weapon | Inflicts Bleeding (5s) |
