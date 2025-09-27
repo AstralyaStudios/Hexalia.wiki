@@ -30,5 +30,5 @@ These herbs are used in specific mechanics outside the core brewing and ritual s
 | Herb Name | Associated Theme | Primary Uses |
 | :--- | :--- | :--- |
 | **Witchweed** | Poison & Decay | Used to create **Foul Sacs**, items that harness negative or corrupting energy. |
-| **Lotus Flower** | Purification & Purity | Used to craft **Purifying Sacs** or **Purity Idols**, items that cleanse or protect from malign influences. |
+| **Lotus Blossom** | Purity | Obtained from Lotus Flowers, it is used to craft **Purifying Sacs** or **Purity Idols**, items that cleanse or protect from malign influences. |
 | **Celestial Bloom** | Sky & Light | Essential for the **Celestial Infusion** system, allowing simple, single-step item transformation at a Ritual Brazier. |
