@@ -25,14 +25,15 @@ A fundamental tool for alchemical preparation, the Mortar and Pestle allows you 
 - **Herb Processing:** Crushes [Core Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs#core-herbs-prime-resources) (Spirit Bloom, Dreamshroom, Ghost Fern, Siren Kelp) into their powdered or pasted forms
 - **Resource Refinement:** Can grind Silk Fiber into String or Saltsprout into Salt through simple crafting grid recipes
 
-## Stone Dagger
+## Athame
 
-![Tool](https://github.com/user-attachments/assets/118adc48-35d2-41b3-a182-7900867b6709)
+![Tool](https://github.com/user-attachments/assets/eed0ee25-81d0-438a-b56b-de9ed9ef6e9f)
 
-A simple yet specialized cutting tool designed for precise harvesting of natural resources. The Stone Dagger has a maximum durability of 16 uses.
+A simple yet specialized cutting tool designed for precise harvesting of natural resources. The Athame has a maximum durability of 64 uses.
 
 **Functions:**
-- **Resin Harvesting:** Right-click on Dark Oak Trees or [Cottonwood Trees](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#natural-world-generation) to extract Tree Resin (converts the block to a stripped log)
+- **Resin Harvesting:** Right-click on Dark Oak Trees or [Cottonwood Trees](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#natural-world-generation) to extract Tree Resin (converts the block to a stripped log).
+- **Lotus Blossom Harvesting:** Right-click on [Lotus Flower](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs#specialized-herbs-independent-mechanics) to extract Lotus Blossom (converts the block to a lily pad).
 - **Ritual Brazier Crafting:** Sneak and right-click on any planks block to create a Ritual Brazier.
 
 ## Sage Pendant
