@@ -48,6 +48,7 @@ Hexalia offers extensive configuration options that allow you to customize the m
 
 ### Visual Effects
 - **Ghost Fern Particles:** Toggle ambient particles from Ghost Fern blocks (default: true)
+- **Celestial Bloom Particles:** Toggle ambient particles from Celestial Blooms blocks (default: true)
 
 ## Configuration Tips
 - **Tick Conversion:** 20 ticks = 1 second
