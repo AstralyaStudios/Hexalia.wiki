@@ -5,7 +5,7 @@
 
 The **Ritual Table** is an advanced magical crafting station used to perform complex transmutation rituals. Unlike simple crafting recipes, rituals require careful setup, multiple components, and agricultural resources.
 
-**TL;DR: Natural Ritual System**
+**TL;DR: Nature's Ritual System**
 
 The Ritual Table is a complex crafting station that transforms items using a ritual. To use it:
 1.  **Setup:** Place the table with four braziers exactly two blocks away in each cardinal direction (N, S, E, W).
