@@ -38,12 +38,14 @@
 
 [Blocks](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks)
 
-[Structures](https://github.com/GrapeStudios/Hexalia/wiki/Structures)
+[Structures](https://github.com/AstralyaStudios/Hexalia/wiki/Structures)
 
 ### **Entities**
 
-[Silk Moth](https://github.com/GrapeStudios/Hexalia/wiki/Silk-Moth)
+[Silk Moth](https://github.com/AstralyaStudios/Hexalia/wiki/Silk-Moth)
 
-### **Technical**
+### **Other**
 
-[Configuration](https://github.com/GrapeStudios/Hexalia/wiki/Configuration)
+[Advancements](https://github.com/AstralyaStudios/Hexalia/wiki/Advancements)
+
+[Configuration](https://github.com/AstralyaStudios/Hexalia/wiki/Configuration)
