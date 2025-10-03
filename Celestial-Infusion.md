@@ -10,7 +10,7 @@ The **Celestial Infusion** is a magical process that uses **Ritual Braziers** to
 This is a simpler alternative to the Ritual Table that uses a single Ritual Brazier.
 1.  **Setup:** Place a Ritual Brazier and at least 1 Celestial Blooms within a 3-block radius.
 2.  **Process:** Just put the ingredient into the brazier and right-click with a Hex Focus to activate.
-3.  **Cost:** It only consumes the ingredient you put in and the Celestial Bloom placed; the brazier is reusable.
+3.  **Cost:** It consumes the ingredient you put in and the Celestial Bloom placed; the brazier is reusable.
 4.  It's a quick and easy single-step transformation without the complex setup or crop-cost of the full ritual.
 
 ## Setup Requirements
