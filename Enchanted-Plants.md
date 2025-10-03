@@ -12,9 +12,12 @@ Enchanted Plants are mystical flora obtained through a [Nature's Ritual](https:/
 - **Activation:** Right-click with a [Mutavis](https://github.com/AstralyaStudios/Hexalia/wiki/Mutation#how-mutation-works)
 
 ### Grimshade
-- **Effect:** Transforms nearby Skeletons into Wither Skeletons, Skeleton Skulls into Wither Skeleton Skulls and Candle Skulls into Wither Candle Skulls.
-- **Bonus:** Small chance to spawn Wither Roses in the affected area
-- **Activation:** Right-click with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
+
+* **Activate:** Right-click with a [[Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
+* **On activation (once):** Converts nearby **Skeletons → Wither Skeletons** and up to **3** nearby skulls (**Skeleton/Wall/Candle**) → **wither** variants.
+* **While active (aura):** Applies **Wither + Weakness** to **non-player** mobs within **R=8** blocks (~16×16); shows subtle ash/soul particles.
+  **Duration:** **2400 ticks** (~120s). Re-activatable; disabled on **Peaceful**.
+  **Config:** duration & radius are configurable.
 
 ### Nautilite
 - **Effect:** Grants **Conduit Power** to players within a 16-block radius for 2 minutes
