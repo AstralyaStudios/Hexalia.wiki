@@ -1,5 +1,7 @@
 [Home](https://github.com/AstralyaStudios/Hexalia/wiki)
 
+[Changelog](https://github.com/AstralyaStudios/Hexalia/wiki/Latest-Changelog)
+
 ## Hexalia
 
 ### **Resources**
