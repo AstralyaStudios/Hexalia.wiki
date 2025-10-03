@@ -20,6 +20,8 @@
   - Frost Sac: Inflicts Weakness II and freezes targets
   - (Cloud duration configurable for all sac items)
 
+- **Athame**: The Stone Dagger has been renamed and repurposed. It is now used to harvest Lotus Blossoms from Lotus Flowers for use in recipes, as well as to collect Resin from trees. The Lotus Flower block itself remains for decorative purposes and farming.
+
 ### Mechanics & Systems
 - **Morphora Revamp**: Now requires Mutavis to activate, mutates blocks in 6-block radius (configurable)
 - **Grimshade Block Entity Revamp**: Now remains active after activation, causing Wither and Weakness I to all non-player mobs in large area
