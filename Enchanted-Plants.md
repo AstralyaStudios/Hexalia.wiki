@@ -13,7 +13,7 @@ Enchanted Plants are mystical flora obtained through a [Nature's Ritual](https:/
 
 ### Grimshade
 
-* **Activate:** Right-click with a [[Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus).
+* **Activate:** Right-click with a [Hex Focus](https://github.com/GrapeStudios/Hexalia/wiki/Hex-Focus)
 * **On activation (once):** Converts nearby **Skeletons → Wither Skeletons** and up to **3** nearby skulls (**Skeleton/Wall/Candle**) → **wither** variants.
 * **While active (aura):** Applies **Wither + Weakness** to **non-player** mobs within **R=8** blocks (~16×16); shows subtle ash/soul particles.
   **Duration:** **2400 ticks** (~120s). Re-activatable; disabled on **Peaceful**.
