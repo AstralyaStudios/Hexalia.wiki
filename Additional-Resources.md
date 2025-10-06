@@ -22,7 +22,7 @@ Tree Resin is a sticky, aromatic substance harvested from specific trees in the 
 
 ### Obtaining
 - **Source:** Harvested from **Dark Oak Logs** or **Cottonwood Logs**
-- **Method:** Use a [Stone Dagger](https://github.com/AstralyaStudios/Hexalia/wiki/Tools#stone-dagger) on the logs to extract resin, however, that turns the logs into Stripped Logs.
+- **Method:** Use an [Athame](https://github.com/AstralyaStudios/Hexalia/wiki/Tools#athame) on the logs to extract resin, however, that turns the logs into Stripped Logs.
 
 ### Usage
 - **Brewing:** Essential ingredient for the [Brew of Homestead](https://github.com/AstralyaStudios/Hexalia/wiki/Brews#brew-of-homestead)
