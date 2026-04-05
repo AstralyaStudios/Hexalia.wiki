@@ -91,6 +91,7 @@
 ### World Generation
 - Increased rarity of Siren Kelp
 - Added Saltsprout spawn in Deserts
+- Modified loot chance of Ancient Seeds in Jungle Pyramids to 35%
 
 ### Technical
 - Added additional JEI entries (Ritual Table, Lotus Blossom, etc.)
