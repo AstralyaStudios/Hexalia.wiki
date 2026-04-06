@@ -76,7 +76,7 @@ Used in Silk Moth farming.
 - Found in Swamps  
 - Drops String (Catkins)  
 - Can be tapped for Tree Resin  
-- May spawn Silk Worm Cocoons  
+- May spawn Silk Worm Cocoons if [Ghost Ferns](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs#herbs) are planted nearby.
 
 ### Willow Tree
 - Found in Mangrove Swamps  
