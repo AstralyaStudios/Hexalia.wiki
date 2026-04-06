@@ -1,28 +1,63 @@
-![SilkMoth](https://github.com/user-attachments/assets/08bba09f-3a2d-4021-81c5-79480d78a7a3)
+# Silk Moths
 
-Silk Moths are delicate magical insects found in the shadowy **Dark Forest** biome, where they play a crucial role in producing valuable silk resources for magical crafts.
+Silk Moths are delicate magical insects found in **Forests** biomes, essential for producing silk-based resources.
 
-## Silk Moth Behavior
+---
 
-These small, fragile creatures (with only 2 hearts of health) exhibit unique light-seeking behavior:
+## Behavior
 
-- **Light Attraction:** Silk Moths are naturally drawn to light sources, particularly blocks tagged as `attracts_moth` such as Lanterns, Salt Lamps, or Sea Lanterns
-- **Idle Behavior:** When no light source is nearby, they move around aimlessly or rest on the ground
-- **Color Variants:** Silk Moths spawn in four distinct colors: Brown, Black, Blue, and Pink, adding visual variety to the dark forest
+Fragile (2 hearts) and strongly tied to light:
+
+- **Light Attraction:** Drawn to blocks tagged as `attracts_moth` (Lanterns, Salt Lamps, Sea Lanterns, etc.)  
+- **Hovering:** Will hover around nearby light sources rather than idling  
+- **Idle State:** Wander or rest when no light is present  
+- **Variants:** Brown, Black, Blue, and Pink  
+
+---
+
+## Breeding
+
+- Can be bred using **Fragrant Nectar**  
+- Fragrant Nectar is crafted via the [Mortar and Pestle](https://github.com/AstralyaStudios/Hexalia/wiki/Mortar-And-Pestle)  
+
+---
 
 ## Silk Resources
 
-### Obtaining Silk Fiber
-When slain, Silk Moths drop **1-2 Silk Fiber** - a versatile material used in various magical recipes including Weather Idols and Cobwebs.
+### Silk Fiber
+- Dropped on death: **1–2 Silk Fiber**
+- Obtained by combining Silkworms with Leaves.  
+- Used in crafting (e.g., Idols, Cobwebs)
 
-### Capturing Silk Moths
-Silk Moths can be humanely captured by right-clicking them with a **Rustic Bottle**. The moth is safely stored inside the bottle, preserving all its data including custom names. This allows for collection and transportation of these delicate creatures.
+### Capturing
+- Right-click with a **Rustic Bottle** to capture  
+- Preserves name and data for transport  
+
+---
+
+## Lifecycle
+
+### Egg Laying
+- Moths lay **Egg Clusters** on:
+  - Leaves  
+  - **Nesting Block** (priority)
+
+### Hatching
+- Eggs hatch into **Silkworms** that drops on the world as an item entity
+- When Eggs are hatched in a Nesting Block, silkworms are stored automatically  
+
+### Silkworms
+- Can be placed on logs (right-click) to form a **Silkworm Cocoon**
+
+---
 
 ## Silkworm Cocoons
 
-### Natural Spawning
-**Silkworm Cocoons** naturally generate on the trunks of **Dark Oak** trees throughout the Dark Forest, or **Cottonwood** in Swamps.
+### Generation
+- Naturally spawn on:
+  - **Dark Oak** (Dark Forest)  
+  - **Cottonwood** (Swamps)
 
-### Cocoon Interactions
-- **Moth Emergence:** Right-clicking a cocoon with a light-attracting block (like a lantern) causes a **Silk Moth** to emerge after a few seconds
-- **Silkworm Harvesting:** Breaking the cocoon releases a **Silkworm** instead, which can be combined with Leaves to produce **Silk Fiber**
+### Interaction
+- **Right-click with a light source** (Lantern, Torch, etc.) → spawns a **Silk Moth** after a short delay  
+- Breaking the cocoon releases a **Silkworm**  
