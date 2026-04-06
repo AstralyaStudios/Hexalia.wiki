@@ -1,43 +1,46 @@
-
 ![Celestial Infusion](https://github.com/user-attachments/assets/bfd02fca-53a6-45d9-96fe-fdc6419a60c7)
 
 ***
 
-The **Celestial Infusion** is a magical process that uses **Ritual Braziers** to transform items using celestial energy. This system offers a simpler alternative to full ritual table ceremonies, requiring only celestial blooms and a single brazier.
+**Celestial Infusion** is a simplified ritual process that uses a **Ritual Brazier** and nearby **Celestial Blooms** to transform items using celestial energy.
 
-**TL;DR: Celestial Infusion System**
+### TL;DR
+A quick, single-step alternative to Ritual Tables:
+1. Place a **Ritual Brazier** with **sky exposure**
+2. Have at least **3 Celestial Blooms** within a 3-block radius  
+3. Insert an ingredient into the brazier  
+4. Right-click with a **Hex Focus** to activate  
 
-This is a simpler alternative to the Ritual Table that uses a single Ritual Brazier.
-1.  **Setup:** Place a Ritual Brazier and at least 1 Celestial Blooms within a 3-block radius.
-2.  **Process:** Just put the ingredient into the brazier and right-click with a Hex Focus to activate.
-3.  **Cost:** It consumes the ingredient you put in and the Celestial Bloom placed; the brazier is reusable.
-4.  It's a quick and easy single-step transformation without the complex setup or crop-cost of the full ritual.
+**Cost:** Consumes the ingredient and blooms (brazier is reusable)
 
-## Setup Requirements
+---
 
-### Basic Components
-- 1 **Ritual Brazier**
-- At least **1 Celestial Bloom** planted within a 3-block radius
-- Valid **infusion ingredient** (check recipe compatibility)
+## Requirements
+- 1 **Ritual Brazier** (must have sky access)  
+- At least **3 Celestial Blooms** within 3 blocks  
+- Valid infusion ingredient  
 
-### Celestial Bloom Placement
-- Place the Celestial Bloom within 3 blocks of the brazier (in any direction on the same level)
+---
 
-## How to Perform Celestial Infusion
+## Process
+1. Place the brazier  
+2. Ensure blooms are nearby  
+3. Insert the item  
+4. Activate with a **Hex Focus**
 
-### Step-by-Step Process
-1. **Place the Ritual Brazier** in your desired location
-2. **Plant a Celestial Bloom** within 3 blocks of the brazier
-3. **Add the ingredient** to the brazier (right-click with the item)
-4. **Activate the infusion** by right-clicking the brazier with a Hex Focus.
+- Infusion starts instantly if conditions are met  
+- Visual particles and animation play during the process  
+- The item transforms and appears in the brazier  
 
-### During Infusion
-- The system automatically checks for nearby Celestial Blooms
-- If requirements are met, the transformation begins immediately
-- The original item is consumed from the brazier
-- The transformed item appears near the brazier and moves away slightly
-- The Celestial Bloom will turn into a Dead Bush once the infusion has been completed
+---
 
-## Tips and Usage
-- Make sure that you have spare Celestial Blooms prior to using them for a Celestial Infusion, they can be duplicated with [Infused Dirt](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#infused-dirt--farmland).
-- Braziers can be reused indefinitely for multiple infusions
+## Results
+- Ingredient is consumed  
+- Blooms → **Withered Celestial Blooms** → **Dead Bushes**  
+- Brazier remains reusable  
+
+---
+
+## Tips
+- Keep extra blooms on hand (can be duplicated with [Infused Dirt](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#infused-dirt--farmland))  
+- Ensure clear sky above the brazier  
