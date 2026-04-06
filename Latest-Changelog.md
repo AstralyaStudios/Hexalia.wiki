@@ -1,109 +1,218 @@
 # Hexalia 1.3
 
+Hexalia 1.3 introduces automation, major system overhauls, new creatures, and expanded equipment, improving both progression and gameplay depth.
+
+---
+
 ## New Content
 
-### Items & Tools
-- **Thornbow & Thorn Arrow**: Bow that uses its own durability for projectiles; arrows inflict Bleeding effect
-- **Briar Sickle**: Harvests grass/leaves in an area; shift-click to shear blocks
-- **Rootshaper Pikacaxe**: Shape-shifts between pickaxe and shovel; high enchantability; shift to toggle 3×3 mining mode
-- **Spiritroot Tether**: Captures mobs and teleports them to bound Spirit Blooms
-- **Ladle**: New item used for stirring the Small Cauldron
-- **Salves**:
-  - Brambleguard Salve: Grants Brambleguard effect
-  - Mender's Salve: Grants short-duration Regeneration
-- **New Armor Sets**:
-  - **Silkweave Set**: Iron-tier protection, grants magic resistance (replaces Bogged and Ghost armor materials)
-  - **Moonweave Set**: Diamond-tier protection, enhanced magic resistance, extends Brew duration
-  - **Bloomwrap Set**: Iron-tier protection, each piece grants unique special effect
+### Tools & Items
+- **Thornbow & Thorn Arrows** → Uses durability instead of arrows, applies *Bleeding*  
+- **Briar Sickle**
+  - Harvests plants in a **3×3 area**  
+  - Right-click breaks and drops items normally  
+  - Shift + Right-click shears blocks directly  
 
-### Blocks & Plants
-- **Lourdes**: Enchanted plant that passively grants Regeneration in an area; cleanses negative effects when fed Lotus Blossom; stronger effect on animals
-- **Aegiflora**: Enchanted plant that prevents creeper explosions in large area; withers after use, then becomes Dead Bush
-- **Mortar & Pestle**: Converted into a block with block entity and crafting recipes
-- **Small Cauldron**: Major overhaul with new brewing system (see Mechanics)
+- **Rootshaper**
+  - Switches between **pickaxe and shovel** automatically  
+  - Optional **3×3 mining mode** (Shift while mining)  
+  - High enchantability  
 
-### Entities
-- **Cacofey**: New entity found in Jungles; steals edible items from player inventory; when tamed, can be bound to a container to harvest and store crops
+- **Spiritroot Tether**
+  - Captures and releases mobs  
+  - Preserves mob data  
+  - Can bind to **Spirit Blooms** for teleportation  
 
-### Effects
-- **Brambleguard**: Increases armor per level; grants immunity to Bleeding
-- **Bloodlust** (rework): Heals portion of damage dealt; disables Regeneration while active
-- **Spikeskin** (rework): Increases armor; reduces movement speed by 10%
-- **Siphon** (rework): Increases mining speed and item attraction; adds extra exhaustion per block broken
-- **Slimewalker** (rework): Negates fall damage, allows upward bounce when sneaking; applies Slowness I while grounded
-- **Daybloom** (rework): Grants Regeneration and Speed in daylight; damages user in low light
-- **Arachnid Grace** (rework): Grants wall climbing, removes Poison; applies Weakness in water/rain/bubble columns
-- **Hollow Silence** (new effect): Silences presence near sound-sensitive entities; applies periodic Darkness while active
+- **Ladle**
+  - Required to **stir the Small Cauldron** and begin brewing  
 
-### Censer Combinations (Witchweed Additions)
-- **Blighted Bloom** (Witchweed + Dreamshroom): Corrupts terrain outward, converts soil to mycelium, sprouts mushrooms, rarely turns cows to Mooshrooms
-- **Tidal Pull** (Witchweed + Siren Kelp): Creates current dragging mobs and items toward censer
-- **Withering Calm** (Witchweed + Ghost Fern): Applies Wither II to all entities while removing mob aggression
-- **Hollow Aura** (Witchweed + Spirit Bloom): Periodically strips all beneficial effects from nearby entities
+---
 
-### Revised Censer Effects
-- **Tidewarden** (Siren Kelp + Spirit Bloom): Grants Resistance and Slow Falling
-- **Ethereal Grazing** (Ghost Fern + Siren Kelp): Compels same-species adult animals to breed without food
-- **Tide's Memory** (Dreamshroom + Siren Kelp): Periodically releases aquatic loot from water, occasionally summons Guardian
-- **Phantom Drift** (Dreamshroom + Ghost Fern): Phases loose items into nearest containers
-- **Undead Veil** (Ghost Fern + Spirit Bloom): Pacifies all undead mobs, removing aggression
+### Weapons
+- **Kelpweave Blade**
+  -  Now gains **riptide-like mobility** in water/rain when right-clicking 
 
-## Changes
+---
 
-### Blocks & Items
-- **Mutavis**: Now crafted in Mortar and Pestle; can be used from Dispenser; added transmutation for Witchweed, Cottonwood Sapling, Willow Sapling
-- **Morphora**: Now displays message if morphing fails
-- **Dreamcatcher**: Requires Fire Node fuel (lasts 3 nights); burns Phantoms while active
-- **Ghostveil Rework**: Now reduces mob detection range instead of providing invisibility
-- **Bogshade Boots**: Grants swimming speed and increased speed in Mud
-- **Witchweed**: Added to Censer combinations (see above)
-- **Armor Materials**: Removed Bogged and Ghost; added Silkweave as mid-tier material
-- **Textures**: Updated for multiple items and blocks
+### Throwable Sacs
+- **Searing Sac** → Bleeding + burning  
 
-### Mechanics
-- **Small Cauldron Brewing System Overhaul**:
-  - New flow: Water → Add up to 4 ingredients → Stir with Ladle → Cook → Result
-  - Invalid combinations produce Spoiled Mixture
-  - Cooking lasts 4 minutes by default
-  - Overcooked mixtures (left 4+ minutes after ready) reduce to single serving
-  - **Spoiled Mixture**: Emits corrupted particles in 3×3 area, applies Poison to nearby players; cleansed with Lotus Blossom or by breaking block
+---
 
-- **Celestial Infusion Update**:
-  - Requires sky exposure and at least 3 Celestial Blooms nearby
-  - Added particles and infusion animation
-  - Blooms wither into Withered Celestial Blooms after use, then become Dead Bushes
+## Armor & Equipment
 
-- **Kelpweave Blade Update**: Now has passive riptide-like effect
+### Utility Wearables
+- **Ghost Veil**
+  - Reduces **mob detection range**  
 
-- **Automation**:
-  - Block entities compatible with sided inventories (hoppers, pipes)
-  - Mortar and Pestle activates with redstone signal
-  - Blocks requiring item activation can be activated via Dispenser
+- **Bogshade Boots**
+  - Increases **swim speed**  
+  - Grants speed on **Mud**  
 
-### Silk Moth Breeding System
-- Moths hover over light sources instead of just watching them
-- Can be bred with Fragrant Nectar
-- Lay Egg Clusters on Leaves or Nesting Block (priority)
-- Eggs hatch into Silkworms or inside Nesting Block
-- Silkworms right-clicked onto logs form Silkworm Cocoon
-- Cocoons hatch into more Silk Moths
+---
 
-### World Generation
-- Increased rarity of Siren Kelp
-- Added Saltsprout spawn in Deserts
-- Modified loot chance of Ancient Seeds in Jungle Pyramids to 35%
+### Armor Sets
 
-### Technical
-- Added additional JEI entries (Ritual Table, Lotus Blossom, etc.)
-- Fixed enchantable tags (DURABILITY_ENCHANTABLE) for all tools, armor, weapons
-- Updated Spore particle
-- Updated Brew recipes
-- Updated Sac recipes
-- Added Hollow Silence Brew
-- Added Searing Sac
-- Numerous bug fixes
+#### Silkweave Set (Iron Tier)
+- Iron-tier durability and resistance  
+- +5% **magic resistance per piece**  
+- +10% **full set bonus**  
 
-## Recipe Updates
-- Mortar and Pestle now used for Mutavis crafting
-- Brew recipes updated
-- Sac recipes updated
+#### Moonweave Set (Diamond Tier)
+- Diamond-tier durability and resistance  
+- +10% **magic resistance per piece**  
+- +10% **full set bonus**  
+- Extends brew duration by **+2 minutes**  
+
+#### Bloomwrap Set (Iron Tier)
+Each piece grants a unique effect:
+- **Hat** → Knockback resistance + stun protection  
+- **Robes** → Reflects damage to attackers  
+- **Leggings** → Regeneration near flowers  
+- **Boots** → Increased speed on leaves  
+
+**Magic Damage Includes:**
+- Magic & indirect magic  
+- Wither  
+- Dragon Breath  
+
+---
+
+### Consumables
+- **Brambleguard Salve** → Defense + Bleeding immunity  
+- **Mender’s Salve** → Short Regeneration  
+
+---
+
+## New Entity — Cacofey
+
+- **Wild**
+  - Steals food from players and consumes it  
+
+- **Tamed**
+  - Tamed with **Galeberries Cookie** (chance-based)  
+
+- **Automation Utility**
+  - Can be anchored to a container using a **Hex Focus**  
+  - Harvests and replants nearby crops  
+  - Deposits items into its bound container  
+
+- **Modes**
+  - Follow / Stay / Wander (required for farming)  
+
+---
+
+## Blocks & Plants
+
+- **Lourdes**
+  - Passive regeneration aura and cleanses negative effects when fed a Lotus Blossom
+
+- **Aegiflora**
+  - Prevents creeper explosions  
+  - Withers after activation 
+  - After a second use it turns into a Dead Bush
+
+- **Mortar & Pestle**
+  - Functional crafting block  
+
+- **Small Cauldron**
+  - Reworked brewing system  
+
+---
+
+## Brewing Overhaul
+
+- Lit: Right-clicking the block with a Flint and Steel to heat it
+- Flow: **Water → Ingredients (max 4) → Stir → Cook → Result**  
+- Requires **Ladle** to start  
+- Cooking time ~4 minutes  
+
+### Spoiled Mixture
+- Created from invalid recipes  
+- Emits particles and applies **Poison**  
+- Removed with Lotus Blossom or breaking  
+
+- Overcooking reduces output  
+
+---
+
+## Effects Update
+
+### New
+- **Hollow Silence**
+  - Silences presence for entities such as the Warden
+  - Applies periodic Darkness  
+
+### Reworked (with trade-offs)
+- Bloodlust, Spikeskin, Siphon  
+- Slimewalker, Daybloom, Arachnid Grace  
+
+---
+
+## Censer Expansion
+
+- Added **Witchweed combinations**  
+- Improved existing combinations for:
+  - Utility  
+  - Automation  
+  - Mob control  
+
+---
+
+## Silk Moth Overhaul
+
+- Hover over light sources  
+- Breedable with **Fragrant Nectar**  
+- Lay **Egg Clusters**  
+
+Lifecycle:
+- Eggs → Silkworms  
+- Silkworms → Cocoons  
+- Cocoons → Silk Moths  
+
+---
+
+## Automation
+
+- **Dispensers**
+  - Can use **Hex Focus** to activate enchanted plants  
+  - Can feed **Lourdes** and **Astrylis**  
+
+- **Item Transport**
+  - All inventory blocks support:
+    - Hoppers  
+    - Pipes  
+
+- **Redstone**
+  - **Mortar & Pestle** can be triggered automatically  
+
+Applies to:
+- Small Cauldron, Censer, Ritual Brazier/Table  
+- Nesting Block, Shelf, Mortar & Pestle  
+
+---
+
+## World & Balance
+
+- **Saltsprout** now spawns in Deserts  
+- Adjusted rarity of certain plants  
+- Updated loot tables  
+
+---
+
+## Gameplay Changes
+
+- **Mutavis** → Crafted in Mortar & Pestle, usable via Dispenser  
+- **Morphora** → Displays failure feedback  
+- **Dreamcatcher** → Requires fuel, burns Phantoms  
+- **Sacs** → Cheaper recipes, improved effects  
+
+---
+
+## Visual & Technical
+
+- Updated textures  
+- Added JEI/EMI/REI integration  
+- Fixed enchantability tags  
+- Updated particles and recipes  
+- Bug fixes  
