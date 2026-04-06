@@ -16,6 +16,8 @@
 
 ### **Core Mechanics**
 
+[Mortar And Pestle](https://github.com/AstralyaStudios/Hexalia/wiki/Mortar-And-Pestle)
+
 [Celestial Infusion](https://github.com/AstralyaStudios/Hexalia/wiki/Celestial-Infusion)
 
 [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual)
