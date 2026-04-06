@@ -1,5 +1,3 @@
-# Brewing
-
 Brewing in Hexalia is performed using the **Small Cauldron**, where ingredients are combined and activated using a **Ladle**.
 
 To begin brewing:
