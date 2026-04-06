@@ -7,7 +7,7 @@
 ### TL;DR
 - Use **Mutavis** on blocks for single mutations  
 - Use it on a **Morphora Flower** for area mutations  
-- Can **transform blocks directly** or **drop the result as an item**  
+- Can **transform blocks directly** or **drop the result as an item**, this can be selected in the Configuration file.
 - Can be applied manually or via **Dispenser**  
 
 ---
