@@ -50,6 +50,8 @@
 
 [Silk Moth](https://github.com/AstralyaStudios/Hexalia/wiki/Silk-Moth)
 
+[Cacofey](https://github.com/AstralyaStudios/Hexalia/wiki/Cacofey)
+
 ### **Other**
 
 [Advancements](https://github.com/AstralyaStudios/Hexalia/wiki/Advancements)
