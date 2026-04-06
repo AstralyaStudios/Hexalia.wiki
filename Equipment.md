@@ -20,12 +20,13 @@ Hexalia introduces magical equipment that enhances combat, mobility, and utility
 
 ---
 
-### Silkweave Set (Iron Tier)
+### Silkweave Set
+- Iron Tier in terms of durability and resistance
 - **+5% magic resistance per piece**  
 - **+10% bonus** when wearing full set  
-- Extends brew duration by **+1 minute**  
 
 ### Moonweave Set (Diamond Tier)
+- Diamond Tier in terms of durability and resistance
 - **+10% magic resistance per piece**  
 - **+10% bonus** when wearing full set  
 - Extends brew duration by **+2 minutes**  
