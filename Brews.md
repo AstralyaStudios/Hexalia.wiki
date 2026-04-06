@@ -12,7 +12,7 @@ Brews can be stored in the [Shelf](https://github.com/AstralyaStudios/Hexalia/wi
 ## Duration & Scaling
 
 - All brews (except **Brew of Homestead**) have a base duration of **4 minutes**
-- Wearing pieces of the **[Silkweave](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment#silkweave-set-iron-tier)** or **[Moonweave](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment#moonweave-set-diamond-tier)** sets **increases brew duration**
+- Wearing full pieces of the **[Silkweave](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment#silkweave-set-iron-tier)** or **[Moonweave](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment#moonweave-set-diamond-tier)** sets **increases brew duration**
 
 
 ---
