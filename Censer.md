@@ -2,7 +2,7 @@
 
 ***
 
-The **Censer** burns combinations of [herbs ](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs)to create area auras. When lit, it consumes two herbs and applies an effect within a radius for a duration.
+The **Censer** burns combinations of [herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs) to create area auras. When lit, it consumes two herbs and applies an effect within a radius for a duration.
 
 ---
 
