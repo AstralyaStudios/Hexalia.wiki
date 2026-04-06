@@ -54,6 +54,8 @@
 
 ### **Other**
 
+[Automation](https://github.com/AstralyaStudios/Hexalia/wiki/Automation)
+
 [Advancements](https://github.com/AstralyaStudios/Hexalia/wiki/Advancements)
 
 [Configuration](https://github.com/AstralyaStudios/Hexalia/wiki/Configuration)
