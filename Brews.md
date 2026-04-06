@@ -1,41 +1,92 @@
-## Recipe Table Summary
+# Brewing
 
-| Brew Name | Ingredient 1 | Ingredient 2 | Ingredient 3 | XP | Brew Time |
-|-----------|--------------|--------------|--------------|----|-----------|
-| **Brew of Bloodlust** | Beef | Siren Paste | Saltsprout | 5 | 175 |
-| **Brew of Spikeskin** | Cactus | Mandrake | Ghost Powder | 5 | 175 |
-| **Brew of Slimewalker** | Slime Ball | Feather | Spider Eye | 5 | 175 |
-| **Brew of Homestead** | Ender Pearl | Tree Resin | Spirit Powder | 5 | 175 |
-| **Brew of Siphon** | Flint | Gold Nugget | Mandrake | 5 | 175 |
-| **Brew of Daybloom** | Galeberries | Sunfire Tomato | Spirit Powder | 5 | 175 |
-| **Brew of Arachnid Grace** | Dream Paste | Spider Eye | Black Dye | 5 | 175 |
+Brewing in Hexalia is performed using the **Small Cauldron**, where ingredients are combined and activated using a **Ladle**.
+
+To begin brewing:
+1. Add the required ingredients into the **Small Cauldron**
+2. Use the **Ladle** to stir and initiate the process
+3. After a short duration, the brew is completed and can be collected using a **Rustic Bottle**
 
 Brews can be stored in the [Shelf](https://github.com/AstralyaStudios/Hexalia/wiki/Blocks#shelf) block.
 
+---
+
+## Recipe Table Summary
+
+| Brew Name | Ingredient 1 | Ingredient 2 | Ingredient 3 | Ingredient 4 |
+|-----------|--------------|--------------|--------------|--------------|
+| **Brew of Bloodlust** | Mandrake | Spirit Powder | Tree Resin | Rotten Flesh |
+| **Brew of Spikeskin** | Celestial Crystal | Iron Nugget | Sweet Berries | Tree Resin |
+| **Brew of Slimewalker** | Slime Ball | Chillberries | Tree Resin | Feather |
+| **Brew of Homestead** | Tree Resin | Ender Pearl | Spirit Powder | Galeberries |
+| **Brew of Siphon** | Dream Paste | Siren Paste | Iron Ingot | Redstone |
+| **Brew of Daybloom** | Sunfire Tomato | Spirit Powder | Glow Berries | Witchweed |
+| **Brew of Arachnid Grace** | Spider Eye | Ghost Powder | Black Dye | String |
+| **Brew of Hollow Silence** | Feather | Ghost Powder | Chillberries | Sculk |
+
+---
+
 ## Brew Effects
 
-![Brews](https://github.com/user-attachments/assets/a0567248-cce1-460f-978c-1d61f2f1f9dc)
-
 ### Brew of Bloodlust
-Grants the **Bloodlust** effect, increasing strength and healing a portion of the damage dealt.
+Grants the **Bloodlust** effect:
+- Heals a portion of damage dealt  
+- **Disables Regeneration** while active  
+
+---
 
 ### Brew of Spikeskin  
-Grants the **Spikeskin** effect, increasing armor toughness and reflecting a portion of the received damage back to the attacker.
+Grants the **Spikeskin** effect:
+- Increases armor  
+- Reflects a portion of incoming damage  
+- Reduces movement speed by **10%**  
+
+---
 
 ### Brew of Slimewalker
-Grants the **Slimewalker** effect negates fall damage. If you press the **sneak** key, you will bounce upwards.
+Grants the **Slimewalker** effect:
+- Negates fall damage  
+- Allows upward bouncing when sneaking  
+- Applies **Slowness I** while grounded  
+
+---
 
 ### Brew of Homestead
-After consuming this brew, you will be teleported back to your assigned spawn point.
+- Teleports the player back to their assigned spawn point upon use  
+
+---
 
 ### Brew of Siphon
-Grants the **Siphon** effect, increasing your mining speed and attracting items from a further distance.
+Grants the **Siphon** effect:
+- Increases mining speed  
+- Attracts nearby items from a greater distance  
+- Applies additional **exhaustion per block mined**  
+
+---
 
 ### Brew of Daybloom
-Grants the **Daybloom** effect, increasing movement speed and regeneration during the day, however, exposure to dark areas will damage you.
+Grants the **Daybloom** effect:
+- Provides **Regeneration** and **Speed** during daylight  
+- Deals damage when in low light conditions  
+
+---
 
 ### Brew of Arachnid Grace
-Grants the **Arachnid Grace** effect, which allows you to move through cobwebs, climb walls vertically and be immune to poison.
+Grants the **Arachnid Grace** effect:
+- Enables wall climbing  
+- Removes Poison effects  
+- Allows free movement through cobwebs  
+- Applies **Weakness** while in water, rain, or bubble columns  
+
+---
+
+### Brew of Hollow Silence
+Grants the **Hollow Silence** effect:
+- Silences your presence near sound-sensitive entities  
+- Periodically applies **Darkness** while active  
+
+---
 
 ## Unlocking Requirements
-All recipes are unlocked by obtaining a **Rustic Bottle**.
+
+All brews are unlocked by obtaining a **Rustic Bottle**.
