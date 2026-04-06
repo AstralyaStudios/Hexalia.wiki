@@ -34,6 +34,8 @@
 
 [Tools](https://github.com/AstralyaStudios/Hexalia/wiki/Tools)
 
+[Salves](https://github.com/AstralyaStudios/Hexalia/wiki/Salves)
+
 [Equipment](https://github.com/AstralyaStudios/Hexalia/wiki/Equipment)
 
 [Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews)
