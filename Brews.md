@@ -9,6 +9,14 @@ Brews can be stored in the [Shelf](https://github.com/AstralyaStudios/Hexalia/wi
 
 ---
 
+## Duration & Scaling
+
+- All brews (except **Brew of Homestead**) have a base duration of **4 minutes**
+- Wearing pieces of the **Silkweave** or **Moonweave** sets **increases brew duration**
+- Duration scales with the number of pieces worn, reinforcing their role as **magic-aligned equipment**
+
+---
+
 ## Recipe Table Summary
 
 | Brew Name | Ingredient 1 | Ingredient 2 | Ingredient 3 | Ingredient 4 |
@@ -51,6 +59,8 @@ Grants the **Slimewalker** effect:
 
 ### Brew of Homestead
 - Teleports the player back to their assigned spawn point upon use  
+- Applies the Confusion effect to the player after use  
+- **Not affected by duration bonuses**  
 
 ---
 
