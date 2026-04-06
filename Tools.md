@@ -6,8 +6,6 @@ Hexalia introduces specialized tools used for gathering, rituals, and utility.
 
 ## Hex Focus
 
-![Tool](https://github.com/user-attachments/assets/fba175a6-7043-454f-b782-b492e8d8d3f4)
-
 The **Hex Focus** is the primary magical tool used to activate rituals and magical interactions.
 
 **Functions:**
@@ -18,8 +16,6 @@ The **Hex Focus** is the primary magical tool used to activate rituals and magic
 ---
 
 ## Athame
-
-![Tool](https://github.com/user-attachments/assets/eed0ee25-81d0-438a-b56b-de9ed9ef6e9f)
 
 A precision tool for harvesting and crafting.
 
@@ -47,7 +43,7 @@ A fast harvesting tool for clearing vegetation.
 A versatile, shifting tool.
 
 **Functions:**
-- Switches between **pickaxe** and **shovel** automatically when mining
+- Switches between **pickaxe** and **shovel** automatically when mining  
 - Pressing **Shift** while mining toggles the **3×3 mining mode**  
 - High enchantability  
 
@@ -68,9 +64,19 @@ A mystical tool for mob transport and storage.
 
 ---
 
-## Sage Pendant
+## Ladle
 
-![Tool](https://github.com/user-attachments/assets/70de1816-73bb-4483-a81c-3e5d19f69798)
+A utility tool used in the [Brewing](https://github.com/AstralyaStudios/Hexalia/wiki/Brewing) process.
+
+**Functions:**
+- **Stirs the Small Cauldron** to start brewing  
+- Required to initiate the cooking process  
+
+- Crafted using **Sticks** and a **Bowl**  
+
+---
+
+## Sage Pendant
 
 A magical artifact that enhances experience gain.
 
