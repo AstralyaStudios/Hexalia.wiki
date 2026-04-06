@@ -39,4 +39,4 @@ The Ancient Seed is a rare artifact containing primordial life energy, capable o
 - **Structures:** Can be found in **Jungle Pyramid** chests (low chance)
 
 ### Usage
-- **Transmutation:** Through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual), the Ancient Seed can be transformed into a **Kelpweave Blade**
+- **Transmutation:** Through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual), the Ancient Seed can be transformed into different tools.
