@@ -1,52 +1,83 @@
-![Blocks](https://github.com/user-attachments/assets/97888560-2b4e-4236-9a4d-0e17511381f0)
+# Blocks
 
-Hexalia introduces a variety of functional and decorative blocks that enhance both magical practicality and aesthetic building options.
+Hexalia adds functional and decorative blocks that enhance magic, farming, and building.
+
+---
 
 ## Functional Blocks
 
 ### Dreamcatcher
-A protective block that safeguards against phantom attacks. When placed, it burns any phantoms within a 16-block radius. The Dreamcatcher harnesses the properties of a **Fire Node** to create this protective aura, making it essential for safe nighttime exploration and base defense.
+A defensive block that protects against phantoms.
+
+- Requires a **Fire Node** to function (consumed on use)  
+- Active **only at night** while fueled  
+- Periodically affects phantoms in a radius:
+  - Sets them on fire  
+  - Applies **Slowness**  
+- Emits flame and smoke particles while active  
+- Can have its Fire Node removed by shift + right-click  
+
+---
 
 ### Shelf
-A specialized storage block designed specifically for potions and magical brews. Each Shelf contains multiple slots, with each slot capable of holding up to 6 bottles of any brew. Perfect for organizing your alchemical creations and keeping your potion collection neatly displayed and easily accessible.
+Storage block for brews and potions.
 
-### Rustic Oven
-A functional heating block used in magical cooking and brewing. The Rustic Oven serves as a heat source for small cauldrons, allowing you to gently warm mixtures and concoctions. Its controlled heating makes it ideal for delicate brewing processes that require precise temperature management.
+- Multiple slots  
+- Each Shelf holds up to **6 bottles**  
+- Designed for organized alchemy storage  
+
+---
 
 ### Infused Dirt & Farmland
-Special agricultural blocks infused with the magical properties of Siren Kelp.
 
 **Infused Dirt**
-- **Crafting:** 2 Dirt + 2 Siren Kelp
-- **Function:** Allows planting of [Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs).
-- **Special Feature:** Using bone meal on herbs planted in Infused Dirt can duplicate the herb, providing a sustainable source of ingredients
+- Crafted with Dirt + Siren Kelp  
+- Used to plant [Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs)  
+- Bone meal can duplicate planted herbs  
 
 **Infused Farmland**
-- **Creation:** Right-click Infused Dirt with a Hoe
-- **Features:**
-  - Crops never require water and the soil never dehydrates
-  - Players can walk on it without trampling crops
-  - Emits infused bubble particles when stepped on
-  - Right-click with a Shovel to revert to Infused Dirt
-- **Special Planting:** Supports Sugar Cane and Saltsprout without their usual planting requirements (water and sand, respectively)
+- Created by using a Hoe on Infused Dirt  
+- Never requires water or dehydrates  
+- Cannot be trampled  
+- Supports Sugar Cane and Saltsprout without normal requirements  
+- Reverts with a Shovel  
 
-## Flowers & Flora
-- **Begonia:** Found in Plains biomes, yields Pink Dye
-- **Lavender:** Found in Taiga biomes, yields Purple Dye  
-- **Dahlia:** Found in Forest biomes, yields Orange Dye  
-- **Nightshade Bush:** Yields Black Dye for dark decorative schemes
-- **Pale Mushroom:** A decorative fungus that emits a soft, ambient light
+---
 
-## Unique Decorations
-- **Candle Skull:** Created with a Candle and any Skull. Can be lit with Flint & Steel and extinguished by right-clicking
-- **Wither Candle Skull:** A variant using a Wither Skeleton Skull that emits eerie blue fire
+### Nesting Block
+Used in Silk Moth farming.
 
-## Natural World Generation
+- Silk Moths prefer laying eggs on this block over leaves  
+- Stores **Silkworms** after Egg Clusters hatch  
+- Features an **extraction-only inventory**  
 
-**Cottonwood Tree**
+---
 
-Found frequently in the Swamp biome. These distinctive trees feature Cottonwood Catkins that yield String when broken. Like Dark Oak trees, Cottonwood trees can be tapped for Tree Resin using a Stone Dagger. Occasionally, Silk Worm Cocoons can be found naturally spawning on their trunks.
+## Flora
 
-**Willow Tree**
+- **Begonia** → Pink Dye (Plains)  
+- **Lavender** → Purple Dye (Taiga)  
+- **Dahlia** → Orange Dye (Forest)  
+- **Nightshade Bush** → Black Dye  
+- **Pale Mushroom** → Emits soft light  
 
-Commonly appears in the Mangrove Swamp biome. Willow Trees are characterized by their sweeping branches and unique Mossy Willow Logs that generate naturally in the lower sections of the tree, adding to their ancient appearance.
+---
+
+## Decorations
+
+- **Candle Skull** → Crafted with a Candle and a Skeleton Skull can be lit up with a Flint and Steel and extinguish with a shift-right click.
+- **Wither Candle Skull** → Emits blue fire, requires a Wither Skeleton Skull to craft.
+
+---
+
+## World Generation
+
+### Cottonwood Tree
+- Found in Swamps  
+- Drops String (Catkins)  
+- Can be tapped for Tree Resin  
+- May spawn Silk Worm Cocoons  
+
+### Willow Tree
+- Found in Mangrove Swamps  
+- Features Mossy Willow Logs and sweeping branches  
