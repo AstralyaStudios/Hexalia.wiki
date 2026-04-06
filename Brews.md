@@ -90,7 +90,7 @@ Grants the **Arachnid Grace** effect:
 
 ### Brew of Hollow Silence
 Grants the **Hollow Silence** effect:
-- Silences your presence near sound-sensitive entities  
+- Silences your presence near sound-sensitive entities like the Warden 
 - Periodically applies **Darkness** while active  
 
 ---
