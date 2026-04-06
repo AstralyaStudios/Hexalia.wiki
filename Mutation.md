@@ -16,7 +16,7 @@
 - **Direct Use**: Apply Mutavis to mutate a single block  
 - **Area Effect**: Use on a Morphora Flower to affect nearby blocks  
 - **Modes**: Configurable to replace the block or drop the result as an item  
-- **Automation**: Dispensers can apply Mutavis to blocks or Morphora Flowers  
+- **Automation**: Dispensers can apply Mutavis to blocks or Morphora flowers
 
 ---
 
