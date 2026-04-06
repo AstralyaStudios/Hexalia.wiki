@@ -7,13 +7,16 @@
 ### TL;DR
 - Use **Mutavis** on blocks for single mutations  
 - Use it on a **Morphora Flower** for area mutations  
-- Transforms flora, stone, and basic blocks into new forms  
+- Can **transform blocks directly** or **drop the result as an item**  
+- Can be applied manually or via **Dispenser**  
 
 ---
 
 ## How It Works
 - **Direct Use**: Apply Mutavis to mutate a single block  
 - **Area Effect**: Use on a Morphora Flower to affect nearby blocks  
+- **Modes**: Configurable to replace the block or drop the result as an item  
+- **Automation**: Dispensers can apply Mutavis to blocks or Morphora Flowers  
 
 ---
 
@@ -53,11 +56,3 @@
 | Netherrack | Blackstone |
 | Dirt | Rooted Dirt |
 | Rooted Dirt | Podzol |
-
----
-
-## Notes
-- Requires **Mutavis**  
-- Crafted with: Bone Meal + Tree Resin + Crushed Herbs (×2)  
-- Stone mutations form a cycle  
-- Dirt chain: Dirt → Rooted Dirt → Podzol  
