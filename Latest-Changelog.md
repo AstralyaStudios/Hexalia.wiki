@@ -1,6 +1,6 @@
-# Hexalia 1.3
+# Hexalia 1.3.0
 
-Hexalia 1.3 introduces automation, major system overhauls, new creatures, and expanded equipment, improving both progression and gameplay depth.
+Hexalia 1.3.0 introduces automation, major system overhauls, new creatures, and expanded equipment, improving both progression and gameplay depth.
 
 ---
 
