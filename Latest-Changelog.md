@@ -209,10 +209,31 @@ Applies to:
 
 ---
 
+## *Integration**
+
+Recipe viewing and in-game documentation have been restructured to improve stability, compatibility, and clarity.
+
+* **REI added to Forge 1.20.1 and NeoForge 1.21.1**
+* **EMI added across all loaders and versions**
+* **JEI added to Fabric 1.20.1**
+* **Fabric 1.21.1 uses REI and EMI**
+* **Patchouli added across all loaders and versions**
+
+All Hexalia systems are fully supported across the available viewers, including custom categories for rituals, brewing, and processing.
+
+The **Verdant Grimoire** now provides in-game documentation for mechanics that are not explicitly shown in recipe viewers, including:
+* Enchanted Plant effects  
+* Censer aura combinations  
+* Brewing and system explanations  
+* Equipment, tools, entities, and automation  
+
+JEI is not included on Fabric 1.21.1 due to compatibility limitations with the current toolchain, making REI and EMI the stable alternatives on that version.
+
+---
+
 ## Visual & Technical
 
 - Updated textures  
-- Added JEI/EMI/REI integration  
 - Fixed enchantability tags  
 - Updated particles and recipes  
 - Bug fixes  
