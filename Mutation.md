@@ -30,7 +30,7 @@
 | Fern | Ghost Fern |
 | Lily Pad | Lotus Flower |
 | Cactus | Saltsprout |
-| Short Grass / Grass | Witchweed |
+| Azure Bluet | Witchweed |
 | Oak Sapling | Cottonwood Sapling |
 | Birch Sapling | Willow Sapling |
 
