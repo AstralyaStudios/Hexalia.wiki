@@ -1,36 +1,25 @@
-**Hexalia 1.3.2 — Stability & Compatibility Update**
+# Hexalia 1.3.3
 
-This update focuses on bug fixes, cross-loader consistency, interaction improvements, and restoring several broken systems across Fabric, Forge, and NeoForge.
+### Gameplay Fixes
 
-**Gameplay & Interaction Fixes**
+* Fixed Rootshaper pickaxe mode not dropping stone blocks on 1.21.1.
+* Fixed Foul, Frost, and Searing Sacs not throwing correctly.
+* Fixed Frost Sac projectile behavior on Forge 1.20.1.
 
-* Mutavis interactions have been fixed across supported versions.
-* Censers and Small Cauldrons now support Flint & Steel, Fire Charges, and dispenser automation.
-* Forge and NeoForge now support compatible modded fire starters.
+### World Generation
 
-**Rustic Bottle Fixes**
+* Fixed Silk Cocoon world generation on Fabric 1.21.1.
+* Verified Silk Cocoon and Silk Moth generation across all supported versions.
 
-* Silk Moths now properly preserve custom names and variants/colors after being bottled and placed again.
+### Recipes & Compatibility
 
-**Verdant Grimoire & Patchouli**
+* Verdant Grimoire can now only be crafted when Patchouli is installed.
+* Removed an outdated duplicate Mutavis recipe on Forge 1.20.1.
+* Verified Mortar & Pestle progression and Mutavis recipes across all projects.
+* Added **Architectury API** as a required dependency for **1.21.1**.
+* Fixed several gameplay and documentation inconsistencies across Fabric, Forge, and NeoForge.
 
-* Added the missing Ritual Brazier Grimoire entry.
-* Improved Patchouli compatibility and fixed optional-loading registry issues.
+### Verdant Grimoire
 
-**Gameplay & Recipe Fixes**
-
-* Infused Dirt can now be tilled correctly again.
-* Fixed Infused Farmland shovel interaction issues on NeoForge.
-* Restored the missing Mortar & Pestle recipe.
-* Witchweed mutations now use Azure Bluets instead of Grass.
-
-**Rendering & Sync Fixes**
-
-* Fixed Small Cauldron renderer log spam on NeoForge 1.21.1.
-* Fixed Censer herb rendering/synchronization issues on Fabric 1.21.1.
-
-**Internal Improvements**
-
-* Improved cross-loader consistency across Fabric, Forge, and NeoForge.
-* Fixed several interaction-routing and synchronization issues introduced by 1.21.1 API changes.
-* Updated all current projects to Hexalia 1.3.2.
+* Improved documentation for the Mortar & Pestle, Brewing, Mutavis, and Ritual Brazier.
+* Fixed broken Patchouli links and clarified several progression steps.
