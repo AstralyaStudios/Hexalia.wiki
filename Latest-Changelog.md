@@ -48,7 +48,7 @@
 
 - Several smaller gameplay changes:
   * Silkworm Egg output increased to **2**.
-  * Sacs now stack to **16**.
+  * Most Sacs now stack to 16, with the Purifying Sac retaining its existing stack size.
   * Dreamcatchers no longer require a Fire Node in their crafting recipe; Fire Nodes remain their fuel.
   * Crouch-breaking a Herb Jar drops an empty jar and releases its stored contents separately.
   * Spiritroot Tethers now provide clearer stored-entity feedback and an occupied glint.
@@ -74,4 +74,8 @@
   * Recipe viewer categories split into **Nature, Celestial, and Summoning**.
   * Improved ritual requirement text and layout.
   * Censer targeting performance improvements.
+  * Hexalia's passive accessories can now activate from the offhand as well as supported accessory slots.
+  * Expanded accessory compatibility across Accessories, Trinkets, and Curios, depending on the mod loader.
+  * Improved Witchheart Cluster activation and removal behavior to prevent its bonus hearts from lingering.
+  * Updated the Morphora texture.
   * 1.20.1 armor rendering fixes across Fabric and Forge.
