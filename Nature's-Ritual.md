@@ -2,54 +2,22 @@
 
 ***
 
-The **Ritual Table** is an advanced crafting station that performs multi-step magical transmutations using braziers, salt, and crop energy.
+## Nature's Ritual
 
-### TL;DR
-1. Place the table with **4 braziers** (2 blocks N/S/E/W)  
-2. Add ingredients to braziers and **salt** them  
-3. Place base item on the table  
-4. Ensure **8+ fully grown crops** nearby  
-5. Activate with a **Hex Focus**  
+Nature's Ritual harnesses the energy of mature crops to transform items into magical creations.
 
-**Cost:** Consumes ingredients, salt, and resets nearby crops to seedlings  
+### Performing the Ritual
 
----
+1. Place a Ritual Table near mature crops.
+2. Place Ritual Braziers within 8 blocks horizontally, at the same height as the Table. No specific pattern is required.
+3. Place the catalyst on the Ritual Table.
+4. Place each offering in a separate Brazier and add Salt to each.
+5. Activate the Ritual Table with a Hex Focus.
 
-## Requirements
-- 1 **Ritual Table**  
-- 4 **Ritual Braziers** (cardinal directions, 2 blocks away)  
-- **Salt** (for each brazier)  
-- **Hex Focus**  
-- At least **8 fully grown crops** (within ~8 blocks)  
+### Environmental Requirements
 
----
+The number of mature crops required depends on the recipe, with a configurable default of 8.
 
-## Process
-1. Place base item on the table  
-2. Load braziers with recipe ingredients  
-3. Salt all braziers  
-4. Activate with **Hex Focus**  
+Upon successful completion, the catalyst transforms into the result and the selected crops return to an early growth stage.
 
-- Ritual lasts ~**8 seconds**  
-- Ingredients and salt are consumed  
-- Particles flow from braziers to table  
-
----
-
-## Results
-- Base item transforms into the result  
-- Nearby crops revert to **seedlings**  
-
----
-
-## Failure
-- Missing salt  
-- Wrong ingredients  
-- Fewer than 8 crops  
-- Interrupting the ritual  
-
----
-
-## Notes
-- Best used near farms  
-- Braziers can be pre-loaded  
+Offerings and Salt are consumed during the ritual. Cancelling after this stage does not refund them, but crops remain unaffected unless the ritual succeeds.
