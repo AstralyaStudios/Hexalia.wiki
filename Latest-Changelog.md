@@ -43,7 +43,7 @@
 - Improved Salt recipe compatibility with other mods.
 - Expanded biome-tag compatibility for Hexalia's world generation across both Minecraft versions.
 - Added compatibility with the Agglomeration accessory from **Things** on Fabric 1.20.1.
-- Gale Sacs use Windsong in their Minecraft 1.20.1 recipe and a Wind Charge in Minecraft 1.21.1.
+- Gale Sacs use a Feather in their Minecraft 1.20.1 recipe and a Wind Charge in Minecraft 1.21.1.
 
 ### Community Contributions
 
