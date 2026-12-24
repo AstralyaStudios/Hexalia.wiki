@@ -26,7 +26,7 @@ The **Censer** burns combinations of [herbs](https://github.com/AstralyaStudios/
 | **Ethereal Grazing** | Ghost Fern | Siren Kelp | Forces same-species animals to breed |
 | **Miner’s Respite** | Dreamshroom | Spirit Bloom | Grants Night Vision & Haste II; repairs anvils |
 | **Tide’s Memory** | Dreamshroom | Siren Kelp | Releases aquatic loot in large bodies of water; may summon a Guardian |
-| **Phantom Drift** | Dreamshroom | Ghost Fern | Moves items into nearby containers |
+| **Phantom Drift** | Dreamshroom | Ghost Fern | Moves nearby items into containers with available storage space. |
 | **Blighted Bloom** | Witchweed | Dreamshroom | Spreads mycelium, grows mushrooms, rare Cow to Mooshroom conversion |
 | **Tidal Pull** | Witchweed | Siren Kelp | Pulls mobs and items toward the censer |
 | **Withering Calm** | Witchweed | Ghost Fern | Applies Wither II and removes aggression from mobs |
@@ -35,6 +35,10 @@ The **Censer** burns combinations of [herbs](https://github.com/AstralyaStudios/
 ---
 
 ## Notes
-- Effects apply in an area around the censer  
-- Requires valid herb combinations to activate  
-- Unlocks upon obtaining a **Censer**  
+
+- Effects only apply while the Censer is lit.
+- The default effect radius is 16 blocks.
+- The default effect duration is 6 minutes.
+- Both radius and duration can be adjusted through [Configuration](https://github.com/AstralyaStudios/Hexalia/wiki/Configuration).
+- Requires a valid herb combination to activate.
+- The corresponding advancement unlocks upon obtaining a **Censer**.
