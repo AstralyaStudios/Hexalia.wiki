@@ -39,6 +39,17 @@
 - Prevents creeper explosions in a large area  
 - Withers after use → becomes Dead Bush  
 
+### Waylock
+
+Waylock is an enchanted plant that redirects nearby teleportation toward itself and produces Warp Sap.
+
+- Obtained through Nature's Ritual, using a Celestial Bloom as the catalyst and 5 mature crops.
+- Activated or deactivated using a Hex Focus.
+- Redirects eligible teleportation within a 24-block radius by default.
+- After accumulating 5 charges, Warp Sap can be collected using a Glass Bottle.
+
+Warping Idols and Veilroot Gateways are unaffected by Waylock.
+
 ---
 
 ## Notes
