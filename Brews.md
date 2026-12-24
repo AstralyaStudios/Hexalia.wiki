@@ -95,6 +95,20 @@ Grants the **Hollow Silence** effect:
 
 ---
 
+### Brew of Gravebloom
+
+Grants Gravebloom for 90 seconds. Defeating hostile creatures while under its effect creates a small patch of moss and vegetation.
+
+---
+
+### Brew of Fading Veil
+
+Grants Fading Veil for 20 seconds, making the player translucent and allowing them to pass through most walls without suffering suffocation damage.
+
+Bedrock cannot be traversed.
+
+---
+
 ## Unlocking Requirements
 
 All brews are unlocked by obtaining a **Rustic Bottle**.
