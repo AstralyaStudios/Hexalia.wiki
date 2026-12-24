@@ -62,3 +62,24 @@ Summoning Ritual combines natural energy, magical offerings, and the soul of a l
 6. Once the offerings have been consumed, defeat a nearby living creature with an Athame.
 
 Upon successful summoning, the selected crops return to an early growth stage.
+
+***
+
+## Ritual Brazier
+
+Ritual Braziers hold magical offerings used in Nature's, Celestial, and Summoning Rituals.
+
+### Obtaining
+
+Sneak and use an Athame on wooden planks to create a Ritual Brazier.
+
+### Usage
+
+- Place Braziers within 8 blocks horizontally of a Ritual Table, at the same height.
+- Place one offering in each Brazier, including repeated ingredients.
+- Add Salt or a compatible alternative to each participating Brazier.
+- Activate the Ritual Table with a Hex Focus.
+
+Only Braziers matching the ritual recipe participate. Offerings and Salt are consumed, while the Braziers remain reusable.
+
+No specific placement pattern is required.
