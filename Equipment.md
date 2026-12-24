@@ -74,3 +74,7 @@ Thrown by **sneak + use** (some can be used directly).
 
 ### Searing Sac
 - Applies **Bleeding** and **burning** in an area  
+
+### Gale Sac
+
+- A throwable sac that deals 4 damage, knocks back nearby creatures and clears cobwebs within a 3-block radius.
