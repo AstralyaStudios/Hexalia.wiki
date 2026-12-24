@@ -83,3 +83,5 @@ A throwable axe that returns to its wielder and deals additional fire damage.
 Sneak and use Cinderhew on logs to convert them into Charcoal.
 
 Obtained through Nature's Ritual.
+
+---
