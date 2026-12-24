@@ -1,42 +1,38 @@
-# Elemental Nodes
+Additional Resources are natural and magical materials used throughout Hexalia in rituals, brewing, crafting, and magical equipment.
 
-![Elemental Nodes](https://github.com/user-attachments/assets/1ae3e2c4-8dbc-4a47-ab46-e5eeec4abda8)
+---
 
-Elemental Nodes are representations of the four classical elements, used as components. Each node is created through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual) at the Ritual Table.
+## Elemental Nodes
 
-### Obtaining Elemental Nodes
-All nodes are crafted by transmuting an **Amethyst Shard** with one plant and one element-related item:
+Elemental Nodes represent the four classical elements and serve as components in magical recipes.
 
-| Elemental Node | Required Components |
-| :--- | :--- |
-| **Water Node** | Amethyst Shard + Lily Pad + Ink Sac |
-| **Air Node** | Amethyst Shard + Dandelion + Feather |
-| **Fire Node** | Amethyst Shard + Sunflower + Coal |
-| **Earth Node** | Amethyst Shard + Brown Mushroom + Clay Ball |
+Each Node is obtained through [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Rituals), using an Amethyst Shard as the catalyst.
 
-## Tree Resin
+| Elemental Node | Catalyst | Offerings |
+| :--- | :--- | :--- |
+| **Water Node** | Amethyst Shard | Lily Pad, Ink Sac |
+| **Air Node** | Amethyst Shard | Dandelion, Feather |
+| **Fire Node** | Amethyst Shard | Sunflower, Coal |
+| **Earth Node** | Amethyst Shard | Brown Mushroom, Clay Ball |
 
-![Resin](https://github.com/user-attachments/assets/5135519c-1927-4da8-a27b-8a92bf8ee7eb)
+---
 
-Tree Resin is a sticky, aromatic substance harvested from specific trees in the world.
+## Additional Resources
 
-### Obtaining
-- **Source:** Harvested from **Dark Oak Logs** or **Cottonwood Logs**
-- **Method:** Use an [Athame](https://github.com/AstralyaStudios/Hexalia/wiki/Tools#athame) on the logs to extract resin, however, that turns the logs into Stripped Logs.
+| Resource Name | Obtaining | Primary Use |
+| :--- | :--- | :--- |
+| **Tree Resin** | Use an Athame on eligible Dark Oak or Cottonwood Logs. | Used in brewing, rituals, and crafting recipes. |
+| **Ancient Seed** | Rarely found in Jungle Pyramid loot chests. | Used as a catalyst to create powerful magical tools and equipment through Nature's Ritual. |
+| **Warp Sap** | Collected from a charged Waylock using a Glass Bottle. | Used to create Warping Idols, Veilroot Gateways, and the Brew of Fading Veil. |
 
-### Usage
-- **Brewing:** Essential ingredient for the [Brew of Homestead](https://github.com/AstralyaStudios/Hexalia/wiki/Brews#brew-of-homestead)
-- **Rituals:** Used as a binding agent in certain transmutation rituals
-- **Crafting:** Component in various adhesive and preservation recipes
+---
 
-## Ancient Seed
+### Important Note: Tree Resin
 
-![Ancient Seed](https://github.com/user-attachments/assets/9cd2db90-c961-4e73-9654-9f4286f77df6)
+Extracting Tree Resin strips the affected log. Resin cannot be harvested from already stripped logs.
 
-The Ancient Seed is a rare artifact containing primordial life energy, capable of growing into powerful magical plants or being transformed into legendary equipment.
+### Important Note: Warp Sap
 
-### Obtaining
-- **Structures:** Can be found in **Jungle Pyramid** chests (low chance)
+A Waylock must accumulate 5 teleportation charges by default before Warp Sap can be collected.
 
-### Usage
-- **Transmutation:** Through a [Nature's Ritual](https://github.com/AstralyaStudios/Hexalia/wiki/Nature's-Ritual), the Ancient Seed can be transformed into different tools.
+For more information, visit [Enchanted Plants](https://github.com/AstralyaStudios/Hexalia/wiki/Enchanted-Plants).
