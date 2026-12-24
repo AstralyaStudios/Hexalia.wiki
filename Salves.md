@@ -1,4 +1,4 @@
-![Salves](https://github.com/user-attachments/assets/placeholder-image.png)
+![Salves](https://github.com/user-attachments/assets/5ad6f2f3-b38a-4712-8163-8522108d3a2e)
 
 ***
 
@@ -23,6 +23,11 @@
 
 ### Mender’s Salve
 - Grants **Regeneration** for a short duration  
+
+### Brineglow Salve
+
+- Improves underwater vision and mining speed for 90 seconds. Its mining benefit does not stack with Aqua Affinity.
+- Crafted using a Mortar and Pestle with Siren Paste, Lotus Blossom and Tree Resin.
 
 ---
 
