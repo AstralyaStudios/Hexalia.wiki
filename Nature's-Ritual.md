@@ -21,3 +21,44 @@ The number of mature crops required depends on the recipe, with a configurable d
 Upon successful completion, the catalyst transforms into the result and the selected crops return to an early growth stage.
 
 Offerings and Salt are consumed during the ritual. Cancelling after this stage does not refund them, but crops remain unaffected unless the ritual succeeds.
+
+***
+
+## Celestial Ritual
+
+Celestial Ritual harnesses the energy of Celestial Blooms to create magical items.
+
+### Performing the Ritual
+
+1. Place a Ritual Table near Celestial Blooms at the same height.
+2. Arrange Ritual Braziers within 8 blocks horizontally, at the Table's height.
+3. Place the catalyst on the Table and the offerings in separate Braziers.
+4. Add Salt to each participating Brazier.
+5. Activate the Ritual Table with a Hex Focus at night.
+
+### Environmental Requirements
+
+Each recipe requires a specific number of living Celestial Blooms. Both Fresh and Withered Blooms count.
+
+Upon successful completion, the catalyst transforms into the result and the selected Blooms advance one stage toward decay:
+
+**Fresh → Withered → Dead Bush**
+
+Cancelling before completion leaves the Blooms intact, although previously consumed offerings and Salt are not refunded.
+
+***
+
+## Summoning Ritual
+
+Summoning Ritual combines natural energy, magical offerings, and the soul of a living creature to summon an entity.
+
+### Performing the Ritual
+
+1. Place a Ritual Table near the required number of mature crops.
+2. Arrange Ritual Braziers within 8 blocks horizontally, at the Table's height.
+3. Place the catalyst on the Table and the offerings in separate Braziers.
+4. Add Salt to each participating Brazier.
+5. Activate the Ritual Table with a Hex Focus.
+6. Once the offerings have been consumed, defeat a nearby living creature with an Athame.
+
+Upon successful summoning, the selected crops return to an early growth stage.
