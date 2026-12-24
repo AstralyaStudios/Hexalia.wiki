@@ -1,4 +1,4 @@
-<img width="1207" height="314" alt="494117327-d8fb0bf5-c707-47a0-b2e7-99e1e3bab2ae" src="https://github.com/user-attachments/assets/aa7c6920-7710-4603-8013-d3058eeb1858" />
+![Cauldron](https://github.com/user-attachments/assets/aa7c6920-7710-4603-8013-d3058eeb1858)
 
 ***
 
