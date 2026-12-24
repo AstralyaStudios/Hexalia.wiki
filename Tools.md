@@ -76,10 +76,10 @@ A utility tool used in the [Brewing](https://github.com/AstralyaStudios/Hexalia/
 
 ---
 
-## Sage Pendant
+### Cinderhew
 
-A magical artifact that enhances experience gain.
+A throwable axe that returns to its wielder and deals additional fire damage.
 
-**Effect:**
-- Increases XP when held in off-hand  
-- Consumes durability when XP is used  
+Sneak and use Cinderhew on logs to convert them into Charcoal.
+
+Obtained through Nature's Ritual.
