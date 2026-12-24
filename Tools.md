@@ -85,3 +85,7 @@ Sneak and use Cinderhew on logs to convert them into Charcoal.
 Obtained through Nature's Ritual.
 
 ---
+
+### Heartseed
+
+A rare magical item obtained through Nature's Ritual that instantly tames eligible animals.
