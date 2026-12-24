@@ -1,83 +1,81 @@
 # Blocks
 
-Hexalia adds functional and decorative blocks that enhance magic, farming, and building.
+Hexalia adds functional and decorative blocks that enhance magic, farming, storage, and building.
 
 ---
 
 ## Functional Blocks
 
 ### Dreamcatcher
-A defensive block that protects against phantoms.
 
-- Requires a **Fire Node** to function (consumed on use)  
-- Active **only at night** while fueled  
-- Periodically affects phantoms in a radius:
-  - Sets them on fire  
-  - Applies **Slowness**  
-- Emits flame and smoke particles while active  
-- Can have its Fire Node removed by shift + right-click  
+A defensive block that protects against Phantoms.
 
----
+- Requires a **Fire Node** as fuel.
+- Active only at night while fueled.
+- Sets nearby Phantoms on fire and applies Slowness.
+- Emits flame and smoke particles while active.
+- Sneak and right-click to retrieve its Fire Node.
 
 ### Shelf
-Storage block for brews and potions.
 
-- Multiple slots  
-- Each Shelf holds up to **6 bottles**  
-- Designed for organized alchemy storage  
+A storage block designed for organized alchemy storage.
 
----
+- Holds up to **6 bottles**.
+- Supports Brews and potions.
 
 ### Infused Dirt & Farmland
 
-**Infused Dirt**
-- Crafted with Dirt + Siren Kelp  
-- Used to plant [Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs)  
-- Bone meal can duplicate planted herbs  
+| Block | Obtaining | Properties |
+| :--- | :--- | :--- |
+| **Infused Dirt** | Craft Dirt with Siren Kelp. | Supports Herbs and allows their duplication using Bone Meal. |
+| **Infused Farmland** | Use a Hoe on Infused Dirt. | Never dehydrates, cannot be trampled, and supports Sugar Cane and Saltsprout without their normal requirements. |
 
-**Infused Farmland**
-- Created by using a Hoe on Infused Dirt  
-- Never requires water or dehydrates  
-- Cannot be trampled  
-- Supports Sugar Cane and Saltsprout without normal requirements  
-- Reverts with a Shovel  
-
----
+Infused Farmland can be reverted to Infused Dirt using a Shovel.
 
 ### Nesting Block
-Used in Silk Moth farming.
 
-- Silk Moths prefer laying eggs on this block over leaves  
-- Stores **Silkworms** after Egg Clusters hatch  
-- Features an **extraction-only inventory**  
+A functional block used in Silk Moth farming.
+
+- Silk Moths prefer laying eggs on Nesting Blocks over Leaves.
+- Automatically stores Silkworms after Egg Clusters hatch.
+- Features an extraction-only inventory.
+
+For more information, visit [Silk Moth](https://github.com/AstralyaStudios/Hexalia/wiki/Silk-Moth).
 
 ---
 
 ## Flora
 
-- **Begonia** → Pink Dye (Plains)  
-- **Lavender** → Purple Dye (Taiga)  
-- **Dahlia** → Orange Dye (Forest)  
-- **Nightshade Bush** → Black Dye  
-- **Pale Mushroom** → Emits soft light  
+| Plant Name | Natural Habitat | Primary Use |
+| :--- | :--- | :--- |
+| **Begonia** | Plains | Pink Dye. |
+| **Lavender** | Taiga | Purple Dye. |
+| **Dahlia** | Forests | Orange Dye. |
+| **Nightshade Bush** | — | Black Dye. |
+| **Pale Mushroom** | — | Emits soft light and can grow on suitable log surfaces. |
+
+For magical flora, visit [Herbs](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs) and [Enchanted Plants](https://github.com/AstralyaStudios/Hexalia/wiki/Enchanted-Plants).
 
 ---
 
 ## Decorations
 
-- **Candle Skull** → Crafted with a Candle and a Skeleton Skull can be lit up with a Flint and Steel and extinguish with a shift-right click.
-- **Wither Candle Skull** → Emits blue fire, requires a Wither Skeleton Skull to craft.
+| Block Name | Description |
+| :--- | :--- |
+| **Candle Skull** | Crafted using a Candle and a Skeleton Skull. |
+| **Wither Candle Skull** | Crafted using a Wither Skeleton Skull and emits blue flames when lit. |
+
+Candle Skulls can be lit using Flint and Steel and extinguished by sneaking and right-clicking.
 
 ---
 
-## World Generation
+## Other Functional Blocks
 
-### Cottonwood Tree
-- Found in Swamps  
-- Drops String (Catkins)  
-- Can be tapped for Tree Resin  
-- May spawn Silk Worm Cocoons if [Ghost Ferns](https://github.com/AstralyaStudios/Hexalia/wiki/Herbs#herbs) are planted nearby.
+| Block | Documentation |
+| :--- | :--- |
+| **Ritual Table & Ritual Brazier** | [Rituals](https://github.com/AstralyaStudios/Hexalia/wiki/Rituals) |
+| **Small Cauldron** | [Brewing](https://github.com/AstralyaStudios/Hexalia/wiki/Brewing) |
+| **Censer** | [Censer](https://github.com/AstralyaStudios/Hexalia/wiki/Censer) |
+| **Mortar and Pestle** | [Mortar and Pestle](https://github.com/AstralyaStudios/Hexalia/wiki/Mortar-and-Pestle) |
 
-### Willow Tree
-- Found in Mangrove Swamps  
-- Features Mossy Willow Logs and sweeping branches  
+For wood types, natural foliage, and tree-related resources, visit [Trees](https://github.com/AstralyaStudios/Hexalia/wiki/Trees).
