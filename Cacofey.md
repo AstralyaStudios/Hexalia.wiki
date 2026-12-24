@@ -1,50 +1,56 @@
-Silk Moths are delicate magical insects found in Forest biomes. They are the primary source of Silk Fiber, a material used in magical equipment, Idols, and other crafting recipes.
+The Cacofey is a mischievous magical creature found in Jungle biomes. Although troublesome in the wild, it can be tamed and turned into a useful farming companion.
 
 ---
 
-## Behavior
+## Wild Behavior
 
-Silk Moths are attracted to certain light sources, including Lanterns, Salt Lamps, and Sea Lanterns. When no suitable light source is nearby, they wander or rest.
+Wild Cacofey approach players carrying food, steal an edible item, and flee before consuming it.
 
-Silk Moths come in four color variants: Brown, Black, Blue, and Pink.
-
----
-
-## Breeding and Capturing
-
-| Interaction | Required Item | Description |
-| :--- | :--- | :--- |
-| **Breeding** | Fragrant Nectar | Allows Silk Moths to reproduce. |
-| **Capturing** | Rustic Bottle | Captures a Silk Moth for transportation. |
-
-Fragrant Nectar is prepared using a Mortar and Pestle.
+Certain foods, including Galeberries Cookies, are ignored during theft attempts.
 
 ---
 
-## Lifecycle
+## Taming
 
-| Stage | Description |
+Cacofey can be tamed using Galeberries Cookies. Each attempt has a chance of successfully taming the creature.
+
+Once tamed, a Cacofey becomes a companion capable of assisting with farming.
+
+---
+
+## Companion Modes
+
+| Mode | Behavior |
 | :--- | :--- |
-| **Egg Cluster** | Laid by Silk Moths on Leaves or Nesting Blocks. Eventually hatches into Silkworms. |
-| **Silkworm** | Can be placed on compatible logs to create a Silkworm Cocoon. |
-| **Silkworm Cocoon** | Transforms into a Silk Moth when activated using a compatible light source. |
-| **Silk Moth** | An adult moth capable of breeding and laying Egg Clusters. |
-
-Silkworm Cocoons can also generate naturally on Dark Oak and Cottonwood trees. Breaking a Cocoon releases a Silkworm.
+| **Follow** | Follows its owner. |
+| **Stay** | Remains in place. |
+| **Wander** | Moves freely and performs farming tasks when assigned an anchor. |
 
 ---
 
-## Obtaining Silk Fiber
+## Setting an Anchor
 
-Silk Fiber can be obtained through two methods:
+An anchor is a storage container that serves as the Cacofey's home and collection point.
 
-- Combining Silkworms with Leaves.
-- Killing Silk Moths, which drop 1–2 Silk Fiber.
+1. Use a Hex Focus on a tamed Cacofey to attune it.
+2. Use the attuned Hex Focus on a Chest or another compatible storage container.
+3. Set the Cacofey to Wander mode.
+
+The assigned container determines the area in which the Cacofey performs its farming tasks.
 
 ---
 
-## Nesting Blocks
+## Farming Assistance
 
-Nesting Blocks provide a dedicated location for Silk Moths to lay their eggs.
+An anchored Cacofey in Wander mode will:
 
-When an Egg Cluster hatches inside a Nesting Block, the resulting Silkworms are automatically stored within it, allowing for convenient collection and cultivation.
+1. Search for nearby mature crops.
+2. Harvest a crop and collect one resulting item.
+3. Reset or replant the harvested crop.
+4. Return to its anchor and deposit the collected item.
+
+The Cacofey repeats this process whenever suitable mature crops are available.
+
+### Important Note: Farming Requirements
+
+The Cacofey must be tamed, assigned to a compatible storage container, and set to Wander mode for its farming behavior to function.
