@@ -1,40 +1,28 @@
-![Herbs](https://github.com/user-attachments/assets/d8fb0bf5-c707-47a0-b2e7-99e1e3bab2ae)
+<img width="1207" height="314" alt="494117327-d8fb0bf5-c707-47a0-b2e7-99e1e3bab2ae" src="https://github.com/user-attachments/assets/aa7c6920-7710-4603-8013-d3058eeb1858" />
 
 ***
 
-The **Small Cauldron** is a brewing station used to create magical concoctions through a heat-based process using water, ingredients, and stirring.
+## Brewing
 
-To learn recipes and effects, see [Brews](https://github.com/AstralyaStudios/Hexalia/wiki/Brews).
+Brewing allows players to combine ingredients in a Small Cauldron to create magical Brews and potions.
 
----
+### Brewing Process
 
-## Brewing Flow
-1. Add **water** to the cauldron  
-2. Insert up to **4 ingredients**  
-3. **Stir with a Ladle**  
-4. Let it **cook**  
-5. Collect the result  
+1. Fill a Small Cauldron with water and light it.
+2. Add the required ingredients individually.
+3. Stir the mixture using a Ladle in your main hand.
+4. Keep the Cauldron lit until cooking is complete.
+5. Collect the finished mixture using the appropriate bottles.
 
-- Default cooking time: **4 minutes**  
-- Must be **lit with Flint and Steel**  
-- Cauldron must have space for output  
+### Bottling
 
----
+- **Rustic Bottles:** Used for Hexalia's Brews.
+- **Glass Bottles:** Used for regular potions. Hold enough bottles for the entire recipe output.
 
-## Results & Failures
-- Valid recipes produce the intended brew  
-- Invalid combinations create **Spoiled Mixture**  
+### Spoiling and Overcooking
 
-### Spoiled Mixture
-- Emits corrupted particles in a 3×3 area  
-- Applies **Poison** to nearby players  
-- Can be cleansed with **Lotus Blossom** or by breaking the cauldron  
+Invalid ingredient combinations spoil and may harm nearby entities until cleansed or removed.
 
-### Overcooking
-- Leaving a finished brew for **4+ minutes** reduces it to a single serving  
+A finished mixture normally provides two servings. Leaving it heated for an additional 4 minutes reduces it to one serving. Extinguishing the Cauldron pauses overcooking.
 
----
-
-## Ladle
-A **Ladle** is required to stir the cauldron and start the brewing process.  
-- Crafted using **Sticks** and a **Bowl**  
+Loose ingredients can be removed with an empty hand before cooking begins.
