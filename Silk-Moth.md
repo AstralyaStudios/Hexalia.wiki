@@ -1,63 +1,50 @@
-# Silk Moths
-
-Silk Moths are delicate magical insects found in **Forests** biomes, essential for producing silk-based resources.
+Silk Moths are delicate magical insects found in Forest biomes. They are the primary source of Silk Fiber, a material used in magical equipment, Idols, and other crafting recipes.
 
 ---
 
 ## Behavior
 
-Fragile (2 hearts) and strongly tied to light:
+Silk Moths are attracted to certain light sources, including Lanterns, Salt Lamps, and Sea Lanterns. When no suitable light source is nearby, they wander or rest.
 
-- **Light Attraction:** Drawn to blocks tagged as `attracts_moth` (Lanterns, Salt Lamps, Sea Lanterns, etc.)  
-- **Hovering:** Will hover around nearby light sources rather than idling  
-- **Idle State:** Wander or rest when no light is present  
-- **Variants:** Brown, Black, Blue, and Pink  
+Silk Moths come in four color variants: Brown, Black, Blue, and Pink.
 
 ---
 
-## Breeding
+## Breeding and Capturing
 
-- Can be bred using **Fragrant Nectar**  
-- Fragrant Nectar is crafted via the [Mortar and Pestle](https://github.com/AstralyaStudios/Hexalia/wiki/Mortar-And-Pestle)  
+| Interaction | Required Item | Description |
+| :--- | :--- | :--- |
+| **Breeding** | Fragrant Nectar | Allows Silk Moths to reproduce. |
+| **Capturing** | Rustic Bottle | Captures a Silk Moth for transportation. |
 
----
-
-## Silk Resources
-
-### Silk Fiber
-- Dropped on death: **1–2 Silk Fiber**
-- Obtained by combining Silkworms with Leaves.  
-- Used in crafting (e.g., Idols, Cobwebs)
-
-### Capturing
-- Right-click with a **Rustic Bottle** to capture  
-- Preserves name and data for transport  
+Fragrant Nectar is prepared using a Mortar and Pestle.
 
 ---
 
 ## Lifecycle
 
-### Egg Laying
-- Moths lay **Egg Clusters** on:
-  - Leaves  
-  - **Nesting Block** (priority)
+| Stage | Description |
+| :--- | :--- |
+| **Egg Cluster** | Laid by Silk Moths on Leaves or Nesting Blocks. Eventually hatches into Silkworms. |
+| **Silkworm** | Can be placed on compatible logs to create a Silkworm Cocoon. |
+| **Silkworm Cocoon** | Transforms into a Silk Moth when activated using a compatible light source. |
+| **Silk Moth** | An adult moth capable of breeding and laying Egg Clusters. |
 
-### Hatching
-- Eggs hatch into **Silkworms** that drops on the world as an item entity
-- When Eggs are hatched in a Nesting Block, silkworms are stored automatically  
-
-### Silkworms
-- Can be placed on logs (right-click) to form a **Silkworm Cocoon**
+Silkworm Cocoons can also generate naturally on Dark Oak and Cottonwood trees. Breaking a Cocoon releases a Silkworm.
 
 ---
 
-## Silkworm Cocoons
+## Obtaining Silk Fiber
 
-### Generation
-- Naturally spawn on:
-  - **Dark Oak** (Dark Forest)  
-  - **Cottonwood** (Swamps)
+Silk Fiber can be obtained through two methods:
 
-### Interaction
-- **Right-click with a light source** (Lantern, Torch, etc.) → spawns a **Silk Moth** after a short delay  
-- Breaking the cocoon releases a **Silkworm**  
+- Combining Silkworms with Leaves.
+- Killing Silk Moths, which drop 1–2 Silk Fiber.
+
+---
+
+## Nesting Blocks
+
+Nesting Blocks provide a dedicated location for Silk Moths to lay their eggs.
+
+When an Egg Cluster hatches inside a Nesting Block, the resulting Silkworms are automatically stored within it, allowing for convenient collection and cultivation.
