@@ -1,79 +1,109 @@
 # Configuration
 
-Hexalia includes configurable settings for gameplay balance, block behavior, enchanted plants, and client-side visuals.
+Hexalia includes configurable settings for gameplay balance, rituals, block behavior, enchanted plants, transportation, and visual effects.
+
+---
+
+## Configuration Files
+
+| Minecraft Version | Mod Loader | Configuration File |
+| :--- | :--- | :--- |
+| **1.20.1** | Fabric | `config/hexalia.json` |
+| **1.20.1** | Forge | Common and client TOML files. |
+| **1.21.1** | Fabric | `config/hexalia-common.properties` |
+| **1.21.1** | NeoForge | Common TOML file. |
+
+---
+
+## Rituals
+
+| Setting | Default | Description |
+| :--- | :--- | :--- |
+| **Mature Crops** | 8 | Required mature crops for Nature's Ritual when not specified by the recipe. |
+
+---
 
 ## Functional Blocks
 
-### Censer
-- **Effect Radius:** Area affected by censer effects (default: 16 blocks)
-- **Effect Duration:** Duration of censer effects (default: 7200 ticks / 6 minutes)
+| Block | Setting | Default | Description |
+| :--- | :--- | :--- | :--- |
+| **Censer** | Effect Radius | 16 blocks | Area affected by Censer effects. |
+| **Censer** | Effect Duration | 6 minutes | Duration of Censer effects. |
+| **Small Cauldron** | Overcooking Duration | 4 minutes | Time before a finished mixture is reduced to one serving. |
+| **Dreamcatcher** | Detection Radius | 16 blocks | Range for detecting Phantoms. |
+| **Dreamcatcher** | Phantom Ignite Duration | 5 seconds | Burn duration applied to Phantoms. |
+| **Egg Cluster** | Hatch Duration | 8 minutes | Time required for Egg Clusters to hatch. |
 
-### Small Cauldron
-- **Brewing Duration:** Time required to finish brewing (default: 4800 ticks / 4 minutes)
-- **Overcooked Duration:** Time before brewing becomes overcooked (default: 4800 ticks / 4 minutes)
-
-### Dreamcatcher
-- **Detection Radius:** Range for detecting phantoms (default: 16 blocks)
-- **Phantom Ignite Duration:** Burn time applied to phantoms (default: 100 ticks / 5 seconds)
-
-### Egg Cluster
-- **Hatch Duration:** Time required for egg clusters to hatch (default: 9600 ticks / 8 minutes)
+---
 
 ## Tools & Items
 
-### Mutation
-- **Spawns Item Entity:** Whether mutations spawn item entities instead of directly placing blocks (default: true)
+| Item / Mechanic | Setting | Default | Description |
+| :--- | :--- | :--- | :--- |
+| **Mutation** | Spawns Item Entity | True | Determines whether mutations spawn items instead of directly placing blocks. |
+| **Mandrake** | Scream Radius | 5 blocks | Area affected by the Mandrake's scream. |
+| **Mandrake** | Stun Duration | 6 seconds | Duration of the stun effect. |
+| **Foul Sac** | Cloud Duration | 8 seconds | Duration of the poison cloud. |
+| **Frost Sac** | Cloud Duration | 8 seconds | Duration of the frost cloud. |
+| **Searing Sac** | Cloud Duration | 8 seconds | Duration of the fire cloud. |
+| **Purifying Sac** | Cloud Duration | 8 seconds | Duration of the cleansing cloud. |
+| **Siphon** | Effect Radius | 5 blocks | Area affected by the Siphon effect. |
+| **Bleeding** | Damage | 0.5 | Damage dealt per Bleeding damage tick. |
 
-### Mandrake
-- **Scream Radius:** Area affected by the scream (default: 5 blocks)
-- **Stun Duration:** Duration of the stun effect (default: 6 seconds)
-
-### Throwable Sacs
-- **Foul Sac Duration:** Poison cloud duration (default: 8 seconds)
-- **Frost Sac Duration:** Frost cloud duration (default: 8 seconds)
-- **Searing Sac Duration:** Fire cloud duration (default: 8 seconds)
-- **Purifying Sac Duration:** Cleansing cloud duration (default: 8 seconds)
-
-### Combat Effects
-- **Siphon Radius:** Area for the siphon effect (default: 5 blocks)
-- **Bleeding Damage:** Damage dealt per tick by bleeding (default: 0.5)
-
-### Cacofey
-- **Harvest Radius:** Radius a tamed anchored Cacofey scans for mature crops (default: 16 blocks)
+---
 
 ## Enchanted Plants
 
-### Nautilite
-- **Duration:** Active time (default: 2400 ticks / 2 minutes)
-- **Effect Radius:** Area affected (default: 16 blocks)
+| Plant | Setting | Default | Description |
+| :--- | :--- | :--- | :--- |
+| **Nautilite** | Duration | 2 minutes | Active duration. |
+| **Nautilite** | Effect Radius | 16 blocks | Area affected by its ability. |
+| **Windsong** | Duration | 30 seconds | Active duration. |
+| **Windsong** | Effect Radius | 6 blocks | Projectile-deflecting radius. |
+| **Astrylis** | Duration | 1 minute | Active duration. |
+| **Astrylis** | Bonemeal Interval | 12 seconds | Time between growth pulses. |
+| **Morphora** | Mutation Radius | 6 blocks | Area affected by mutations. |
+| **Grimshade** | Duration | 2 minutes | Active duration. |
+| **Grimshade** | Effect Radius | 16 blocks | Aura radius. |
+| **Lourdes** | Duration | 30 seconds | Active duration. |
+| **Lourdes** | Effect Radius | 8 blocks | Healing and cleansing radius. |
+| **Waylock** | Interception Radius | 24 blocks | Area in which eligible teleportation is redirected. |
+| **Waylock** | Required Charges | 5 | Charges required to collect Warp Sap. |
+| **Waylock** | Charge Interval | 5 seconds | Interval between eligible charge accumulation events. |
 
-### Windsong
-- **Duration:** Active time (default: 600 ticks / 30 seconds)
-- **Effect Radius:** Projectile-deflecting radius (default: 6 blocks)
+---
 
-### Astrylis
-- **Duration:** Active time (default: 1200 ticks / 1 minute)
-- **Bonemeal Interval:** Time between growth pulses (default: 240 ticks / 12 seconds)
+## Transportation
 
-### Morphora
-- **Mutation Radius:** Area where mutation occurs (default: 6 blocks)
+| Mechanic | Setting | Default | Description |
+| :--- | :--- | :--- | :--- |
+| **Veilroot Gateways** | Maximum Distance | 4,096 blocks | Maximum horizontal distance between linked gateways. |
+| **Veilroot Gateways** | Reentry Cooldown | 1 second | Cooldown between gateway teleportations. |
 
-### Grimshade
-- **Duration:** Active time (default: 2400 ticks / 2 minutes)
-- **Effect Radius:** Aura radius (default: 16 blocks)
+---
 
-### Lourdes
-- **Duration:** Active time (default: 600 ticks / 30 seconds)
-- **Effect Radius:** Healing and cleansing radius (default: 8 blocks)
+## Entities
 
-## Client Settings
+| Entity | Setting | Default | Description |
+| :--- | :--- | :--- | :--- |
+| **Cacofey** | Harvest Radius | 16 blocks | Area an anchored Cacofey searches for mature crops. |
 
-### Visual Effects
-- **Ghost Fern Particles:** Toggle Ghost Fern ambient particles (default: true)
-- **Celestial Bloom Particles:** Toggle Celestial Bloom ambient particles (default: true)
-- **Dreamshroom Particles:** Toggle Dreamshroom ambient particles (default: true)
+---
 
-## Notes
-- **20 ticks = 1 second**
-- Most settings are server-side
-- Back up your world before making major changes
+## Visual Effects
+
+| Setting | Default | Description |
+| :--- | :--- | :--- |
+| **Ghost Fern Particles** | True | Enables Ghost Fern ambient particles. |
+| **Celestial Bloom Particles** | True | Enables Celestial Bloom ambient particles. |
+| **Dreamshroom Particles** | True | Enables Dreamshroom ambient particles. |
+
+---
+
+### Important Notes
+
+- 20 ticks equal 1 second.
+- Most gameplay settings are server-side.
+- Configuration options may differ between Minecraft versions and mod loaders.
+- Consult the generated configuration files for all available settings and accepted values.
+- Back up your world before making major configuration changes.
